@@ -76,3 +76,28 @@ RCR_DRY_RUN=1 RCR_CABIN=panoramic RCR_PROFILE=test RCR_OUTPUT=output/canopy-slur
 正前方的顶点保持原高；转向两侧时，上缘抬起、下缘降低。视向、焦距、HUD 与窗外图层不变。
 检视点采用自然转头版第 208 帧（17.33 秒，约 −65.14° 偏航、+3.08° 俯仰）。
 以窗框不透明度低于 0.05 计，该帧标注附近的上缘由第 74 行移至第 66 行，下缘由第 218 行移至第 226 行；最窄净开口从 145 像素增至 161 像素。正视时仍看得到薄窗沿。
+
+## 可选：球形观察罩
+
+`--cabin spherical` 使用 `assets/spacecraft/spherical_canopy.py`。球心位于眼点后方
+0.315 m，外半径 2.30 m，内半径 2.288 m。内外表面各按经向 360 段、
+纬向 60 段离散，玻璃从南纬 29.5° 连续延伸到北纬 29.5°，两端用环形端面封口。
+上下两圈深色压环与玻璃共用球心，嵌有细金属饰线和少量琥珀色定位灯。
+眼点不随球心移动，转头时压圈的位置变化来自透视投影。这里比较的是几何轮廓：
+玻璃仍然直通，沿用原有涂层和三方向照明近似，不模拟额外折射或在天空中另画亮环。
+
+~~~bash
+# 可选：从源脚本导出可编辑模型，核对 Blender 顶点的径向误差。
+blender -b --factory-startup --disable-autoexec --python-exit-code 1 -t 4 \
+  -P assets/spacecraft/spherical_canopy.py -- --output output/globe-source \
+  --width 2048 --samples 4 --save-blend
+
+# 从零开始，按自然转头轨迹试左转帧。用 --mode full 替换 --mode single --frame 208 可渲染全片。
+python -m beyond.render --config cinematic/beyond_the_horizon/config/natural_gaze.json \
+  --profile draft --mode single --frame 208 --cabin spherical --output output/spherical
+RCR_TEST_SPHERE=output/spherical/cockpit python -m unittest discover -s tests -p test_phase02_spherical.py
+~~~
+
+若用既有缓存做同帧对照，请用上面的复制步骤，沿用原始配置文件、后端和精度，
+再传入 `--stage composite --cabin spherical`。Slurm 可用 `RCR_CABIN=spherical`
+指定球罩；它只决定舱体，不自动修改镜头。默认仍为 `three-port`，长窗版为 `panoramic`。

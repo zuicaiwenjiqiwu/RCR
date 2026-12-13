@@ -2,7 +2,7 @@
 phase02_args() {
     local mode=${1:-} n=1080
     local cabin=${RCR_CABIN:-three-port}
-    case $cabin in three-port|panoramic) :;; *) rcr_die "invalid cabin";; esac
+    case $cabin in three-port|panoramic|spherical) :;; *) rcr_die "invalid cabin";; esac
     profile=${RCR_PROFILE:-test}
     backend=${RCR_BACKEND:-cpu}
     precision=${RCR_PRECISION:-fp64}

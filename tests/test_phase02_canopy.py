@@ -46,6 +46,12 @@ class Canopy(unittest.TestCase):
             prepare("panoramic")
             prepare("three-port")
             self.assertEqual(run.call_count, 4)
+            prepare("spherical")
+            prepare("spherical")
+            self.assertEqual(run.call_count, 5)
+            self.assertIn(str(cockpit.DESIGNS["spherical"]), run.call_args.args[0])
+            prepare("panoramic")
+            self.assertEqual(run.call_count, 6)
 
     @unittest.skipUnless(os.getenv("RCR_TEST_CANOPY"), "set RCR_TEST_CANOPY to a Cycles atlas")
     def test_unbroken_aperture(self):

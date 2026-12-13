@@ -15,7 +15,8 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[2]
 SOURCE = ROOT / "assets/spacecraft/observation_cell.py"
-DESIGNS = {"three-port": SOURCE, "panoramic": SOURCE.with_name("panoramic_canopy.py")}
+DESIGNS = {"three-port": SOURCE, "panoramic": SOURCE.with_name("panoramic_canopy.py"),
+           "spherical": SOURCE.with_name("spherical_canopy.py")}
 DEFAULT = Path("output/phase02/cockpit")
 PASSES = ("base", "front", "left", "right")
 

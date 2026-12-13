@@ -34,7 +34,7 @@ def parse(argv=None):
     p.add_argument("--threads", type=int, default=4)
     p.add_argument("--stage", choices=["all","physics","composite"], default="all")
     p.add_argument("--layers", action="store_true", help="Keep individual movie layers")
-    p.add_argument("--cabin", choices=["three-port", "panoramic"], default="three-port",
+    p.add_argument("--cabin", choices=["three-port", "panoramic", "spherical"], default="three-port",
                    help="Observe through the legacy three-port cell or a continuous glass canopy")
     p.add_argument("--no-hud", action="store_true")
     p.add_argument("--blue-grade", type=float, default=.35)
