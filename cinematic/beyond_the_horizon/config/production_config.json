@@ -1,0 +1,23 @@
+{
+  "schema": "rcr.horizon.v1",
+  "title": "越过视界 / Beyond the Horizon",
+  "duration_s": 45,
+  "crossing_s": 26.0,
+  "worldline": {
+    "mass_solar": 4300000.0, "spin": 0.7, "r0": 8.0, "energy": 1.0, "lz": 0.5, "r_end": 0.8
+  },
+  "rays": {"sky_radius": 80.0, "max_steps": 1200, "step": 0.08, "past_limit": 200.0},
+  "accuracy": {"test": {"step": 0.04, "max_steps": 2400}, "final": {"step": 0.02, "max_steps": 4800}},
+  "accretion_disk": false,
+  "camera": {
+    "hfov_deg": 112.0,
+    "keyframes": [[0,0,0],[6,0,0],[14,0,0],[19,-64,3],[23,0,0],[29,0,0],[35,64,2],[39,0,0],[45,0,0]]
+  },
+  "profiles": {
+    "smoke":   {"width":128,  "height":72,   "fps":12, "pano_width":64,  "cabin_width":512,  "samples":1,  "anchor_stride":12},
+    "draft":   {"width":480,  "height":270,  "fps":12, "pano_width":128, "cabin_width":2048, "samples":4,  "anchor_stride":3, "direction_scale":2},
+    "preview": {"width":480,  "height":270,  "fps":12, "pano_width":256, "cabin_width":2048, "samples":4,  "anchor_stride":1},
+    "test":    {"width":960,  "height":540,  "fps":24, "pano_width":512, "cabin_width":4096, "samples":8,  "anchor_stride":1},
+    "final":   {"width":1920, "height":1080, "fps":24, "pano_width":1024,"cabin_width":8192, "samples":16, "anchor_stride":1}
+  }
+}
