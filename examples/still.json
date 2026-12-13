@@ -1,0 +1,12 @@
+{
+  "width": 1280,
+  "disk": {
+    "outer": 16,
+    "temperature": 4350,
+    "gain": 5
+  },
+  "level": 2,
+  "temporal": 1,
+  "step": 0.055,
+  "linear": true
+}

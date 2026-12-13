@@ -1,0 +1,72 @@
+{
+  "schema": "rcr.scene/1",
+  "a": 0.8,
+  "massSolar": 100000000,
+  "fps": 24,
+  "entities": [
+    {
+      "id": "ship",
+      "motion": "geodesic",
+      "X": [
+        0,
+        12,
+        1.5707963267948966,
+        0
+      ],
+      "velocity": [
+        -0.25,
+        0,
+        0.48
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "approach",
+      "entity": "ship",
+      "count": 144,
+      "tauStart": 0,
+      "rate": 4000,
+      "width": 1920,
+      "height": 1080,
+      "keys": [
+        {
+          "at": 0,
+          "fovYDeg": 70,
+          "orientation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "exposureEV": 0,
+          "shutterFraction": 0.5
+        },
+        {
+          "at": 72,
+          "fovYDeg": 54,
+          "orientation": [
+            0,
+            0.08987854919801104,
+            0,
+            0.9959527330119943
+          ],
+          "exposureEV": 0,
+          "shutterFraction": 0.5
+        },
+        {
+          "at": 143,
+          "fovYDeg": 65,
+          "orientation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "exposureEV": 0,
+          "shutterFraction": 0.5
+        }
+      ]
+    }
+  ]
+}

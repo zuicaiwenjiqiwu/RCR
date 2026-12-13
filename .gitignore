@@ -1,0 +1,8 @@
+node_modules/
+output/
+runtime/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.blend[0-9]*
+/des_audit.json

@@ -1,0 +1,21 @@
+{
+  "name": "rcr",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.js",
+  "engines": {"node": ">=22.2"},
+  "scripts": {
+    "test": "node --test",
+    "demo": "node cli.js examples/flyby.json output/flyby.json",
+    "still": "node cli.js examples/inclined.json output/inclined.json && node render.js output/inclined.json output/still examples/still.json 48",
+    "quality": "node quality.js",
+    "hybrid": "node cli.js examples/inclined.json output/inclined.json && python tools/hybrid.py output/inclined.json examples/hybrid.json output/hybrid 0 143 --video",
+    "hero": "node cli.js examples/inclined.json output/inclined.json && python tools/hybrid.py output/inclined.json examples/hero.json output/hero 48 --save-scene",
+    "verify": "node --test && python tools/test_hybrid.py && python tools/probe.py",
+    "gpu": "node cli.js examples/inclined.json output/inclined.json && python tools/gpu-render.py output/inclined.json output/hd-fp64 examples/gpu-hd.json 48",
+    "gpu:preview": "node cli.js examples/inclined.json output/inclined.json && python tools/gpu-render.py output/inclined.json output/full-fp32 examples/cinema.json 0 143 --precision fp32",
+    "gpu:test": "python tools/test_gpu.py",
+    "gpu:bench": "node cli.js examples/inclined.json output/inclined.json && node tools/cpu-reference.js output/inclined.json examples/cinema.json output/gpu-test && python tools/gpu-bench.py output/inclined.json examples/cinema.json output/gpu-test && python tools/gpu-throughput.py"
+  }
+}

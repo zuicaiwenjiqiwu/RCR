@@ -1,0 +1,16 @@
+{
+  "width": 960,
+  "envWidth": 768,
+  "envLevel": 1,
+  "level": 1,
+  "step": 0.085,
+  "temporal": 2,
+  "samples": 24,
+  "disk": {
+    "outer": 16,
+    "temperature": 4350,
+    "gain": 5
+  },
+  "bloom": 0.08,
+  "exposureEV": 0
+}
