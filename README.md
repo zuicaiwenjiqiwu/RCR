@@ -1,21 +1,55 @@
 # RCR · 相对论电影渲染引擎 0.4
 
-OpenCL 后端支持 NVIDIA 和 Intel GPU。运行 `npm run gpu` 输出 1080p 双精度静帧，`npm run gpu:preview` 输出 144 帧单精度 PNG 序列，`npm run gpu:test` 校验数值。安装、性能口径与误差见 [GPU 手册](GPU.md)。
+RCR 用 JSON 描述 Kerr 黑洞附近的摄影机运动和镜头剪辑。给定黑洞自旋、摄影机初始位置与速度，`cli.js` 计算逐帧轨迹和局域标架，`render.js` 从每个像素回溯光线，生成黑洞阴影、薄吸积盘和背景星空。需要观测舱前景时，可用 Blender Cycles 渲染并合成。
 
-M08–M12 已接入动态环境光、Blender Cycles、线性合成、按帧缓存和成片核验。运行 `npm run hero` 生成可编辑的观测舱场景和第 48 帧，`npm run hybrid` 生成六秒预览，`npm run verify` 运行测试与方向校准。新增依赖见 [混合渲染手册](STAGE4.md)。
+## 用 CPU 渲染第一张图
 
-第三阶段已接入 Kerr 成像、光束采样和辐射色彩。用 Node.js 22.2+ 运行完整项目。执行 `npm run still` 生成一帧 1280×720 PNG 和线性 HDR PFM。详见 [M05–M07 使用与验证](STAGE3.md)。
-
-M01–M04 提供从 JSON 场景到逐帧相机事件的计算管线。Node.js 22+，开发验证使用 24.18.0。无第三方运行依赖，无需安装 npm 包。项目内的 src/vendor/kerr.js 来自 General Relativity Laboratory 的 kerr.js，保留了用到的计算函数，RK4 增加可注入导数。文件头记录原件 SHA-256。迁移项目时只需复制 RCR。
-
-## 运行
+在项目根目录运行以下命令。只需 Node.js 22.2 或更高版本，无需安装 npm 包、Python 或 Blender。
 
 ~~~powershell
+node --version
 node --test
-node cli.js examples/flyby.json output/flyby.json
+node cli.js examples/flyby.json output/quickstart/flyby.json
+node render.js output/quickstart/flyby.json output/quickstart examples/preview.json 38
 ~~~
 
-第二条命令会创建输出目录并覆盖同名结果。示例采用假设的黑洞参数，24 fps，6 秒，共 144 个采样点。输出 JSON 是相机数据，可用 render.js 转为图像。
+打开 `output/quickstart/0038.png` 查看 320 × 180 的预览图。这个示例以 24 fps 飞掠黑洞，时长 6 秒，共 144 帧。帧号从 0 开始，第 38 帧是采样半径最小的一帧。
+
+- `flyby.json` 保存全部 144 帧的摄影机数据。只调整渲染质量时可以复用它。
+- `stats-38-38.json` 记录光线采样和终止统计。检查 `totals.error` 是否为 0。
+- 最后一个参数指定帧号。将 `38` 改成 `36 40` 会输出第 36 至 40 帧，包括两端。重复运行会覆盖同名文件。
+
+## 修改镜头
+
+在 [flyby.json](examples/flyby.json) 或 [inclined.json](examples/inclined.json) 中调整轨道、镜头和关键帧。例如，把 `shots[0].keys[0].fovYDeg` 从 70 调到 45 可缩小飞掠镜头起始时的垂直视场。改动场景后，重新运行 `cli.js` 和 `render.js`。
+
+[preview.json](examples/preview.json) 和 [still.json](examples/still.json) 控制输出宽度、吸积盘、积分步长和采样质量。将 `linear` 设为 `true` 会额外写出线性 HDR 图像（PFM）。
+
+## 常用命令
+
+| 命令 | 用途与输出 |
+|---|---|
+| `npm test` | 运行 Node.js 测试 |
+| `npm run demo` | 编译飞掠镜头，写入 `output/flyby.json` |
+| `npm run still` | CPU 渲染倾斜轨道第 48 帧，生成 `output/still/0048.png` 和 `0048.pfm`（1280 × 720） |
+| `npm run gpu:test` | 检查 OpenCL 数值结果 |
+| `npm run gpu` | 双精度渲染 1080p 静帧，写入 `output/hd-fp64/` |
+| `npm run gpu:preview` | 单精度渲染 144 帧 PNG，写入 `output/full-fp32/` |
+| `npm run verify` | 运行 Node.js 和混合渲染测试，校准环境贴图方向 |
+| `npm run hero` | 生成 `output/hero/0048.png` 和可编辑的前景场景 `output/hero/0048/observation.blend` |
+| `npm run hybrid` | 合成 6 秒视频 `output/hybrid/clip-0-143.mp4` |
+
+### 可选渲染环境
+
+- [CPU 成像与验证](STAGE3.md) 介绍光束采样、辐射模型与画质检查。
+- [GPU 手册](GPU.md) 列出 OpenCL 依赖安装命令、设备选择和精度对照。需要支持 OpenCL 的驱动、Python、NumPy、OpenCV 及 [GPU 依赖](tools/requirements-gpu.txt)。
+- [混合渲染手册](STAGE4.md) 介绍 Cycles、按帧缓存和视频核验。需要 Python、NumPy、支持 OpenEXR 的 OpenCV 和 Blender。脚本默认查找 `runtime/blender-4.5.17-windows-x64/blender.exe`。使用其他位置的 Blender 时，可直接调用 `tools/hybrid.py` 并传入 `--blender` 指定可执行文件路径。
+
+## 仓库与资产
+
+源码在 [src/](src/)，测试在 [test/](test/) 和 [tools/](tools/)，镜头与渲染配置在 [examples/](examples/)。[src/vendor/kerr.js](src/vendor/kerr.js) 改编自 General Relativity Laboratory 的 `kerr.js`，文件头保留原件 SHA-256。RK4 支持传入固有时导数函数。
+
+Git 忽略 `runtime/` 和 `output/`。新克隆的仓库不包含 Blender、运行缓存或渲染序列。需要保留手工修改的场景时，将它另存到这两个目录之外，例如 `assets/observation.blend`。仓库已为 `*.blend` 配置 Git LFS，处理这些资产前请在本机安装 Git LFS 并运行 `git lfs install`。
 
 ## M01 · 单位和数据协议
 
@@ -56,7 +90,7 @@ $$
 ~~~js
 import {readFileSync} from 'node:fs'
 import {decodeSequence,pixelDirection,traceRay} from './src/index.js'
-const seq = decodeSequence(readFileSync('output/flyby.json','utf8'))
+const seq = decodeSequence(readFileSync('output/quickstart/flyby.json','utf8'))
 const f = seq.frames[38]
 const d = pixelDirection(f.camera,959.5,539.5)
 const ray = traceRay(f,d)
@@ -74,7 +108,7 @@ console.log(ray.status,ray.error)
 | count、tauStart、rate | 镜头帧数、起始固有时偏移、每秒影片对应的固有秒数 |
 | width、height、keys | 画幅及完整关键帧列表。at 为镜头内帧号，从 0 开始严格递增 |
 | orientation、fovYDeg | 短弧 SLERP、线性插值 |
-| exposureEV、shutterFraction | 曝光补偿与快门占帧比例，线性插值，仅传递元数据 |
+| exposureEV、shutterFraction | 两者均线性插值。CPU 渲染时，曝光补偿影响显示亮度，快门占帧比例决定多次时间采样的范围 |
 
 镜头内第 $i$ 帧采样于 $\tau_i=\mathrm{tauStart}+i\,\mathrm{rate}/(\mathrm{fps}\,t_M)$。最后一个关键帧之后保持参数。shots 按数组顺序硬切，整片 filmTime 连续。不同镜头可以回看同一事件，同一实体的请求会排序去重后统一积分。切换实体时需指定该实体的 tauStart，当前没有自动求解不同世界线的同时性，也没有计算其他实体的延迟像。
 
