@@ -174,4 +174,4 @@ class Fields:
 def _tile(args):
     state, directions, options = args
     result = trace_rays(state, directions, **options)
-    return {k: result[k] for k in ("rgb", "status")}
+    return {k: result[k] for k in ("status", "rgb", "null_defect", "lz_error")}
