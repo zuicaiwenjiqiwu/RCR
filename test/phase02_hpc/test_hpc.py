@@ -22,13 +22,31 @@ class HPC(unittest.TestCase):
         self.assertIn("--time=120", good.stdout)
         self.assertEqual(launch("single","72",RCR_CABIN="panoramic").returncode, 0)
         self.assertEqual(launch("single","72",RCR_CABIN="spherical").returncode, 0)
+        camera="cinematic/beyond_the_horizon/config/natural_gaze.json"
+        self.assertEqual(launch("proof",RCR_CABIN="spherical",RCR_CONFIG=camera).returncode, 0)
         for args, kw in [(("single","72"),dict(RCR_CABIN="other")),
+                         (("proof",),dict(RCR_CONFIG="not-there.json")),
+                         (("proof",),dict(RCR_CONFIG="README.md")),
                          (("range","0","541"),dict(RCR_PROFILE="preview")),
                          (("single","1080"),{}), (("range","99","99"),{}),
                          (("proof",),dict(RCR_TIME="02:00:01")),
                          (("full",),dict(RCR_OUTPUT="output/../foo")),
                          (("parity",),dict(RCR_BACKEND="opencl",RCR_GRES=""))]:
             self.assertEqual(launch(*args, **kw).returncode, 2)
+
+    def test_camera_config_reaches_worker_arguments(self):
+        path="cinematic/beyond_the_horizon/config/natural_gaze.json"
+        env = {k:v for k,v in os.environ.items() if not k.startswith("RCR_")}
+        env.update(RCR_CONFIG=path, RCR_CABIN="spherical")
+        proc=subprocess.run(["bash","-c",
+            'set -euo pipefail; source hpc/common.sh; source hpc/phase02/args.sh; '
+            'phase02_args single 624; printf "%s\n" "${args[@]}"'],
+            cwd=ROOT,env=env,capture_output=True,text=True)
+        self.assertEqual(proc.returncode,0,proc.stderr)
+        args=proc.stdout.splitlines()
+        self.assertEqual(args[args.index("--config")+1], str(ROOT/path))
+        self.assertEqual(args[args.index("--cabin")+1], "spherical")
+        self.assertEqual(args[args.index("--frame")+1], "624")
 
     def test_monitor(self):
         from tools.phase02_hpc.monitor import summarize

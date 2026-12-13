@@ -1,7 +1,7 @@
 # Source after hpc/common.sh. All numeric ranges are zero-based, half-open.
 phase02_args() {
     local mode=${1:-} n=1080
-    local cabin=${RCR_CABIN:-three-port}
+    local cabin=${RCR_CABIN:-three-port} config
     case $cabin in three-port|panoramic|spherical) :;; *) rcr_die "invalid cabin";; esac
     profile=${RCR_PROFILE:-test}
     backend=${RCR_BACKEND:-cpu}
@@ -16,6 +16,14 @@ phase02_args() {
     export RCR_OUTPUT=${RCR_OUTPUT:-output/horizon-$profile-$backend-$precision}
     out=$(rcr_out)
     args=(--profile "$profile" --output "$out" --backend "$backend" --precision "$precision" --stage "$stage" --cabin "$cabin")
+    # Submit and worker both run from the repository root. The absolute path
+    # is valid natively and in the container through the identical root bind.
+    if [[ -n ${RCR_CONFIG:-} ]]; then
+        config=$(realpath -e -- "$RCR_CONFIG") || rcr_die 'RCR_CONFIG does not exist'
+        [[ $config == "$PWD/"*.json && -f $config && -r $config ]] ||
+            rcr_die 'RCR_CONFIG must be a readable JSON file inside the checked-out repository'
+        args+=(--config "$config")
+    fi
     case $mode in
         single)
             (( $# == 2 )) && [[ $2 =~ ^[0-9]{1,4}$ ]] && (( 10#$2 < n )) || rcr_die "single requires frame from 0 to $((n-1))"
