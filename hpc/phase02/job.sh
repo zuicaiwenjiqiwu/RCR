@@ -35,7 +35,7 @@ else
 fi
 cmd+=("${RCR_PYTHON:-python3}" -u -m tools.phase02_hpc.monitor --output "$out")
 # Probe the executor actually allocated to this job, not the login node.
-if [[ $backend == opencl && $1 != parity && $1 != encode && $1 != plan && $stage != composite ]]; then
+if [[ $backend == opencl && $1 != parity && $1 != encode && $1 != plan && ( $stage != composite || $1 == field ) ]]; then
     budget=$((end-$(date +%s)-30))
     ((budget>0)) || exit 124
     timeout --signal=TERM --kill-after=10s "${budget}s" "${cmd[@]}" \
@@ -43,6 +43,8 @@ if [[ $backend == opencl && $1 != parity && $1 != encode && $1 != plan && $stage
 fi
 if [[ $1 == parity ]]; then
     cmd+=(--module tools.phase02_hpc.parity -- --output "$out/parity.json" --require "$precision")
+elif [[ $1 == field ]]; then
+    cmd+=(--module tools.phase02_hpc.lightfield -- --output "$out" --backend "$backend" --precision "$precision" --event "$2" --faces)
 else
     cmd+=(--module beyond.render -- "${args[@]}" --jobs "$jobs" --threads "$threads")
 fi

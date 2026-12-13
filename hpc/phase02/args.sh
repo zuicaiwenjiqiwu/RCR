@@ -23,8 +23,10 @@ phase02_args() {
                 (( 10#$2 < 10#$3 && 10#$3 <= n )) || rcr_die 'range requires inclusive start and exclusive end'
             args+=(--mode full --start "$((10#$2))" --end "$((10#$3))");;
         proof|full|encode|plan) (( $# == 1 )) || rcr_die "unexpected arguments"; args+=(--mode "$mode");;
+        field)
+            (( $# == 2 )) && [[ $2 =~ ^(exterior|horizon|interior)$ ]] || rcr_die 'field requires exterior, horizon or interior';;
         parity) (( $# == 1 )) && [[ $backend == opencl ]] || rcr_die 'parity requires RCR_BACKEND=opencl';;
-        *) rcr_die 'usage: single N | range START END | proof | full | encode | plan | parity';;
+        *) rcr_die 'usage: single N | range START END | proof | full | encode | plan | parity | field EVENT';;
     esac
     rcr_device
 }

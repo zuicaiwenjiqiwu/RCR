@@ -51,6 +51,7 @@ export RCR_PARTITION=debuga100 RCR_QOS=debug RCR_GRES=gpu:1 RCR_TIME=02:00:00
 export RCR_BACKEND=opencl RCR_PRECISION=fp64 RCR_DEVICE=CUDA
 RCR_DRY_RUN=1 bash hpc/phase02/submit.sh parity
 bash hpc/phase02/submit.sh parity
+bash hpc/phase02/submit.sh field horizon
 RCR_PROFILE=draft RCR_STAGE=physics bash hpc/phase02/submit.sh single 312
 RCR_PROFILE=test bash hpc/phase02/submit.sh proof
 RCR_PROFILE=preview bash hpc/phase02/submit.sh full
@@ -59,7 +60,8 @@ RCR_PROFILE=test bash hpc/phase02/submit.sh range 0 120
 RCR_PROFILE=test bash hpc/phase02/submit.sh encode
 ```
 
-- `draft` 在第 312 帧对 256×128 全景求解，按锚点插值，不是逐帧物理验收。preview 为 480×270 / 12 fps / 540 帧；test 为 960×540 / 24 fps / 1080 帧；final 为 1920×1080 / 24 fps / 1080 帧。首帧编号 0，range 末端不含，proof 为 15 帧。批量作业请按学校规则选择队列。
+- `field exterior|horizon|interior` 与电影渲染分离，用基础配置步长 0.08、最多 1200 步，在三个世界线事件上分别计算 256×128 线性全景、六张立方体面、原始状态码 PNG 与步数/耗时统计。不会将异常像素作为物理阴影；有失败光线则非零退出。
+- `draft` 在第 312 帧经过视界，按锚点插值，不是逐帧物理验收。preview 为 480×270 / 12 fps / 540 帧；test 为 960×540 / 24 fps / 1080 帧；final 为 1920×1080 / 24 fps / 1080 帧。首帧编号 0，range 末端不含，proof 为 15 帧。批量作业请按学校规则选择队列。
 - `RCR_STAGE=physics|composite|all`，composite 缺少有效物理缓存时拒绝运行。CPU 参考无需 OpenCL，设 `RCR_BACKEND=cpu RCR_PRECISION=fp64`；CPU 单独测试还可设 `RCR_DEVICE=CPU RCR_GRES=` 并选择允许的 CPU 分区。默认输出 `output/horizon-<profile>-<backend>-<precision>`，可用 `RCR_OUTPUT` 指定新的子目录。
 - 每次有 OpenCL 追迹的批次先在该作业设备做三精度对照，所选精度不通过则不开始渲染。单个任务限定 2 小时，保留 30 秒退出余量。超时后检查日志并用原参数、原目录重新提交；`RCR_RETRIES` 默认 1，限 0–3，配置错误、锁冲突和超时不在本作业内重试。不同配置或代码版本应换目录。不要用新作业覆盖既有成片。
 - 每次尝试写入 `jobs/<job>-<attempt>-<time>.json`：墙钟时间、子进程累计 CPU 秒、单个子进程最高 RSS、任务内各类输出字节数、帧耗时均值/峰值/p50/p90/p95/p99、失败光线与受影响帧数、重试编号。只汇总新写或修改的帧记录；重用物理记录时保留原物理成本，不可将这些时间累加成新作业耗时。预烘焙舱内响应的准备耗时独列，不按帧重复统计。失败退出可能未产出帧记录，需核对退出码和日志。
