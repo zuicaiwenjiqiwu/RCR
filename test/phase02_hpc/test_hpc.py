@@ -1,0 +1,53 @@
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+import unittest
+
+ROOT = Path(__file__).resolve().parents[2]
+
+
+@unittest.skipUnless(sys.platform.startswith("linux"), "Slurm runs Linux")
+class HPC(unittest.TestCase):
+    def test_submit(self):
+        env = {k:v for k,v in os.environ.items() if not k.startswith("RCR_")}
+        env["RCR_DRY_RUN"] = "1"
+        def launch(*argv, **extra):
+            return subprocess.run(["bash","hpc/phase02/submit.sh",*argv], cwd=ROOT,
+                                  capture_output=True, text=True, env={**env, **extra})
+        good = launch("range","0","1080")
+        self.assertEqual(good.returncode, 0, good.stderr)
+        self.assertIn("--time=120", good.stdout)
+        for args, kw in [(("range","0","541"),dict(RCR_PROFILE="preview")),
+                         (("single","1080"),{}), (("range","99","99"),{}),
+                         (("proof",),dict(RCR_TIME="02:00:01")),
+                         (("full",),dict(RCR_OUTPUT="output/../foo")),
+                         (("parity",),dict(RCR_BACKEND="opencl",RCR_GRES=""))]:
+            self.assertEqual(launch(*args, **kw).returncode, 2)
+
+    def test_monitor(self):
+        from tools.phase02_hpc.monitor import summarize
+        rows = [dict(total_s=i, ray_s=.5, failed_rays=int(i==10)) for i in range(1,21)]
+        stats = summarize(rows)
+        self.assertEqual(stats["stages"]["total_s"]["p95"], 19)
+        self.assertIsNone(stats["stages"]["blender_s"])
+        self.assertEqual(stats["frames_with_failed_rays"], 1)
+
+    def test_mocked_child(self):
+        with tempfile.TemporaryDirectory() as td:
+            d = Path(td)
+            (d/"beyond").mkdir()
+            (d/"beyond"/"__init__.py").touch()
+            (d/"beyond"/"render.py").write_text(
+                'from pathlib import Path\nimport sys\n'
+                'assert sys.argv[1:]==["--frame","15"]\n'
+                'Path("metrics").mkdir(exist_ok=True)\n'
+                'Path("metrics/0015.json").write_text(\'{"frame":15,"total_s":0.1}\')\n')
+            p = subprocess.run([sys.executable, str(ROOT/"tools/phase02_hpc/monitor.py"),
+                                "--output", td, "--module","beyond.render","--","--frame","15"], cwd=d)
+            self.assertEqual(p.returncode, 0)
+            record = json.loads(next((d/"jobs").glob("*.json")).read_text())
+            self.assertEqual(record["frames_measured"], 1)
+            self.assertEqual(record["exit_code"], 0)
