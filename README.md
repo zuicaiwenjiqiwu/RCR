@@ -1,5 +1,7 @@
 # RCR · 相对论电影渲染引擎 0.4
 
+**45 秒《越过视界》：** [第二阶段运行手册](docs/phase02/development_plan.md) 提供跨视界自由落体、前窗和侧窗、真实状态 HUD、角度检查、Slurm 与音视频验收命令。快速检查：`python -m beyond.render --mode single --profile smoke --frame 312 --output output/horizon-smoke`。
+
 **20 秒短片《掠过黑洞》：** 在交我算运行 960×540、24 fps 的端到端测试，请从 [Slurm 部署指南](hpc/DEPLOY.md) 开始。指南含 Git LFS、Linux 环境、单帧／代表性帧／全片命令及可续跑步骤。下文的 6 秒示例仍可用于独立验证基础引擎。
 
 RCR 用 JSON 描述 Kerr 黑洞附近的摄影机运动和镜头剪辑。给定黑洞自旋、摄影机初始位置与速度，`cli.js` 计算逐帧轨迹和局域标架，`render.js` 从每个像素回溯光线，生成黑洞阴影、薄吸积盘和背景星空。需要观测舱前景时，可用 Blender Cycles 渲染并合成。
