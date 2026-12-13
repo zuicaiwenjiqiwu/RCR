@@ -58,3 +58,7 @@ python -m beyond.render --mode single --frame 624 --profile test --backend openc
 | T06、T11 | [全景、精度对照、作业与重试](hpc.md) |
 | T07 | [三窗舱体、独立烘焙与资源](cockpit.md) |
 | T08、T10 | [HUD、音轨、分层与分镜](cinematic.md)，入口 `beyond.render` |
+
+## 导出四份运行报告
+
+全片编码完成、作业监控退出后，执行 `python -m beyond.report --output output/horizon-draft`。它核对本次清单与三部 MP4 的散列，从帧状态、诊断数据和计时记录生成 `physics_validation.md`、`performance_report.md`、`rendering_report.md`、`technical_documentation.md`。若缺少监控作业，GPU 和 RSS 等列留作未测。交付时把这些文档与本目录中的 `production_config.json`、`validation.json` 及 MP4 一起保存。此命令会更新同名报告，手工批注请另存。

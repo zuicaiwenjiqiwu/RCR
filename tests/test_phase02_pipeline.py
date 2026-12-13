@@ -64,3 +64,22 @@ class Integration(unittest.TestCase):
             validate(movie,12,3,32,18,False,"ffmpeg","ffprobe")
             with self.assertRaises(ValueError):
                 validate(movie,12,4,32,18,False,"ffmpeg","ffprobe")
+
+
+class Reporting(unittest.TestCase):
+    def test_nearest_rank_distribution(self):
+        from beyond.report import distribution
+        self.assertEqual(distribution(range(1, 101)), [5050, 50.5, 50, 95, 99, 100])
+
+    def test_refuse_inconsistent_manifest(self):
+        from beyond.report import summarize
+        (ROOT/"output").mkdir(exist_ok=True)
+        with tempfile.TemporaryDirectory(dir=ROOT/"output") as folder:
+            out = Path(folder)
+            for name, record in [
+                ("production_config", {"key":"new", "scene":{}}),
+                ("composite_config", {"key":"grade"}),
+                ("validation", {"physics_key":"old", "film_key":"grade"})]:
+                (out/(name+".json")).write_text(json.dumps(record), encoding="utf8")
+            with self.assertRaisesRegex(ValueError, "changed"):
+                summarize(out)
