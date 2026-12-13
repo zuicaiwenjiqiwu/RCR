@@ -1,0 +1,54 @@
+"""Run from the project root. Encoding smoke test uses generated test frames only."""
+from pathlib import Path
+from types import SimpleNamespace
+import tempfile
+import unittest
+
+import cluster as c
+
+
+class TestCluster(unittest.TestCase):
+    def test_timeline(self):
+        missing = set(range(480)) - set(c.PROOF)
+        spans = list(c.spans(missing, 12))
+        self.assertEqual([i for a, b in spans for i in range(a, b + 1)], sorted(missing))
+        for a, b in spans:
+            self.assertLess(b-a, 12)
+            self.assertFalse(any(a < cut <= b for cut in (42, 210, 450)))
+
+    def test_lighting(self):
+        self.assertEqual(c.keys_for(120, 120, 12), [120])
+        self.assertEqual(c.keys_for(121, 121, 12), [120, 132])
+        self.assertEqual(c.keys_for(228, 239, 12), [228, 239])
+        for i in range(240):
+            keys = c.keys_for(i, i, 12)
+            self.assertLessEqual(keys[0], i)
+            self.assertGreaterEqual(keys[-1], i)
+            self.assertTrue(all(0 <= k <= 239 for k in keys))
+
+    def test_checkpoint_and_encode(self):
+        Path('output').mkdir(exist_ok=True)
+        with tempfile.TemporaryDirectory(dir='output') as folder:
+            p = c.Pipeline.__new__(c.Pipeline)
+            p.logs = p.d = Path(folder).resolve()
+            p.args = SimpleNamespace(threads=2)
+            p.env = dict(c.os.environ)
+            p.record = p.d / 'hashes.json'
+            p.hashes = {}
+            p.cut = p.d / 'cut'
+            p.cut.mkdir()
+            pic = c.np.zeros((540, 960, 3), c.np.uint8)
+            for i in range(480):
+                name = p.cut / f'{i:04}.png'
+                pic[:, i*2:i*2+2] = (180, 100, 40)
+                self.assertTrue(c.cv2.imwrite(str(name), pic))
+            p.mark(name)
+            self.assertTrue(p.valid(name))
+            p.encode()
+            name.write_bytes(b'partial')
+            self.assertFalse(p.valid(name))
+            self.assertTrue((p.d / 'validation.json').is_file())
+
+
+if __name__ == '__main__':
+    unittest.main()
