@@ -34,6 +34,8 @@ def parse(argv=None):
     p.add_argument("--threads", type=int, default=4)
     p.add_argument("--stage", choices=["all","physics","composite"], default="all")
     p.add_argument("--layers", action="store_true", help="Keep individual movie layers")
+    p.add_argument("--cabin", choices=["three-port", "panoramic"], default="three-port",
+                   help="Observe through the legacy three-port cell or a continuous glass canopy")
     p.add_argument("--no-hud", action="store_true")
     p.add_argument("--blue-grade", type=float, default=.35)
     args = p.parse_args(argv)
@@ -123,13 +125,13 @@ class Renderer:
         self.cabin = self.out / "cockpit"
         t = time.perf_counter()
         film.prepare_cabin(self.cabin, width=self.p["cabin_width"],
-                           samples=self.p["samples"], threads=self.args.threads)
+                           samples=self.p["samples"], threads=self.args.threads, design=self.args.cabin)
         self.film_key = fingerprint(dict(physics=self.key, hud=not self.args.no_hud,
             grade=self.args.blue_grade, layers=self.args.layers,
             film=hashes(Path(film.__file__).parent, {".py"}),
             script=digest(Path(__file__)), transfer=digest(self.cabin / "transfer.json")))
         save(self.out / "composite_config.json", dict(key=self.film_key, hud=not self.args.no_hud,
-             blue_grade=self.args.blue_grade, layers=self.args.layers,
+             blue_grade=self.args.blue_grade, cabin=self.args.cabin, layers=self.args.layers,
              preparation_elapsed_s=time.perf_counter()-t))
 
     def products(self, i):

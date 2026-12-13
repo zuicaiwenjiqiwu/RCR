@@ -20,7 +20,9 @@ class HPC(unittest.TestCase):
         good = launch("range","0","1080")
         self.assertEqual(good.returncode, 0, good.stderr)
         self.assertIn("--time=120", good.stdout)
-        for args, kw in [(("range","0","541"),dict(RCR_PROFILE="preview")),
+        self.assertEqual(launch("single","72",RCR_CABIN="panoramic").returncode, 0)
+        for args, kw in [(("single","72"),dict(RCR_CABIN="other")),
+                         (("range","0","541"),dict(RCR_PROFILE="preview")),
                          (("single","1080"),{}), (("range","99","99"),{}),
                          (("proof",),dict(RCR_TIME="02:00:01")),
                          (("full",),dict(RCR_OUTPUT="output/../foo")),

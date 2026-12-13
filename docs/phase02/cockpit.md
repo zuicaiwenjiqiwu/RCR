@@ -18,3 +18,41 @@ python -m cinematic.beyond_the_horizon.cockpit --output output/phase02/cockpit \
 ~~~
 
 **方法与限制。** 位置固定，镜头只有偏航与俯仰，故可直接重投影 Cycles 的角度图集而不做帧间插值。若相机发生平移、座舱形变或观察方向超出图集，须重建对应视点。底图含舱内常亮灯；三次附加渲染分别求三个舷窗入射面积灯的传递响应。窗口方向的入射 RGB 从同一时刻的未转头全景光场作立体角加权，并用有界增益重照明；这是一种低阶近似而非逐像素环境镜面反射积分。没有全景时使用直视图平均值（仅限调试）。薄玻璃不作几何折射；独立光学涂层由合成模块处理。源模型无外链。图集建议 480p 宽预览用 2048×512，960 宽用 4096×1024，正式版按目标像素密度检查边缘清晰度。使用 RCR_DEVICE=CPU、CUDA 或 OPTIX；不会在请求 GPU 失败后偷偷改用 CPU。
+
+## 可选：单片全景舱罩
+
+默认 `--cabin three-port` 仍使用三窗舱体。`--cabin panoramic` 切换到
+`assets/spacecraft/panoramic_canopy.py`：一整片连续透明舱罩、上下两圈弯曲钛合金压边、
+密封槽及两组琥珀色灯。无竖向分隔和仪表盘。眼点、视场角、转头曲线、外部光线追踪、
+HUD 和配乐均保持原配置。三路照明在这里代表三个入射方向，不再对应三个独立窗口。
+玻璃厚度用于资产建模，光学近似为直通加合成涂层，不模拟折射或镜面多次反射。
+
+~~~bash
+# 生成可编辑的 panoramic_canopy.blend 和四张照明图；正常渲染无需先手工运行。
+blender -b --factory-startup --disable-autoexec --python-exit-code 1 -t 4 \
+  -P assets/spacecraft/panoramic_canopy.py -- --output output/canopy-source \
+  --width 2048 --samples 4 --save-blend
+
+# 新项目：先看原生 960×540 的第 72 帧，再低成本预览全部 45 秒。
+python -m beyond.render --profile test --mode single --frame 72 --cabin panoramic \
+  --output output/canopy-test --layers
+python -m beyond.render --profile draft --mode full --cabin panoramic --output output/canopy-draft
+
+# 已有完整草稿的另一种做法（Bash）：只复制物理缓存，避免覆盖原剪辑。
+# 下例假设旧缓存为 OpenCL GPU、fp64；须沿用原 backend、precision、设备和配置。
+old=output/previous-draft
+new=output/canopy-recut
+mkdir "$new" && cp -a "$old"/{production_config.json,states,diagnostics,panorama,perspective} "$new"/ &&
+  python -m beyond.render --profile draft --backend opencl --precision fp64 \
+    --stage composite --mode full --cabin panoramic --output "$new"
+
+# 烘焙后检查实际遮挡；提交 Slurm 时也可指定 RCR_CABIN=panoramic。
+RCR_TEST_CANOPY=output/canopy-draft/cockpit python -m unittest discover -s tests -p test_phase02_canopy.py
+RCR_DRY_RUN=1 RCR_CABIN=panoramic RCR_PROFILE=test RCR_OUTPUT=output/canopy-slurm \
+  bash hpc/phase02/submit.sh single 72
+~~~
+
+`draft` 的逐帧物理透视图为 240×135，合成输出 480×270、12 fps，主要检查构图和运动。
+在 2048×512 图集、水平视场角 112°、俯仰 +2° 下，以舱体 alpha < 0.05 为净开口，
+正视约 84%，左右各转 64° 时约 68%，三种视向的水平中线均全宽贯通。
+切换设计会重新生成舱体缓存和合成帧；同一目录中不要混用不同设计同时写入。

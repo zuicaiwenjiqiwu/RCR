@@ -1,6 +1,8 @@
 # Source after hpc/common.sh. All numeric ranges are zero-based, half-open.
 phase02_args() {
     local mode=${1:-} n=1080
+    local cabin=${RCR_CABIN:-three-port}
+    case $cabin in three-port|panoramic) :;; *) rcr_die "invalid cabin";; esac
     profile=${RCR_PROFILE:-test}
     backend=${RCR_BACKEND:-cpu}
     precision=${RCR_PRECISION:-fp64}
@@ -13,7 +15,7 @@ phase02_args() {
     [[ $backend != opencl || ${RCR_CL_DEVICE:-gpu} == gpu ]] || rcr_die 'Use GPU for Slurm OpenCL; PoCL only for local validation'
     export RCR_OUTPUT=${RCR_OUTPUT:-output/horizon-$profile-$backend-$precision}
     out=$(rcr_out)
-    args=(--profile "$profile" --output "$out" --backend "$backend" --precision "$precision" --stage "$stage")
+    args=(--profile "$profile" --output "$out" --backend "$backend" --precision "$precision" --stage "$stage" --cabin "$cabin")
     case $mode in
         single)
             (( $# == 2 )) && [[ $2 =~ ^[0-9]{1,4}$ ]] && (( 10#$2 < n )) || rcr_die "single requires frame from 0 to $((n-1))"

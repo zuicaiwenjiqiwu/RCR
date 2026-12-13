@@ -15,6 +15,7 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[2]
 SOURCE = ROOT / "assets/spacecraft/observation_cell.py"
+DESIGNS = {"three-port": SOURCE, "panoramic": SOURCE.with_name("panoramic_canopy.py")}
 DEFAULT = Path("output/phase02/cockpit")
 PASSES = ("base", "front", "left", "right")
 
@@ -30,15 +31,20 @@ def _read(path):
     return cv2.cvtColor(raw, cv2.COLOR_BGRA2RGBA)
 
 
-def prepare_cabin(path=DEFAULT, width=2048, samples=4, threads=4):
+def prepare_cabin(path=DEFAULT, width=2048, samples=4, threads=4, design="three-port"):
     """Build only when settings/source/checksum differ. Returns the resolved cache path."""
+    if design not in DESIGNS:
+        raise ValueError(f"Unknown cabin design: {design}")
+    source = DESIGNS[design]
     folder = Path(path).resolve()
     if width < 256 or width % 4 or samples < 1 or threads < 1:
         raise ValueError("Specify width >=256 divisible by 4, and positive samples, threads")
     folder.mkdir(parents=True, exist_ok=True)
     manifest = folder / "transfer.json"
-    meta = dict(source=_sha(SOURCE), width=width, samples=samples,
+    meta = dict(source=_sha(source), width=width, samples=samples,
                 device=os.environ.get("RCR_DEVICE", "CPU").upper(), projection="360x90")
+    if design != "three-port":
+        meta["design"] = design
     if manifest.exists():
         try:
             old = json.loads(manifest.read_text(encoding="utf8"))
@@ -51,7 +57,7 @@ def prepare_cabin(path=DEFAULT, width=2048, samples=4, threads=4):
         temp = Path(temp)
         cmd = [os.environ.get("RCR_BLENDER", "blender"), "-b", "--factory-startup",
                "--disable-autoexec", "--python-exit-code", "1", "-t", str(threads),
-               "-P", str(SOURCE), "--", "--output", str(temp),
+               "-P", str(source), "--", "--output", str(temp),
                "--width", str(width), "--samples", str(samples)]
         with (folder/"cycles-transfer.log").open("w") as log:
             subprocess.run(cmd, stdout=log, stderr=subprocess.STDOUT, check=True)
@@ -144,6 +150,7 @@ def cabin_layers(folder, state, sky, panorama=None):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=DEFAULT)
+    parser.add_argument("--design",choices=tuple(DESIGNS),default="three-port")
     parser.add_argument("--width",type=int,default=2048)
     parser.add_argument("--samples",type=int,default=4)
     parser.add_argument("--threads",type=int,default=4)
