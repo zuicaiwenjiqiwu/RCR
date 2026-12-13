@@ -1,0 +1,13 @@
+{
+  "rays": {
+    "WIDTH": 960,
+    "RAY_STEP": 0.105,
+    "RAY_LEVEL": 1,
+    "LIGHT_STRIDE": 12,
+    "CABIN_RATE": 28000,
+    "EXTERIOR_RATE": 11500
+  },
+  "ship_samples": 4,
+  "light_samples": 12,
+  "batch": 12
+}

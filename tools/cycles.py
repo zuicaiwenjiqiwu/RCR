@@ -4,13 +4,17 @@ from pathlib import Path
 import bpy
 from mathutils import Quaternion, Vector
 
+sys.path.insert(0, str(Path(__file__).resolve().parent / "short"))
+from cycles_device import configure_cycles
+
 batch=json.loads(Path(sys.argv[-1]).read_text(encoding="utf8"))
 bpy.ops.wm.read_factory_settings(use_empty=True)
 scene=bpy.context.scene
 scene.render.engine="CYCLES"
+configure_cycles(scene)
 scene.cycles.samples=batch["settings"]["samples"]
 scene.cycles.max_bounces=3
-scene.cycles.use_denoising=not batch.get("probe",False)
+scene.cycles.use_denoising=batch["settings"].get("denoise",True) and not batch.get("probe",False)
 scene.cycles.use_adaptive_sampling=False
 scene.render.film_transparent=True
 scene.render.resolution_percentage=100

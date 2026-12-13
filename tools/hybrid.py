@@ -118,6 +118,8 @@ def main():
     out.mkdir(parents=True,exist_ok=True)
     settings=read(a.config)
     seq=read(a.sequence)
+    if a.gpu and any(k in settings for k in ("skyTint","skyBand")):
+        ap.error("skyTint and skyBand currently require the CPU plate backend")
     if not 0<=a.first<=last<len(seq["frames"]) or not 1<=a.workers<=16: ap.error("range/workers")
     if not a.blender.is_file(): ap.error("set --blender to blender.exe")
     assets=[]

@@ -6,3 +6,7 @@ __pycache__/
 .pytest_cache/
 *.blend[0-9]*
 /des_audit.json
+.venv/
+slurm-*.out
+*.sif
+/rcr-downloads.tar
