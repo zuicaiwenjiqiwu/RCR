@@ -52,32 +52,75 @@ def blackbody_rgb(T):
     return np.stack([np.interp(t,grid,c) for c in table.T],axis=-1)
 
 
-def sky_rgb(direction,shift,status=None,*,temperature=6500.,**options):
-    """A deterministic synthetic source, not a survey of the Milky Way.
+def _hash(x,y,z):
+    """Deterministic unsigned avalanche; no camera/frame/pixel dependence."""
+    n=(x.astype(np.uint32)*np.uint32(374761393) +
+       y.astype(np.uint32)*np.uint32(668265263) +
+       z.astype(np.uint32)*np.uint32(1274126177))
+    n=(n^(n>>16))*np.uint32(0x7feb352d)
+    n=(n^(n>>15))*np.uint32(0x846ca68b)
+    return n^(n>>16)
 
-    The source (a band and finite-angular-width star clusters) is fixed in
-    KS Cartesian direction on a stationary distant sphere. No blue horizon
-    rim is applied here. Input direction must refer to the *source*, not pixel.
+
+def _noise(x,y,z):
+    """C1 3-D value noise, continuous across all faces including the poles."""
+    i,j,k=(np.floor(t).astype(np.int32) for t in (x,y,z))
+    def smooth(f):
+        return f*f*(3-2*f)
+    u,v,w=smooth(x-i),smooth(y-j),smooth(z-k)
+    def plane(h):
+        return ((1-v)*((1-u)*_hash(i,j,h)+u*_hash(i+1,j,h))
+                + v*((1-u)*_hash(i,j+1,h)+u*_hash(i+1,j+1,h)))
+    return ((1-w)*plane(k)+w*plane(k+1))*(1./4294967296.)-.5
+
+
+def _stars(out,x,y,z,g,temperature,f,probability,gain):
+    # Compact support fits within the cell, so no 27-neighbour lookup or
+    # discontinuous tails. The unit sphere cuts these jittered 3-D kernels.
+    u,v,w=f*x+12.61,f*y-8.24,f*z+2.83
+    i,j,k=np.floor(u),np.floor(v),np.floor(w)
+    h=_hash(i,j,k)
+    sel=np.flatnonzero(h<probability*4294967296.)
+    if sel.size==0:
+        return
+    h=h[sel]
+    rnd=_hash(k[sel]+173,i[sel],j[sel]-69)
+    rad=.155+.145*((rnd>>24)/255.)
+    def axis(t,cell,bits):
+        center=rad+(1.-2.*rad)*(((rnd>>bits)&255)/255.)
+        return (t[sel]-cell[sel]-center)**2
+    r2=(axis(u,i,0)+axis(v,j,8)+axis(w,k,16))/(rad*rad)
+    lit=r2<1.
+    ids=sel[lit]
+    if ids.size==0:
+        return
+    lum=(1.-r2[lit])**4*gain*(.04+.96*((h[lit]&4095)/4095.)**4)
+    t_emit=temperature*(.65+.88*(((h[lit]>>12)&4095)/4095.))
+    out[ids]+=lum[:,None]*blackbody_rgb(g[ids]*t_emit)
+
+
+def sky_rgb(direction,shift,status=None,*,temperature=6500.,**options):
+    """A fixed synthetic emissive shell, not a survey of the Milky Way.
+
+    The source is sampled at the ray endpoint. Dust and stars are continuous
+    Cartesian fields restricted to the sphere. No blue horizon rim is applied.
     """
     d=np.asarray(direction,dtype=float)
     g=np.asarray(shift,dtype=float)
     mask=(np.asarray(status)==0) if status is not None else g>0
     out=np.zeros_like(d)
     x,y,z=d[mask].T
-    lat=.221*x+.478*y+.850*z+.035*np.sin(8*x-5*y)
-    band=np.exp(-.5*(lat/.095)**2)
-    clouds=.65+.22*np.sin(15*x+4*y-5*z)+.12*np.cos(31*y-17*z)
-    light=.007+.066*band*clouds
-    # Smooth projected constellations: three continuous angular waves with
-    # incommensurate phases. Finite spots, no pixel-dependent random noise.
-    stars=np.zeros_like(x)
-    for u,v,f in [(x+.29*z,y-.19*z,107.),(y+.31*x,z+.18*x,154.),(z+.11*y,x-.37*y,222.)]:
-        s=f*u+1.8*np.sin(17*v)+.8*np.sin(43*u)
-        t=f*v+2.3*np.sin(21*u)+np.cos(38*v)
-        stars+=np.exp(-18*(2-np.cos(s)-np.cos(t)))*(.55+.45*np.sin(89*u+131*v))**3
-    light+=stars*(.9+band)
-    t_emit=temperature*(1.+.17*np.sin(67*x+31*y+99*z))
-    out[mask]=light[:,None]*blackbody_rgb(g[mask]*t_emit)
+    redshift=g[mask]
+    dust=(_noise(4*x,4*y,4*z)+.60*_noise(11*x,11*y,11*z)
+          +.35*_noise(26*x,26*y,26*z)+.19*_noise(65*x,65*y,65*z))
+    lat=.221*x+.478*y+.850*z+.12*dust
+    band=np.exp(-.5*(lat/.104)**2+2.15*dust)
+    light=.005+.050*band+.008*dust*dust
+    rgb=light[:,None]*blackbody_rgb(redshift*temperature*(1.03+.13*dust))
+    _stars(rgb,x,y,z,redshift,temperature,13.7,.105,2.8)
+    _stars(rgb,y,-z,x,redshift,temperature,31.4,.185,1.4)
+    _stars(rgb,z,x,-y,redshift,temperature,70.3,.285,.58)
+    out[mask]=rgb
     if status is not None:
         out[np.asarray(status)>=4]=[1.,0.,1.]
     return out
