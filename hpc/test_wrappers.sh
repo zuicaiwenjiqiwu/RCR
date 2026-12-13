@@ -1,6 +1,9 @@
 #!/bin/bash
 # Exercise the exact launch arguments and failure propagation without Slurm/GPU.
 set -euo pipefail
+# Keep mocked launches hermetic, including when runtime/env.sh is sourced.
+for name in "${!RCR_@}"; do unset "$name"; done
+unset SLURM_JOB_END_TIME
 root=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd -P)
 sandbox=$(mktemp -d)
 trap 'rm -rf -- "$sandbox"' EXIT
