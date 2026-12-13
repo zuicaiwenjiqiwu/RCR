@@ -10,16 +10,17 @@ import numpy as np
 
 
 @lru_cache(maxsize=6)
-def _runtime(precision, selector):
+def _runtime(precision, selector, match=""):
     import pyopencl as cl
     if precision not in {"fp64", "mixed", "fp32"}:
         raise ValueError("unsupported precision")
     if selector not in {"cpu", "gpu"}:
         raise ValueError("RCR_CL_DEVICE must be cpu or gpu")
     dtype = cl.device_type.CPU if selector == "cpu" else cl.device_type.GPU
-    devices = [d for p in cl.get_platforms() for d in p.get_devices(dtype)]
+    devices = [d for p in cl.get_platforms() for d in p.get_devices(dtype)
+               if match.casefold() in d.name.casefold()]
     if len(devices) != 1:
-        raise RuntimeError(f"Need exactly one visible OpenCL {selector}, got {len(devices)}; isolate your device first")
+        raise RuntimeError(f"Need exactly one visible OpenCL {selector}, got {len(devices)}; set RCR_CL_MATCH to a unique allocated device name")
     dev = devices[0]
     if precision != "fp32" and "cl_khr_fp64" not in dev.extensions.split():
         raise RuntimeError("OpenCL device lacks cl_khr_fp64")
@@ -38,7 +39,7 @@ def integrate(state, directions, precision="fp64", *, sky_radius=80., max_steps=
     from beyond.physics import sky_rgb, radius, safety_radius
     from beyond.physics.rays import launch
     selector = os.getenv("RCR_CL_DEVICE", "gpu").lower()
-    cl, dev, q, kernel = _runtime(precision, selector)
+    cl, dev, q, kernel = _runtime(precision, selector, os.getenv("RCR_CL_MATCH", ""))
     real = np.float32 if precision == "fp32" else np.float64
     storage = np.float64 if precision == "fp64" else np.float32
     camera = np.ascontiguousarray([state["position"], *state["tetrad"]], dtype=real)
