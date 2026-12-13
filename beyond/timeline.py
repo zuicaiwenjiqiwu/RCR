@@ -14,11 +14,20 @@ def read_config(path=CONFIG):
     if cfg["schema"] != "rcr.horizon.v1" or cfg["accretion_disk"] is not False:
         raise ValueError("Expected rcr.horizon.v1 with disk disabled")
     d, h = cfg["duration_s"], cfg["crossing_s"]
-    keys = cfg["camera"]["keyframes"]
+    camera = cfg["camera"]
+    if "tracks" in camera:
+        if "keyframes" in camera or set(camera["tracks"]) != {"yaw", "pitch"}:
+            raise ValueError("Specify legacy keyframes or exactly two independent gaze tracks")
+        tracks = list(camera["tracks"].values())
+    else:
+        tracks = [camera["keyframes"]]
     if not (d == 45 and 23 <= h <= 29 and 0 < cfg["camera"]["hfov_deg"] < 179
-            and keys[0][0] == 0 and keys[-1][0] == d
-            and all(len(k) == 3 and all(math.isfinite(x) for x in k) for k in keys)
-            and all(a[0] < b[0] for a, b in zip(keys, keys[1:]))):
+            and all(len(keys) >= 2
+                    and all(len(k) == 3 and all(math.isfinite(x) for x in k) for k in keys)
+                    and keys[0][0] == 0 and keys[-1][0] == d
+                    and all(a[0] < b[0] for a, b in zip(keys, keys[1:]))
+                    and ("tracks" not in camera or all(abs(k[2]) < 1 for k in keys))
+                    for keys in tracks)):
         raise ValueError("Invalid film duration, crossing or camera keys")
     for settings in cfg["profiles"].values():
         if (not all(isinstance(i, int) and i > 0 for i in settings.values())
@@ -46,14 +55,27 @@ def proper_time(t, crossing, duration, tau_h, tau_end):
     return x + (y - x) * u * u * (3 - 2 * u) + span * u * (1 - u) * ((1 - u) * a - u * b)
 
 
-def gaze(keys, t):
+def gaze(keys, t, *, biased=False):
     """Yaw right positive, pitch up positive. Quintic ease with C² joins."""
     for left, right in zip(keys, keys[1:]):
         if left[0] <= t <= right[0]:
             x = (t - left[0]) / (right[0] - left[0])
+            if biased:
+                # For |bias| < 1 the time warp is monotone. The quintic still
+                # stops with zero velocity AND acceleration at every extremum.
+                x += left[2] * x * (1 - x)
             k = x ** 3 * (10 + x * (-15 + 6 * x))
+            if biased:
+                return left[1] + k * (right[1] - left[1])
             return [a + k * (b - a) for a, b in zip(left[1:], right[1:])]
     raise ValueError("Time outside camera trajectory")
+
+
+def camera_angles(camera, t):
+    """Legacy paired keys or independent [seconds, degrees, outgoing bias] tracks."""
+    if "tracks" not in camera:
+        return gaze(camera["keyframes"], t)
+    return [gaze(camera["tracks"][axis], t, biased=True) for axis in ("yaw", "pitch")]
 
 
 def proof_indices(cfg, fps):
@@ -67,7 +89,7 @@ def frame_state(worldline, cfg, fps, frame):
     h, d = cfg["crossing_s"], cfg["duration_s"]
     tau = proper_time(t, h, d, worldline.tau_horizon, worldline.tau_end)
     state = dict(worldline.sample(tau))
-    yaw, pitch = gaze(cfg["camera"]["keyframes"], t)
+    yaw, pitch = camera_angles(cfg["camera"], t)
     inside = tau >= worldline.tau_horizon
     # Status is inferred from the scenario's event, never a local sensor.
     if (state["radius"] - (1 + math.sqrt(1 - cfg["worldline"]["spin"] ** 2))) * (
