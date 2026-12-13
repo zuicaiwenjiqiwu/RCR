@@ -30,7 +30,7 @@ RCR_DEVICE=CPU python -m beyond.render --profile smoke --mode single \
 
 ## 核对结果与未验证范围
 
-- 37 项旧 Node 测试、4 项旧短片包装测试、旧 Slurm 模拟测试通过；17 项第二阶段测试（含真实 Cycles 图集透光）、8 项节点工具与 PoCL 测试通过。
+- 37 项旧 Node 测试、4 项旧短片包装测试、旧 Slurm 模拟测试通过；22 项第二阶段测试（含真实 Cycles 图集透光）、8 项节点工具与 PoCL 测试通过。
 - 独立求积和曲率测试见 `tests/test_beyond_independent_physics.py`；默认镜头穿越固有时的误差 6.12×10⁻¹¹ M；整段 1080 个观测事件的最大标架缺陷 1.18×10⁻¹⁰。计算方法参照 [Cartesian Kerr–Schild 的数值积分工作](https://arxiv.org/abs/1706.07062)。
 - 云端实际只用了 NumPy、PoCL CPU OpenCL 和 CPU Cycles。未验证这版在 RTX 5060 或交我算 A100 MIG 上的驱动精度、显存峰值或作业耗时；未提交校园作业。不能用上一部短片的 A100 数据替代今次基准。
 - 第一版物理范围是赤道自由下落轨迹和远处固定合成星空，停在内视界前的模型区间。无其他宇宙光源、吸积盘、穿越奇点或飞船解体模拟。光谱与潮汐模型的限定见 [物理验证](physics_validation.md)。
