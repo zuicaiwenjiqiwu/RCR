@@ -85,7 +85,10 @@ def opening(angle, side):
     # the tangent goes smoothly to zero; there is no front/side splice whose
     # high curvature would project as a pinched waist during a head turn.
     lateral = math.sin(angle) ** 2
-    return .649 - .223*lateral if side > 0 else .633 - .197*lateral
+    # Open the side shoulders without shifting the fore/aft apex or adding
+    # another splice. The same C-infinity lift moves the upper and lower rails apart.
+    shoulder_lift = .055 * lateral**2
+    return (.649 - .223*lateral if side > 0 else .633 - .197*lateral) + shoulder_lift
 
 
 def xyz(a, side, depth, offset):

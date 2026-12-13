@@ -60,7 +60,7 @@ class Canopy(unittest.TestCase):
                 self.assertGreater(clear.mean(), .74)
                 self.assertGreaterEqual(clear.sum(axis=0).min(), 140)
                 if yaw == 0:
-                    self.assertTrue(.75 < clear.mean() < .87)
+                    self.assertTrue(.75 < clear.mean() < .88)
 
     @unittest.skipUnless(os.getenv("RCR_TEST_CANOPY"), "set RCR_TEST_CANOPY to a Cycles atlas")
     def test_old_frame_213_smooth_mid_turn(self):
@@ -75,3 +75,15 @@ class Canopy(unittest.TestCase):
         height = (1-alpha).sum(axis=0)
         bend = height[120:280] + height[160:320] - 2*height[140:300]
         self.assertLess(np.abs(bend).max(), 7.)
+
+
+    @unittest.skipUnless(os.getenv("RCR_TEST_CANOPY"), "set RCR_TEST_CANOPY to a Cycles atlas")
+    def test_natural_gaze_frame_208_opens_both_edges(self):
+        state = dict(hfov_deg=112, yaw_deg=-65.1370848767, pitch_deg=3.0786838927)
+        sky = np.zeros((270, 480, 3), np.float32)
+        plate, _ = cockpit.cabin_layers(os.environ["RCR_TEST_CANOPY"], state, sky)
+        clear = plate[..., 3] < .05
+        rows = np.flatnonzero(clear[:, 210])
+        self.assertLessEqual(rows[0], 66)  # before: 74
+        self.assertGreaterEqual(rows[-1], 226)  # before: 218
+        self.assertGreaterEqual(clear.sum(axis=0).min(), 160)  # before: 145
