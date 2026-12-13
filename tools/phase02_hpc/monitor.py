@@ -123,7 +123,7 @@ def run(out, module, cli):
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--output", type=Path, required=True)
-    p.add_argument("--module", choices=["beyond.render", "tools.phase02_hpc.parity"], required=True)
+    p.add_argument("--module", choices=["beyond.render", "tools.phase02_hpc.parity", "tools.phase02_hpc.lightfield"], required=True)
     p.add_argument("cli", nargs=argparse.REMAINDER)
     args = p.parse_args()
     raise SystemExit(run(args.output, args.module, args.cli[1:] if args.cli[:1]==["--"] else args.cli))
