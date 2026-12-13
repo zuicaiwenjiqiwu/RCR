@@ -50,13 +50,28 @@ class Canopy(unittest.TestCase):
     @unittest.skipUnless(os.getenv("RCR_TEST_CANOPY"), "set RCR_TEST_CANOPY to a Cycles atlas")
     def test_unbroken_aperture(self):
         sky = np.zeros((270, 480, 3), np.float32)
-        for yaw in (-64, -32, 0, 32, 64):
-            for pitch in (0, 2, 3):
+        for yaw in (-66, -64, -32, 0, 32, 64, 66):
+            for pitch in (-1.8, 0, 2, 3.1):
                 state = dict(hfov_deg=112, yaw_deg=yaw, pitch_deg=pitch)
                 plate, _ = cockpit.cabin_layers(os.environ["RCR_TEST_CANOPY"], state, sky)
                 clear = plate[...,3] < .05
                 self.assertTrue(clear[135].all())
                 self.assertFalse(clear[0,240] or clear[-1,240])
-                self.assertGreater(clear.mean(), .60)
+                self.assertGreater(clear.mean(), .74)
+                self.assertGreaterEqual(clear.sum(axis=0).min(), 140)
                 if yaw == 0:
                     self.assertTrue(.75 < clear.mean() < .87)
+
+    @unittest.skipUnless(os.getenv("RCR_TEST_CANOPY"), "set RCR_TEST_CANOPY to a Cycles atlas")
+    def test_old_frame_213_smooth_mid_turn(self):
+        # Freeze the original pose, not frame 213 of any future camera track.
+        state = dict(hfov_deg=112, yaw_deg=-57.375, pitch_deg=2.689453125)
+        sky = np.zeros((270, 480, 3), np.float32)
+        plate, _ = cockpit.cabin_layers(os.environ["RCR_TEST_CANOPY"], state, sky)
+        alpha = plate[..., 3]
+        self.assertGreaterEqual((alpha < .05).sum(axis=0).min(), 148)
+        # 20px second differences measure the visible kink. Exclude corners
+        # where the projection may intersect the top/bottom of the screen.
+        height = (1-alpha).sum(axis=0)
+        bend = height[120:280] + height[160:320] - 2*height[140:300]
+        self.assertLess(np.abs(bend).max(), 7.)

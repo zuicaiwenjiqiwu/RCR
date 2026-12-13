@@ -81,12 +81,11 @@ def object_in(collection, data, name):
 
 
 def opening(angle, side):
-    # Front arch: the compressed polar height tapers around the pilot, then
-    # opens again at the shoulders. No animation, tracking or view-dependent matte.
-    c = math.cos(angle)
-    blend = .5 * (c + .505 + math.hypot(c-.505,.07))
-    arch = .733*(1.-.12*(1.-c*c)) if side > 0 else .697
-    return arch * blend
+    # A single elliptic harmonic around the whole pressure ring. At the side
+    # the tangent goes smoothly to zero; there is no front/side splice whose
+    # high curvature would project as a pinched waist during a head turn.
+    lateral = math.sin(angle) ** 2
+    return .649 - .223*lateral if side > 0 else .633 - .197*lateral
 
 
 def xyz(a, side, depth, offset):
