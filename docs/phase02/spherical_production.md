@@ -2,27 +2,21 @@
 
 这是已选定的球形罩、自然转头版本，不是 20 秒《掠过黑洞》。正式文件目标 **1920×1080、24 fps、1080 帧、45 秒**。先用 960×540 验证帧外观和设备，再用 1080p 代表帧实测。云端 PoCL 不等于 NVIDIA；旧片 18 分 50 秒和低清样片耗时不能外推为本片时长。
 
-## 1. 在已部署的目录旁导入，不覆盖旧工程
+## 1. 从统一仓库获取源码
 
-将交付 ZIP 解压，在 Windows PowerShell 用下面的命令上传 Git bundle，把变量值换成你的超算账号：
-
-```powershell
-$HpcUser = "你的超算用户名"
-scp .\RCR-spherical-hpc.bundle "${HpcUser}@sylogin.hpc.sjtu.edu.cn:~/"
-```
-
-在思源一号登录节点执行。若旧仓库不在 `$HOME/projects/RCR-hpc`，替换第一行路径：
+已有交我算上的 RCR 克隆时，在原仓库内执行；不需要重新上传 bundle，也不需要单独新建工作区。先确认当前没有未提交的改动，再切到统一分支：
 
 ```bash
-cd "$HOME/projects/RCR-hpc"
-git fetch origin hpc/flyby-slurm
-git bundle verify "$HOME/RCR-spherical-hpc.bundle"
-git fetch "$HOME/RCR-spherical-hpc.bundle" refs/heads/phase02/spherical-hpc:refs/heads/phase02/spherical-hpc
-git worktree add ../RCR-spherical-hpc phase02/spherical-hpc
-cd ../RCR-spherical-hpc
+git status --short
+git fetch origin
+git switch main
+git pull --ff-only origin main
 git lfs install --local && git lfs pull && git lfs fsck
 git log -1 --oneline
 ```
+
+首次部署可从 [GitHub 主分支](https://github.com/zuicaiwenjiqiwu/RCR/tree/main) 克隆。旧 `phase02/spherical-hpc` 保留用于复现既有结果，不再是默认部署入口。
+
 
 ## 2. 复用上次的环境，先做调试作业
 

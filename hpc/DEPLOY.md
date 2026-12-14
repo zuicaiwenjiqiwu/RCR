@@ -8,7 +8,7 @@
 
 ```bash
 git lfs install
-git clone --branch hpc/flyby-slurm https://github.com/zuicaiwenjiqiwu/RCR.git RCR-flyby
+git clone --branch main https://github.com/zuicaiwenjiqiwu/RCR.git RCR-flyby
 cd RCR-flyby
 git lfs pull
 git lfs fsck

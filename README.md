@@ -1,5 +1,7 @@
 # RCR · 相对论电影渲染引擎 0.4
 
+日常开发与部署统一使用 `main`。20 秒飞掠、45 秒球形舷窗和 V2 虫洞静帧共享这一个仓库，渲染入口与依赖保持独立。
+
 ## V2 · 旋转虫洞静帧
 
 V2 新增独立的虫洞光线追迹、双侧天球、合成星云和相机成像模块，不改变原有 Kerr 黑洞流水线。当前验收范围是 CPU 静帧：无星云星空、暖色发射星云、冷色散射星云和旋转虫洞。默认星场是可复现的合成数据，不是 Gaia 实测星表；本阶段不生成视频，也未验收 GPU。
@@ -17,7 +19,7 @@ python -m unittest discover -s tests -p 'test_rcr_v2_*.py' -v
 
 ## 已有 Kerr 黑洞渲染
 
-**45 秒《越过视界》：** [第二阶段运行手册](docs/phase02/development_plan.md) 提供跨视界自由落体、前窗和侧窗、真实状态 HUD、角度检查、Slurm 与音视频验收命令。快速检查：`python -m beyond.render --mode single --profile smoke --frame 312 --output output/horizon-smoke`。
+**45 秒《越过视界》：** [第二阶段运行手册](docs/phase02/spherical_production.md) 提供跨视界自由落体、前窗和侧窗、真实状态 HUD、角度检查、Slurm 与音视频验收命令。快速检查：`python -m beyond.render --mode single --profile smoke --frame 312 --output output/horizon-smoke`。
 
 **20 秒短片《掠过黑洞》：** 在交我算运行 960×540、24 fps 的端到端测试，请从 [Slurm 部署指南](hpc/DEPLOY.md) 开始。指南含 Git LFS、Linux 环境、单帧／代表性帧／全片命令及可续跑步骤。下文的 6 秒示例仍可用于独立验证基础引擎。
 
