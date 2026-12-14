@@ -1,5 +1,22 @@
 # RCR · 相对论电影渲染引擎 0.4
 
+## V2 · 旋转虫洞静帧
+
+V2 新增独立的虫洞光线追迹、双侧天球、合成星云和相机成像模块，不改变原有 Kerr 黑洞流水线。当前验收范围是 CPU 静帧：无星云星空、暖色发射星云、冷色散射星云和旋转虫洞。默认星场是可复现的合成数据，不是 Gaia 实测星表；本阶段不生成视频，也未验收 GPU。
+
+在仓库根目录使用 Python 3.12（Windows 可将 `python` 替换为 `py -3.12`）：
+
+```powershell
+python -m pip install -r rcr_v2/requirements.txt
+python -m rcr_v2.render --scene all --width 512 --height 288 --samples 3 --refine 5 --hfov 102 --yaw 2.0 --output output/v2-stills --diagnostics
+python -m rcr_v2.render --scene nebula --side -1 --width 512 --height 288 --output output/v2-cool
+python -m unittest discover -s tests -p 'test_rcr_v2_*.py' -v
+```
+
+详见 [V2 使用手册](docs/v2/README.md)、[验收清单](docs/v2/VALIDATION_CHECKLIST.md)和[调研出处](docs/research/README.md)。论文 PDF、第三方仓库副本、星表和渲染输出不纳入 Git。
+
+## 已有 Kerr 黑洞渲染
+
 **45 秒《越过视界》：** [第二阶段运行手册](docs/phase02/development_plan.md) 提供跨视界自由落体、前窗和侧窗、真实状态 HUD、角度检查、Slurm 与音视频验收命令。快速检查：`python -m beyond.render --mode single --profile smoke --frame 312 --output output/horizon-smoke`。
 
 **20 秒短片《掠过黑洞》：** 在交我算运行 960×540、24 fps 的端到端测试，请从 [Slurm 部署指南](hpc/DEPLOY.md) 开始。指南含 Git LFS、Linux 环境、单帧／代表性帧／全片命令及可续跑步骤。下文的 6 秒示例仍可用于独立验证基础引擎。
