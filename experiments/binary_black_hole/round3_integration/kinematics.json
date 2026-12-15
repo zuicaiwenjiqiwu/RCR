@@ -1,0 +1,138 @@
+{
+  "schema": "rcr.bbh.e27-kinematics-audit/1",
+  "sample_sha256": "c598e92a519b372c1a6dfcf532b74bb36e0310a47ab366ffdd21603aaf8e377e",
+  "common_et_coordinate_time_M": 898.711912089024,
+  "number_of_uniform_times": 2001,
+  "offset_range_M": [
+    -17.0,
+    4.0
+  ],
+  "center_fd_half_step_M": 0.0001,
+  "records": {
+    "adm-v1": {
+      "sampled_max_boost_c": 0.22430111319632243,
+      "max_boost_at_offset_M": -10.0595,
+      "sampled_max_boost_minus_center_derivative_c": 0.1404165652860359,
+      "max_difference_at_offset_M": -3.234499999999999,
+      "center_derivative_fd_max_vector_error": 1.837996548522727e-10,
+      "sampled_all_boosts_subluminal": true,
+      "configuration": {
+        "mass": {
+          "start": -8.0,
+          "end": 3.0,
+          "shape": "quintic"
+        },
+        "spin": {
+          "start": -8.0,
+          "end": 3.0,
+          "shape": "quintic"
+        },
+        "center": {
+          "start": -8.0,
+          "end": 3.0,
+          "shape": "quintic"
+        },
+        "boost": {
+          "start": -8.0,
+          "end": 3.0,
+          "shape": "quintic"
+        },
+        "boost_rule": "independent"
+      }
+    },
+    "early": {
+      "sampled_max_boost_c": 0.2240247021366275,
+      "max_boost_at_offset_M": -11.603,
+      "sampled_max_boost_minus_center_derivative_c": 0.12490797815431856,
+      "max_difference_at_offset_M": -5.513,
+      "center_derivative_fd_max_vector_error": 1.6459666113432357e-10,
+      "sampled_all_boosts_subluminal": true,
+      "configuration": {
+        "mass": {
+          "start": -12.0,
+          "end": 3.0,
+          "shape": "quintic"
+        },
+        "spin": {
+          "start": -12.0,
+          "end": 3.0,
+          "shape": "quintic"
+        },
+        "center": {
+          "start": -12.0,
+          "end": 3.0,
+          "shape": "quintic"
+        },
+        "boost": {
+          "start": -12.0,
+          "end": 3.0,
+          "shape": "quintic"
+        },
+        "boost_rule": "independent"
+      }
+    },
+    "staggered": {
+      "sampled_max_boost_c": 0.22411447270928572,
+      "max_boost_at_offset_M": -11.245999999999999,
+      "sampled_max_boost_minus_center_derivative_c": 0.14387468461203512,
+      "max_difference_at_offset_M": -5.208499999999999,
+      "center_derivative_fd_max_vector_error": 1.7586015410154213e-10,
+      "sampled_all_boosts_subluminal": true,
+      "configuration": {
+        "mass": {
+          "start": -8.0,
+          "end": 3.0,
+          "shape": "septic"
+        },
+        "spin": {
+          "start": -8.0,
+          "end": 1.0,
+          "shape": "septic"
+        },
+        "center": {
+          "start": -12.0,
+          "end": 3.0,
+          "shape": "septic"
+        },
+        "boost": {
+          "start": -12.0,
+          "end": 3.0,
+          "shape": "septic"
+        },
+        "boost_rule": "independent"
+      }
+    },
+    "staggered-kinematic": {
+      "sampled_max_boost_c": 0.24760668538500122,
+      "max_boost_at_offset_M": -6.982999999999999,
+      "sampled_max_boost_minus_center_derivative_c": 0.0,
+      "max_difference_at_offset_M": -17.0,
+      "center_derivative_fd_max_vector_error": 1.7586015410154213e-10,
+      "sampled_all_boosts_subluminal": true,
+      "configuration": {
+        "mass": {
+          "start": -8.0,
+          "end": 3.0,
+          "shape": "septic"
+        },
+        "spin": {
+          "start": -8.0,
+          "end": 1.0,
+          "shape": "septic"
+        },
+        "center": {
+          "start": -12.0,
+          "end": 3.0,
+          "shape": "septic"
+        },
+        "boost": {
+          "start": -12.0,
+          "end": 3.0,
+          "shape": "septic"
+        },
+        "boost_rule": "center_derivative"
+      }
+    }
+  },
+  "limits": "A sampled coordinate consistency check, not causality, field equations, or proof of a valid dynamical spacetime."
+}
