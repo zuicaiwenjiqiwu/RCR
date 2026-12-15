@@ -52,6 +52,9 @@ def paired(root, times=TIMES):
         common = (s==1)&(h==1)
         both_emit=np.isfinite(a[1])&np.isfinite(b[1])
         peak=float(max(a[2].max(),b[2].max()))
+        # Red is the untinted bolometric relative contribution (see E37 disk transfer).
+        # These are screen-space means, not absolute luminosities or sky solid-angle integrals.
+        re=(float(np.mean(a[2][...,0])),float(np.mean(b[2][...,0])))
         rel_disk = np.linalg.norm(a[2]-b[2],axis=-1)/peak if peak>0 else np.zeros(s.shape)
         pairs.append(dict(time_M=t, size_hw=list(s.shape), v1_sphere=int((s==1).sum()),
                           wide_sphere=int((h==1).sum()), common_sphere=int(common.sum()),
@@ -59,6 +62,9 @@ def paired(root, times=TIMES):
                           causal_unknown_either=int((~common).sum()),
                           status_disagreements=int((s!=h).sum()),
                           peak_linear_disk_radiance=peak,
+                          mean_disk_red={"v1":re[0],"wide":re[1]},
+                          mean_relative_disk_red_difference=(
+                              (re[1]-re[0])/re[0] if re[0]>0 else None),
                           paired_disk_radiance_diff_rms=float(np.sqrt(np.mean(rel_disk**2))),
                           common_sphere_disk_radiance_diff_rms=(
                               float(np.sqrt(np.mean(rel_disk[common]**2))) if common.any() else None)))
