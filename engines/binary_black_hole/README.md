@@ -15,6 +15,10 @@ python -m rcr test binary_black_hole
 
 默认 time 为相机事件 $903M$，duration 为坐标回溯时长 $16M$，steps 为 128，需为 4 的正整数倍。可追加 `--set time=500 --set steps=256`。诊断段需给中心差分留出时间余量。输出 orbit.csv 给出过渡前的两中心轨道与两种权重（合并段实际中心另乘 $1-W$），ray.csv 为最细步长的坐标、协变动量、局域能量和残差，psi4_22.csv 为原始有限半径曲率模式，validation.json 汇总误差和失效网格数。模型不判定捕获，不生成成片。
 
+## ADM-SKS 第一轮研发
+
+第一轮实验冻结原 ADM-SKS V1；原有 `probe` 仍使用原始 SKS。新增实验各自复用同一数据样本与基准，详情见[复现与验收总表](../../experiments/binary_black_hole/adm_sks_round1.md)。本轮不推进生产镜头、共同事件视界拓扑，也不求解完整的爱因斯坦场方程。
+
 ## 数值来源与重建
 
 [Wardell、Hinder、Bentivegna 2016，Zenodo 155394 v1](https://zenodo.org/records/155394)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。[案例与各模拟组件引用](https://einsteintoolkit.org/gallery/bbh/index.html)。附带样本是衍生子集，固定原始 tar.xz 的 SHA-256，按时间重排 6 段数据。保留穿刺点平面坐标（$t\le800M$ 每八行取一行，之后原频率至共同视界后约 $10M$）、第三视界首次面积为正和末行的面积、自旋、质量，以及所有 3088 个半径 100 的 $\Psi_{4,22}$ 样本。曲率未积分为应变，剔除 $t\le300M$ 后取模长峰值仅供诊断。提取坐标时含传播延迟，不与共同视界时刻直接对齐。
