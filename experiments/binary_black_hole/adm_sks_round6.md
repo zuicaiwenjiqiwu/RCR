@@ -42,3 +42,7 @@ bash deploy/slurm/binary_black_hole/e49.sh --dry-run output/r6-hpc-smoke smoke
 | E43 / E44 / E47 | [电影场景、出处和脚本](film_scene/README.md)。960 个相机采样时刻在两个度规窗口均通过类时和正交检验；星云、恒星是共享的程序化天幕；声化为独立 NR 主模。 |
 | E46 A100 MIG | 短测试入口和预演已验证。现有 SSH 不支持免交互登录，实际未提交。E46 先测 E39 FP64 一致性后测两帧，RTX 结果不代替 A100 数据。 |
 | E49 预演 | 电影输出和 Slurm 脚本分开验证；本机 GPU 与交我算实际运行状态单独列出。 |
+
+### E50：独立视界敏感性检查
+
+`python -m experiments.binary_black_hole.round4_horizon.e50 output/e50.json`。保持 V1 和 CFL，终面椭球半径按同一比例改变 ±0.5%，检查负区 6/26 邻接均有两个分量且外边界为正的第一个采样时刻。0.25M 为采样间距，输出是固定网格诊断，不是事件视界位置或拓扑证明。原始切片计数见 [E50 JSON](round4_horizon/e50_seed_sensitivity.json)。它不为电影出口生成捕获掩膜。
