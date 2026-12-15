@@ -9,7 +9,7 @@ from engines.binary_black_hole.physics.orbit import Orbit
 from engines.binary_black_hole.physics.candidates import Candidate
 from engines.binary_black_hole.physics.metric import FLAT, kerr_term
 from engines.binary_black_hole.optics.jacobi import trace_beam
-from engines.binary_black_hole.optics.diagnostic_map import ray_grid, magnification, pixel_grid, Status
+from experiments.binary_black_hole.round2_optics.diagnostic_map import ray_grid, magnification, pixel_grid, Status
 
 SAMPLE = Path(__file__).resolve().parents[3]/"engines/binary_black_hole/examples/gw150914.npz"
 

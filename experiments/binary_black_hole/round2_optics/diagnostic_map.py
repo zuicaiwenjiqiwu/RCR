@@ -2,7 +2,7 @@
 
 import numpy as np
 
-from ..physics.ray import tetrad
+from engines.binary_black_hole.physics.ray import tetrad
 from experiments.binary_black_hole.causal.rays import rhs, Status
 
 
@@ -27,7 +27,7 @@ def ray_grid(model,time,uv, *, max_step=.16, duration=28., radius=13., position=
     c = (e[0]-direction@e[1:])@g
     state=np.column_stack([np.broadcast_to(position,(len(c),3)),c])
     status=np.zeros(len(c), np.int8)
-    reasons=np.zeros(len(c),np.int8)  # 0 time budget; 1 background crossing; 2 unresolved inner excision; 3 invalid/integration error
+    reasons=np.zeros(len(c),np.int8)  # 0 time budget; 1 background crossing; 2 untrusted state-size guard; 3 invalid/integration error
     travel=np.zeros(len(c))
     peak=np.zeros(len(c))
     redshift=np.full(len(c),np.nan)

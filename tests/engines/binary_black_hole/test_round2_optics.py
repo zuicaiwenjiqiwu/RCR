@@ -4,7 +4,7 @@ import numpy as np
 
 from experiments.binary_black_hole.round2_optics.run import Single
 from engines.binary_black_hole.optics.jacobi import camera_basis, geometry, screen_tidal, trace_beam
-from engines.binary_black_hole.optics.diagnostic_map import pixel_grid, ray_grid, magnification, Status
+from experiments.binary_black_hole.round2_optics.diagnostic_map import pixel_grid, ray_grid, magnification, Status
 
 
 class OpticsTest(unittest.TestCase):
