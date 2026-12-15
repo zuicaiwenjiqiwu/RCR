@@ -46,3 +46,15 @@ bash deploy/slurm/binary_black_hole/e49.sh --dry-run output/r6-hpc-smoke smoke
 ### E50：独立视界敏感性检查
 
 `python -m experiments.binary_black_hole.round4_horizon.e50 output/e50.json`。保持 V1 和 CFL，终面椭球半径按同一比例改变 ±0.5%，检查负区 6/26 邻接均有两个分量且外边界为正的第一个采样时刻。0.25M 为采样间距，输出是固定网格诊断，不是事件视界位置或拓扑证明。原始切片计数见 [E50 JSON](round4_horizon/e50_seed_sensitivity.json)。它不为电影出口生成捕获掩膜。
+
+| 网格 | 终面 ×0.995 | ×1 | ×1.005 |
+|---|---:|---:|---:|
+| 20³ | 885.00M | 885.00M | 884.75M |
+| 26³ | 883.75M | 883.75M | 883.75M |
+| 32³ | 至 883M 未检出 | 至 883M 未检出 | 至 883M 未检出 |
+
+网格变化对首次检出的影响大于这组小幅种子扰动。不能从“细网格未检出”推出没有分裂。
+
+## 自动验收
+
+云端 `python -m rcr test binary_black_hole` 含 PoCL：106 项运行，105 通过、1 跳过。全仓库 CPU 回归：182 项运行，167 通过、15 跳过；使用带 OpenEXR 支持的 OpenCV 4.11，开启 `OPENCV_IO_ENABLE_OPENEXR=1`。另以 PoCL 实追迹 898M 附近三帧，验证了单独的引力波叠层和连续序列输出。
