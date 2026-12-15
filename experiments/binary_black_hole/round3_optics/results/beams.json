@@ -1,0 +1,1130 @@
+{
+  "denominator_floor": 1e-12,
+  "camera_time": 898.0,
+  "common_accepted": [
+    [
+      5,
+      13
+    ],
+    [
+      5,
+      19
+    ],
+    [
+      6,
+      30
+    ],
+    [
+      8,
+      0
+    ],
+    [
+      18,
+      28
+    ],
+    [
+      23,
+      31
+    ],
+    [
+      27,
+      12
+    ],
+    [
+      29,
+      5
+    ]
+  ],
+  "weighted_means": {
+    "frozen": {
+      "samples": 8,
+      "weighted_ricci_sq": 2.2027249786580767e-05,
+      "weighted_weyl_sq": 0.006884158091885945
+    },
+    "staggered-kinematic": {
+      "samples": 8,
+      "weighted_ricci_sq": 4.1168087426125167e-05,
+      "weighted_weyl_sq": 0.007336016102993177
+    },
+    "wide": {
+      "samples": 8,
+      "weighted_ricci_sq": 1.5756224540090873e-05,
+      "weighted_weyl_sq": 0.006791755748665681
+    }
+  },
+  "rows": [
+    {
+      "model": "frozen",
+      "index": [
+        5,
+        13
+      ],
+      "uv": [
+        -0.15625,
+        0.65625
+      ],
+      "stencil": 0.006,
+      "status": "finite_sphere",
+      "travel": 32.28843212704618,
+      "xyz": [
+        -12.068690261386255,
+        1.0738127763358012,
+        -4.7110127887852915
+      ],
+      "affine": 31.72989316683138,
+      "ricci_l1": 0.017055190008247526,
+      "weyl_l1": 0.37219317986074657,
+      "j_ricci": 1.9358272569970385e-05,
+      "j_weyl": 0.007995653862118417,
+      "eta_optical": 0.045823488798555106,
+      "squared_integral_ratio": 0.002421099375210008,
+      "eta_denominator_flag": "ok",
+      "squared_denominator_flag": "ok",
+      "max_defects": [
+        5.507616714777409e-05,
+        3.767609232666058e-05,
+        4.406501076814617e-05,
+        7.057438674608341e-07
+      ],
+      "jacobi_det": -742.7196361588811,
+      "jacobi_parity_reversals_sampled": 1,
+      "endpoint_difference_M": 2.40595202097108e-05
+    },
+    {
+      "model": "frozen",
+      "index": [
+        5,
+        13
+      ],
+      "uv": [
+        -0.15625,
+        0.65625
+      ],
+      "stencil": 0.003,
+      "status": "finite_sphere",
+      "travel": 32.2884344896718,
+      "xyz": [
+        -12.068686809462488,
+        1.0738162154553765,
+        -4.7110208480255515
+      ],
+      "affine": 31.729895796772865,
+      "ricci_l1": 0.017054639022029527,
+      "weyl_l1": 0.37219374012508855,
+      "j_ricci": 1.9357790527477766e-05,
+      "j_weyl": 0.00799568817525732,
+      "eta_optical": 0.045821939445563294,
+      "squared_integral_ratio": 0.0024210286973647254,
+      "eta_denominator_flag": "ok",
+      "squared_denominator_flag": "ok",
+      "max_defects": [
+        3.751150663344154e-05,
+        3.176429146453663e-05,
+        4.431354584744085e-05,
+        7.100591018979752e-07
+      ],
+      "jacobi_det": -742.7300145327121,
+      "jacobi_parity_reversals_sampled": 1,
+      "endpoint_difference_M": 1.4684082811510823e-05
+    },
+    {
+      "model": "frozen",
+      "index": [
+        5,
+        19
+      ],
+      "uv": [
+        0.21875,
+        0.65625
+      ],
+      "stencil": 0.006,
+      "status": "finite_sphere",
+      "travel": 32.128788817079176,
+      "xyz": [
+        -12.274923497299078,
+        -0.335223820000627,
+        -4.2677720330354125
+      ],
+      "affine": 31.66949560944565,
+      "ricci_l1": 0.01874884743542218,
+      "weyl_l1": 0.3691906571642097,
+      "j_ricci": 2.5236092020100368e-05,
+      "j_weyl": 0.00798350324033159,
+      "eta_optical": 0.05078364544605205,
+      "squared_integral_ratio": 0.0031610298462222707,
+      "eta_denominator_flag": "ok",
+      "squared_denominator_flag": "ok",
+      "max_defects": [
+        6.74040808429816e-05,
+        5.3203002912588504e-05,
+        5.224823969440795e-05,
+        1.1112661052643802e-06
+      ],
+      "jacobi_det": -623.8468573621597,
+      "jacobi_parity_reversals_sampled": 1,
+      "endpoint_difference_M": 3.409367650566093e-05
+    },
+    {
+      "model": "frozen",
+      "index": [
+        6,
+        30
+      ],
+      "uv": [
+        0.90625,
+        0.59375
+      ],
+      "stencil": 0.006,
+      "status": "finite_sphere",
+      "travel": 24.803017760679,
+      "xyz": [
+        -9.600686465702628,
+        7.544134074463507,
+        4.462382822415957
+      ],
+      "affine": 25.564138754864107,
+      "ricci_l1": 0.010808446141243728,
+      "weyl_l1": 0.1545152462976835,
+      "j_ricci": 1.1855830043668595e-05,
+      "j_weyl": 0.0014783808950892675,
+      "eta_optical": 0.06995067736177027,
+      "squared_integral_ratio": 0.008019469192986775,
+      "eta_denominator_flag": "ok",
+      "squared_denominator_flag": "ok",
+      "max_defects": [
+        2.6857517052594144e-05,
+        2.0518314781337033e-05,
+        1.8708112521137465e-05,
+        2.84757670778249e-07
+      ],
+      "jacobi_det": 540.3894441990446,
+      "jacobi_parity_reversals_sampled": 0,
+      "endpoint_difference_M": 5.0490213874424606e-05
+    },
+    {
+      "model": "frozen",
+      "index": [
+        8,
+        0
+      ],
+      "uv": [
+        -0.96875,
+        0.46875
+      ],
+      "stencil": 0.006,
+      "status": "finite_sphere",
+      "travel": 24.6242795646771,
+      "xyz": [
+        -9.676453608138901,
+        -7.797722454785993,
+        3.815988743125676
+      ],
+      "affine": 25.88552103594499,
+      "ricci_l1": 0.00630847847313134,
+      "weyl_l1": 0.14774200866941778,
+      "j_ricci": 5.833536232542099e-06,
+      "j_weyl": 0.0012752847821569065,
+      "eta_optical": 0.042699287291043705,
+      "squared_integral_ratio": 0.004574300826107059,
+      "eta_denominator_flag": "ok",
+      "squared_denominator_flag": "ok",
+      "max_defects": [
+        1.321685398902664e-05,
+        1.115898360160017e-05,
+        1.3966024464573401e-05,
+        1.5918569137591404e-07
+      ],
+      "jacobi_det": 581.8051629494089,
+      "jacobi_parity_reversals_sampled": 0,
+      "endpoint_difference_M": 5.000868159163084e-05
+    },
+    {
+      "model": "frozen",
+      "index": [
+        18,
+        28
+      ],
+      "uv": [
+        0.78125,
+        -0.15625
+      ],
+      "stencil": 0.006,
+      "status": "finite_sphere",
+      "travel": 33.39194699490981,
+      "xyz": [
+        -12.094745925473427,
+        -4.742247871328519,
+        0.4777092474759977
+      ],
+      "affine": 32.49305315885449,
+      "ricci_l1": 0.025905106758635266,
+      "weyl_l1": 0.46074296471069687,
+      "j_ricci": 5.52093034915113e-05,
+      "j_weyl": 0.014236917490690575,
+      "eta_optical": 0.05622463877424853,
+      "squared_integral_ratio": 0.0038778972714853684,
+      "eta_denominator_flag": "ok",
+      "squared_denominator_flag": "ok",
+      "max_defects": [
+        9.454586997957442e-05,
+        9.429824292134237e-05,
+        9.905210736194103e-05,
+        3.8119087608021185e-06
+      ],
+      "jacobi_det": -1862.038237257706,
+      "jacobi_parity_reversals_sampled": 1,
+      "endpoint_difference_M": 2.690309283636311e-05
+    },
+    {
+      "model": "frozen",
+      "index": [
+        23,
+        31
+      ],
+      "uv": [
+        0.96875,
+        -0.46875
+      ],
+      "stencil": 0.006,
+      "status": "finite_sphere",
+      "travel": 26.183339236304313,
+      "xyz": [
+        -10.664414753802085,
+        6.793450213437611,
+        -3.019816576620664
+      ],
+      "affine": 26.77559783856624,
+      "ricci_l1": 0.013064913825552422,
+      "weyl_l1": 0.1860489686160983,
+      "j_ricci": 1.7486811300711503e-05,
+      "j_weyl": 0.0022492464110220223,
+      "eta_optical": 0.07022298442573549,
+      "squared_integral_ratio": 0.007774520041477257,
+      "eta_denominator_flag": "ok",
+      "squared_denominator_flag": "ok",
+      "max_defects": [
+        7.397213911243021e-05,
+        5.465059296705377e-05,
+        3.6764642451392326e-05,
+        5.499724861166705e-07
+      ],
+      "jacobi_det": 507.9649987223155,
+      "jacobi_parity_reversals_sampled": 0,
+      "endpoint_difference_M": 6.21939082286267e-05
+    },
+    {
+      "model": "frozen",
+      "index": [
+        27,
+        12
+      ],
+      "uv": [
+        -0.21875,
+        -0.71875
+      ],
+      "stencil": 0.006,
+      "status": "finite_sphere",
+      "travel": 33.78993309766017,
+      "xyz": [
+        -11.098656330467902,
+        2.1351674567631442,
+        6.423463831122917
+      ],
+      "affine": 32.529741101259795,
+      "ricci_l1": 0.017774248034222364,
+      "weyl_l1": 0.45167506918643774,
+      "j_ricci": 2.2466864611175622e-05,
+      "j_weyl": 0.012102170870624861,
+      "eta_optical": 0.03935184659679699,
+      "squared_integral_ratio": 0.001856432606294511,
+      "eta_denominator_flag": "ok",
+      "squared_denominator_flag": "ok",
+      "max_defects": [
+        8.687351711077814e-05,
+        5.461385842531197e-05,
+        6.708109988040611e-05,
+        1.3029123894989225e-06
+      ],
+      "jacobi_det": -1934.7317830102334,
+      "jacobi_parity_reversals_sampled": 1,
+      "endpoint_difference_M": 3.732672966832873e-05
+    },
+    {
+      "model": "frozen",
+      "index": [
+        29,
+        5
+      ],
+      "uv": [
+        -0.65625,
+        -0.84375
+      ],
+      "stencil": 0.006,
+      "status": "finite_sphere",
+      "travel": 26.01379853052742,
+      "xyz": [
+        -10.728257378511167,
+        -4.366698250987085,
+        -5.902240253094329
+      ],
+      "affine": 27.025942411873295,
+      "ricci_l1": 0.006104074455129765,
+      "weyl_l1": 0.16924116783905907,
+      "j_ricci": 6.350717945924592e-06,
+      "j_weyl": 0.0016651912227741651,
+      "eta_optical": 0.03606731466740097,
+      "squared_integral_ratio": 0.00381380700250417,
+      "eta_denominator_flag": "ok",
+      "squared_denominator_flag": "ok",
+      "max_defects": [
+        1.3673692418522338e-05,
+        1.3195353265660348e-05,
+        1.5238919591653577e-05,
+        2.04281961489923e-07
+      ],
+      "jacobi_det": 574.4946758618946,
+      "jacobi_parity_reversals_sampled": 0,
+      "endpoint_difference_M": 2.1252521881985167e-05
+    },
+    {
+      "model": "staggered-kinematic",
+      "index": [
+        5,
+        13
+      ],
+      "uv": [
+        -0.15625,
+        0.65625
+      ],
+      "stencil": 0.006,
+      "status": "finite_sphere",
+      "travel": 32.41738868464106,
+      "xyz": [
+        -11.98880524226594,
+        1.1912201447381676,
+        -4.883599433797428
+      ],
+      "affine": 31.790758852251592,
+      "ricci_l1": 0.019649199590011462,
+      "weyl_l1": 0.3779924910634034,
+      "j_ricci": 3.0086697207014306e-05,
+      "j_weyl": 0.008249220608272005,
+      "eta_optical": 0.051983042135923176,
+      "squared_integral_ratio": 0.003647216947604057,
+      "eta_denominator_flag": "ok",
+      "squared_denominator_flag": "ok",
+      "max_defects": [
+        2.9794918876328392e-05,
+        3.092378031510634e-05,
+        4.628971512321556e-05,
+        7.390524669331766e-07
+      ],
+      "jacobi_det": -816.5250535010775,
+      "jacobi_parity_reversals_sampled": 1,
+      "endpoint_difference_M": 3.276266757518364e-05
+    },
+    {
+      "model": "staggered-kinematic",
+      "index": [
+        5,
+        13
+      ],
+      "uv": [
+        -0.15625,
+        0.65625
+      ],
+      "stencil": 0.003,
+      "status": "finite_sphere",
+      "travel": 32.41739047337071,
+      "xyz": [
+        -11.988801034713692,
+        1.191223909781619,
+        -4.883608844575127
+      ],
+      "affine": 31.790761405240573,
+      "ricci_l1": 0.019649808938921702,
+      "weyl_l1": 0.377992046342102,
+      "j_ricci": 3.0087767878964236e-05,
+      "j_weyl": 0.008249206001177397,
+      "eta_optical": 0.05198471536392495,
+      "squared_integral_ratio": 0.0036473531967403717,
+      "eta_denominator_flag": "ok",
+      "squared_denominator_flag": "ok",
+      "max_defects": [
+        4.508491796737477e-05,
+        3.193982559107633e-05,
+        4.408857820370482e-05,
+        7.445686247102568e-07
+      ],
+      "jacobi_det": -816.520246178144,
+      "jacobi_parity_reversals_sampled": 1,
+      "endpoint_difference_M": 2.1818900064123395e-05
+    },
+    {
+      "model": "staggered-kinematic",
+      "index": [
+        5,
+        19
+      ],
+      "uv": [
+        0.21875,
+        0.65625
+      ],
+      "stencil": 0.006,
+      "status": "finite_sphere",
+      "travel": 32.45170958389115,
+      "xyz": [
+        -12.078976528027653,
+        -0.46672021027912225,
+        -4.783356382361035
+      ],
+      "affine": 31.93022614307892,
+      "ricci_l1": 0.022802927294851,
+      "weyl_l1": 0.3842442532962714,
+      "j_ricci": 4.27209311999323e-05,
+      "j_weyl": 0.00855303706317217,
+      "eta_optical": 0.0593448752954252,
+      "squared_integral_ratio": 0.004994825917904752,
+      "eta_denominator_flag": "ok",
+      "squared_denominator_flag": "ok",
+      "max_defects": [
+        5.898137814598939e-05,
+        4.827561862813523e-05,
+        5.239112286492542e-05,
+        1.1329647697302936e-06
+      ],
+      "jacobi_det": -801.2553666268631,
+      "jacobi_parity_reversals_sampled": 1,
+      "endpoint_difference_M": 3.0259296180214743e-05
+    },
+    {
+      "model": "staggered-kinematic",
+      "index": [
+        6,
+        30
+      ],
+      "uv": [
+        0.90625,
+        0.59375
+      ],
+      "stencil": 0.006,
+      "status": "finite_sphere",
+      "travel": 24.987497478517415,
+      "xyz": [
+        -9.75918118656502,
+        7.399578469958728,
+        4.359428980350373
+      ],
+      "affine": 25.79421650112817,
+      "ricci_l1": 0.014605242251429729,
+      "weyl_l1": 0.15975882841229164,
+      "j_ricci": 2.570428518341844e-05,
+      "j_weyl": 0.0015712525621661155,
+      "eta_optical": 0.091420564338002,
+      "squared_integral_ratio": 0.016359104705600435,
+      "eta_denominator_flag": "ok",
+      "squared_denominator_flag": "ok",
+      "max_defects": [
+        3.730421423291662e-05,
+        2.4651632858085915e-05,
+        1.9878832214992315e-05,
+        2.9691634244322085e-07
+      ],
+      "jacobi_det": 543.7442418720465,
+      "jacobi_parity_reversals_sampled": 0,
+      "endpoint_difference_M": 2.2730204390552827e-05
+    },
+    {
+      "model": "staggered-kinematic",
+      "index": [
+        8,
+        0
+      ],
+      "uv": [
+        -0.96875,
+        0.46875
+      ],
+      "stencil": 0.006,
+      "status": "finite_sphere",
+      "travel": 24.503720241314902,
+      "xyz": [
+        -9.560564819210027,
+        -7.908482170906898,
+        3.8796275710603028
+      ],
+      "affine": 25.732094712786864,
+      "ricci_l1": 0.010754017128508944,
+      "weyl_l1": 0.14589405521843338,
+      "j_ricci": 1.24893391664165e-05,
+      "j_weyl": 0.0012702814926163928,
+      "eta_optical": 0.0737111399940729,
+      "squared_integral_ratio": 0.009831946099358077,
+      "eta_denominator_flag": "ok",
+      "squared_denominator_flag": "ok",
+      "max_defects": [
+        1.4218961549847273e-05,
+        1.5136051512487647e-05,
+        1.3815969436281605e-05,
+        1.6086206708777057e-07
+      ],
+      "jacobi_det": 582.3308025498503,
+      "jacobi_parity_reversals_sampled": 0,
+      "endpoint_difference_M": 1.1656472837040321e-05
+    },
+    {
+      "model": "staggered-kinematic",
+      "index": [
+        18,
+        28
+      ],
+      "uv": [
+        0.78125,
+        -0.15625
+      ],
+      "stencil": 0.006,
+      "status": "finite_sphere",
+      "travel": 34.10714772491519,
+      "xyz": [
+        -11.57946799721607,
+        -5.8707621101125795,
+        0.6708749122714794
+      ],
+      "affine": 33.102690638422295,
+      "ricci_l1": 0.03413986822769082,
+      "weyl_l1": 0.4977826498853248,
+      "j_ricci": 0.00011631725408480028,
+      "j_weyl": 0.01616322880670829,
+      "eta_optical": 0.06858388542781813,
+      "squared_integral_ratio": 0.0071964120211256725,
+      "eta_denominator_flag": "ok",
+      "squared_denominator_flag": "ok",
+      "max_defects": [
+        0.00010126643886624279,
+        9.947665102871817e-05,
+        0.00010242858120967924,
+        4.477122797337529e-06
+      ],
+      "jacobi_det": -2480.518345784486,
+      "jacobi_parity_reversals_sampled": 1,
+      "endpoint_difference_M": 5.857582819254959e-05
+    },
+    {
+      "model": "staggered-kinematic",
+      "index": [
+        23,
+        31
+      ],
+      "uv": [
+        0.96875,
+        -0.46875
+      ],
+      "stencil": 0.006,
+      "status": "finite_sphere",
+      "travel": 26.410397988831452,
+      "xyz": [
+        -10.838461921357002,
+        6.554642391938066,
+        -2.926500690774347
+      ],
+      "affine": 27.038246628970988,
+      "ricci_l1": 0.0179004854381947,
+      "weyl_l1": 0.19287301435599766,
+      "j_ricci": 4.009838918309959e-05,
+      "j_weyl": 0.0023966682762191992,
+      "eta_optical": 0.09280969397385301,
+      "squared_integral_ratio": 0.01673088828394547,
+      "eta_denominator_flag": "ok",
+      "squared_denominator_flag": "ok",
+      "max_defects": [
+        4.120612320089065e-05,
+        4.271057014149093e-05,
+        3.9080459417251134e-05,
+        5.804607010415769e-07
+      ],
+      "jacobi_det": 503.1326669198429,
+      "jacobi_parity_reversals_sampled": 0,
+      "endpoint_difference_M": 6.703324599051043e-05
+    },
+    {
+      "model": "staggered-kinematic",
+      "index": [
+        27,
+        12
+      ],
+      "uv": [
+        -0.21875,
+        -0.71875
+      ],
+      "stencil": 0.006,
+      "status": "finite_sphere",
+      "travel": 33.873410180996814,
+      "xyz": [
+        -11.033493626017458,
+        2.273741220219376,
+        6.48784396144878
+      ],
+      "affine": 32.52823952063741,
+      "ricci_l1": 0.019987136020851302,
+      "weyl_l1": 0.4559222035047354,
+      "j_ricci": 3.3231891948563004e-05,
+      "j_weyl": 0.012321253814467959,
+      "eta_optical": 0.043838917839946145,
+      "squared_integral_ratio": 0.0026971193393923263,
+      "eta_denominator_flag": "ok",
+      "squared_denominator_flag": "ok",
+      "max_defects": [
+        6.353830129295767e-05,
+        4.3205207642393884e-05,
+        6.804364618351322e-05,
+        1.3327770374965686e-06
+      ],
+      "jacobi_det": -1992.418326241122,
+      "jacobi_parity_reversals_sampled": 1,
+      "endpoint_difference_M": 4.714989663738114e-05
+    },
+    {
+      "model": "staggered-kinematic",
+      "index": [
+        29,
+        5
+      ],
+      "uv": [
+        -0.65625,
+        -0.84375
+      ],
+      "stencil": 0.006,
+      "status": "finite_sphere",
+      "travel": 25.95906130102926,
+      "xyz": [
+        -10.674521608838633,
+        -4.411451080229268,
+        -5.966044568152434
+      ],
+      "affine": 26.95403926901655,
+      "ricci_l1": 0.008971570974358467,
+      "weyl_l1": 0.1689267161215788,
+      "j_ricci": 1.0113904145452842e-05,
+      "j_weyl": 0.0016873286622512398,
+      "eta_optical": 0.053109248675037926,
+      "squared_integral_ratio": 0.005994033273848875,
+      "eta_denominator_flag": "ok",
+      "squared_denominator_flag": "ok",
+      "max_defects": [
+        2.222115443164915e-05,
+        1.2327598687356112e-05,
+        1.4875977683459496e-05,
+        1.974387932130936e-07
+      ],
+      "jacobi_det": 576.3637453450214,
+      "jacobi_parity_reversals_sampled": 0,
+      "endpoint_difference_M": 3.426499107746899e-05
+    },
+    {
+      "model": "wide",
+      "index": [
+        5,
+        13
+      ],
+      "uv": [
+        -0.15625,
+        0.65625
+      ],
+      "stencil": 0.006,
+      "status": "finite_sphere",
+      "travel": 32.018190260822834,
+      "xyz": [
+        -12.208034940882742,
+        1.1068468970722356,
+        -4.328830422715556
+      ],
+      "affine": 31.651469829140215,
+      "ricci_l1": 0.013691382869775406,
+      "weyl_l1": 0.36301038605284625,
+      "j_ricci": 1.1989363474045878e-05,
+      "j_weyl": 0.007576010441949286,
+      "eta_optical": 0.037716229055171566,
+      "squared_integral_ratio": 0.0015825431559147968,
+      "eta_denominator_flag": "ok",
+      "squared_denominator_flag": "ok",
+      "max_defects": [
+        6.901959837904733e-05,
+        4.73170625627517e-05,
+        3.942245654209309e-05,
+        7.048804406238618e-07
+      ],
+      "jacobi_det": -622.381514640457,
+      "jacobi_parity_reversals_sampled": 1,
+      "endpoint_difference_M": 1.999037337658428e-05
+    },
+    {
+      "model": "wide",
+      "index": [
+        5,
+        13
+      ],
+      "uv": [
+        -0.15625,
+        0.65625
+      ],
+      "stencil": 0.003,
+      "status": "finite_sphere",
+      "travel": 32.01819250706047,
+      "xyz": [
+        -12.208031872150656,
+        1.1068503609900828,
+        -4.328838191354552
+      ],
+      "affine": 31.651472347171975,
+      "ricci_l1": 0.01369165711860178,
+      "weyl_l1": 0.3630106117498972,
+      "j_ricci": 1.1989190996924502e-05,
+      "j_weyl": 0.0075760128225349915,
+      "eta_optical": 0.03771696108992786,
+      "squared_integral_ratio": 0.001582519892424473,
+      "eta_denominator_flag": "ok",
+      "squared_denominator_flag": "ok",
+      "max_defects": [
+        4.01034462623684e-05,
+        3.118653617313616e-05,
+        3.940290663684287e-05,
+        6.413035909605402e-07
+      ],
+      "jacobi_det": -622.3805161296935,
+      "jacobi_parity_reversals_sampled": 1,
+      "endpoint_difference_M": 1.100933857098239e-05
+    },
+    {
+      "model": "wide",
+      "index": [
+        5,
+        19
+      ],
+      "uv": [
+        0.21875,
+        0.65625
+      ],
+      "stencil": 0.006,
+      "status": "finite_sphere",
+      "travel": 32.014550538239405,
+      "xyz": [
+        -12.31126646889982,
+        -0.19674810357745057,
+        -4.170612438896906
+      ],
+      "affine": 31.53570051369488,
+      "ricci_l1": 0.015388209742679891,
+      "weyl_l1": 0.36823718408544204,
+      "j_ricci": 1.7183008217160887e-05,
+      "j_weyl": 0.007965047311898822,
+      "eta_optical": 0.041788853509995796,
+      "squared_integral_ratio": 0.0021573014627912558,
+      "eta_denominator_flag": "ok",
+      "squared_denominator_flag": "ok",
+      "max_defects": [
+        4.3014571678857795e-05,
+        4.7998236133883765e-05,
+        5.316770889474132e-05,
+        1.0639683301408298e-06
+      ],
+      "jacobi_det": -592.254729981072,
+      "jacobi_parity_reversals_sampled": 1,
+      "endpoint_difference_M": 2.111368350382892e-05
+    },
+    {
+      "model": "wide",
+      "index": [
+        6,
+        30
+      ],
+      "uv": [
+        0.90625,
+        0.59375
+      ],
+      "stencil": 0.006,
+      "status": "finite_sphere",
+      "travel": 24.84140544239181,
+      "xyz": [
+        -9.637895833383029,
+        7.54417762692068,
+        4.381363696194089
+      ],
+      "affine": 25.513346653560678,
+      "ricci_l1": 0.008414760060128878,
+      "weyl_l1": 0.1571575708084596,
+      "j_ricci": 6.633420760539239e-06,
+      "j_weyl": 0.0015302314190707204,
+      "eta_optical": 0.05354345970633902,
+      "squared_integral_ratio": 0.004334913450259429,
+      "eta_denominator_flag": "ok",
+      "squared_denominator_flag": "ok",
+      "max_defects": [
+        2.8557638743182632e-05,
+        2.171650287902116e-05,
+        1.9371028701642423e-05,
+        2.57061968459045e-07
+      ],
+      "jacobi_det": 533.4044629775149,
+      "jacobi_parity_reversals_sampled": 0,
+      "endpoint_difference_M": 6.471334338961499e-05
+    },
+    {
+      "model": "wide",
+      "index": [
+        8,
+        0
+      ],
+      "uv": [
+        -0.96875,
+        0.46875
+      ],
+      "stencil": 0.006,
+      "status": "finite_sphere",
+      "travel": 24.30969569245003,
+      "xyz": [
+        -9.436465148403002,
+        -7.998352671768993,
+        3.997434182195035
+      ],
+      "affine": 25.691214166731616,
+      "ricci_l1": 0.006896304751268431,
+      "weyl_l1": 0.14126380090356622,
+      "j_ricci": 4.035235049515458e-06,
+      "j_weyl": 0.0011745130919045667,
+      "eta_optical": 0.04881862662024927,
+      "squared_integral_ratio": 0.0034356663006386776,
+      "eta_denominator_flag": "ok",
+      "squared_denominator_flag": "ok",
+      "max_defects": [
+        1.1264678664135163e-05,
+        1.1198345278684574e-05,
+        1.381648861897844e-05,
+        1.6050752016990438e-07
+      ],
+      "jacobi_det": 590.1799707573784,
+      "jacobi_parity_reversals_sampled": 0,
+      "endpoint_difference_M": 3.826768279695812e-05
+    },
+    {
+      "model": "wide",
+      "index": [
+        18,
+        28
+      ],
+      "uv": [
+        0.78125,
+        -0.15625
+      ],
+      "stencil": 0.006,
+      "status": "finite_sphere",
+      "travel": 33.52402184837016,
+      "xyz": [
+        -12.005246723627236,
+        -4.959894738048106,
+        0.522967773691957
+      ],
+      "affine": 32.41428685097559,
+      "ricci_l1": 0.02350932354345116,
+      "weyl_l1": 0.47217300026522274,
+      "j_ricci": 4.815967454870519e-05,
+      "j_weyl": 0.015041156357774036,
+      "eta_optical": 0.04978963966649049,
+      "squared_integral_ratio": 0.0032018598439616523,
+      "eta_denominator_flag": "ok",
+      "squared_denominator_flag": "ok",
+      "max_defects": [
+        0.00010224121460376748,
+        7.51984740589573e-05,
+        0.00010006591408151522,
+        4.122676598730668e-06
+      ],
+      "jacobi_det": -1980.2860665443004,
+      "jacobi_parity_reversals_sampled": 1,
+      "endpoint_difference_M": 2.1547579444912972e-05
+    },
+    {
+      "model": "wide",
+      "index": [
+        23,
+        31
+      ],
+      "uv": [
+        0.96875,
+        -0.46875
+      ],
+      "stencil": 0.006,
+      "status": "finite_sphere",
+      "travel": 26.240402003980925,
+      "xyz": [
+        -10.713529991381106,
+        6.7470481569876055,
+        -2.9491721365609824
+      ],
+      "affine": 26.715075180138832,
+      "ricci_l1": 0.010542535164807219,
+      "weyl_l1": 0.18954936733902975,
+      "j_ricci": 1.1012574952619767e-05,
+      "j_weyl": 0.0023408812936742034,
+      "eta_optical": 0.05561894145471213,
+      "squared_integral_ratio": 0.0047044568139269615,
+      "eta_denominator_flag": "ok",
+      "squared_denominator_flag": "ok",
+      "max_defects": [
+        6.588759658916201e-05,
+        4.7251950409943344e-05,
+        3.4318273203215455e-05,
+        5.26688836485073e-07
+      ],
+      "jacobi_det": 495.54658461674086,
+      "jacobi_parity_reversals_sampled": 0,
+      "endpoint_difference_M": 2.1333101907267375e-05
+    },
+    {
+      "model": "wide",
+      "index": [
+        27,
+        12
+      ],
+      "uv": [
+        -0.21875,
+        -0.71875
+      ],
+      "stencil": 0.006,
+      "status": "finite_sphere",
+      "travel": 33.46058350690659,
+      "xyz": [
+        -11.35472500032968,
+        2.07130653686386,
+        5.981630998083494
+      ],
+      "affine": 32.50435371856659,
+      "ricci_l1": 0.014237776574070708,
+      "weyl_l1": 0.43682427456848455,
+      "j_ricci": 1.376852748652903e-05,
+      "j_weyl": 0.011203590415233233,
+      "eta_optical": 0.032593830981887284,
+      "squared_integral_ratio": 0.001228938846943951,
+      "eta_denominator_flag": "ok",
+      "squared_denominator_flag": "ok",
+      "max_defects": [
+        4.799492422465605e-05,
+        3.8560395618780774e-05,
+        6.135260278483656e-05,
+        1.1359745844506663e-06
+      ],
+      "jacobi_det": -1702.8309732066236,
+      "jacobi_parity_reversals_sampled": 1,
+      "endpoint_difference_M": 3.628540776636737e-05
+    },
+    {
+      "model": "wide",
+      "index": [
+        29,
+        5
+      ],
+      "uv": [
+        -0.65625,
+        -0.84375
+      ],
+      "stencil": 0.006,
+      "status": "finite_sphere",
+      "travel": 25.743101518022172,
+      "xyz": [
+        -10.544898855986741,
+        -4.454170955192541,
+        -6.161612550211897
+      ],
+      "affine": 26.899764789931595,
+      "ricci_l1": 0.006211572034600291,
+      "weyl_l1": 0.1640076061432632,
+      "j_ricci": 3.6682874594587776e-06,
+      "j_weyl": 0.0015761992214456619,
+      "eta_optical": 0.03787368269477932,
+      "squared_integral_ratio": 0.002327299372787591,
+      "eta_denominator_flag": "ok",
+      "squared_denominator_flag": "ok",
+      "max_defects": [
+        1.350136709671156e-05,
+        1.331584641777947e-05,
+        1.4527290261856507e-05,
+        1.9190192499223685e-07
+      ],
+      "jacobi_det": 589.7888517970275,
+      "jacobi_parity_reversals_sampled": 0,
+      "endpoint_difference_M": 1.788973342568322e-05
+    },
+    {
+      "model": "flat",
+      "index": [
+        -1,
+        -1
+      ],
+      "uv": [
+        0.6,
+        0.5
+      ],
+      "stencil": 0.006,
+      "status": "finite_sphere",
+      "travel": 19.618343006775653,
+      "xyz": [
+        -7.75421009372728,
+        7.840970323864362,
+        6.884141936553631
+      ],
+      "affine": 19.618343006775657,
+      "ricci_l1": 0.0,
+      "weyl_l1": 0.0,
+      "j_ricci": 0.0,
+      "j_weyl": 0.0,
+      "eta_optical": null,
+      "squared_integral_ratio": null,
+      "eta_denominator_flag": "below_floor",
+      "squared_denominator_flag": "below_floor",
+      "max_defects": [
+        4.141965828661798e-17,
+        6.938893903907228e-18,
+        2.220446049250313e-16,
+        0.0
+      ],
+      "jacobi_det": 384.8793823315034,
+      "jacobi_parity_reversals_sampled": 0,
+      "endpoint_difference_M": null
+    },
+    {
+      "model": "kerr",
+      "index": [
+        -1,
+        -1
+      ],
+      "uv": [
+        0.6,
+        0.5
+      ],
+      "stencil": 0.006,
+      "status": "finite_sphere",
+      "travel": 32.582465971407686,
+      "xyz": [
+        -12.233880937347982,
+        -1.792250669453479,
+        -4.014971326004356
+      ],
+      "affine": 31.23855617016104,
+      "ricci_l1": 5.356162512444067e-07,
+      "weyl_l1": 0.43305502690871583,
+      "j_ricci": 3.977938753490171e-14,
+      "j_weyl": 0.011370538208923956,
+      "eta_optical": 1.2368318526811834e-06,
+      "squared_integral_ratio": 3.498461269289926e-12,
+      "eta_denominator_flag": "ok",
+      "squared_denominator_flag": "ok",
+      "max_defects": [
+        2.4834119117598804e-05,
+        2.342696594814786e-05,
+        3.163225907609757e-05,
+        9.073399554498278e-07
+      ],
+      "jacobi_det": -1270.4067973409308,
+      "jacobi_parity_reversals_sampled": 1,
+      "endpoint_difference_M": null
+    }
+  ]
+}
