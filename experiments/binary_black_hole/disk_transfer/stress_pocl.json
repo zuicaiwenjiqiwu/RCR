@@ -1,0 +1,258 @@
+{
+  "time_M": 898,
+  "old_guard_count": 291,
+  "limits": "discrete suffix only, vacuum boundary, no early stops",
+  "warning_policy": "flux change >1%, >1% pixels changing by >8/255, or any status change",
+  "old_camera": {
+    "shape": [
+      32,
+      32
+    ],
+    "radius": 13,
+    "position": [
+      9,
+      0,
+      0.35
+    ],
+    "budget_M": 320
+  },
+  "frame_camera": {
+    "shape": [
+      54,
+      96
+    ],
+    "radius": 16,
+    "position": [
+      0,
+      11,
+      2.65
+    ],
+    "budget_M": 80
+  },
+  "frozen": {
+    "long_trace": [
+      {
+        "split_M": 160.0,
+        "checked_suffixes": 291,
+        "finite_tail_bound_below_1e_6": 291,
+        "max_sampled_bound": 1.1517003727817605e-66,
+        "max_measured_added_light": 0.0,
+        "unresolved": 291,
+        "unresolved_with_foreground": 291,
+        "final_ln_E_n_range": [
+          96.89595175475473,
+          121.18815517928107
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "step_M": 0.25,
+        "device": {
+          "device": "cpu-skylake-avx512-INTEL(R) XEON(R) PLATINUM 8573C",
+          "device_type": "cpu",
+          "precision": "fp64",
+          "driver": "7.2",
+          "derivative": "analytic",
+          "source_sha256": "fd87dfc9dd73e9dd6b4154b9db6433ae6ca0b5adc70fbebd6ec43e6854b0c6c1",
+          "kernel_s": 0.8728834110000001,
+          "wall_s": 2.1882427429999325
+        },
+        "old_guard_unresolved": 291,
+        "old_guard_sphere": 0,
+        "changed_160_vs_archive": 0,
+        "max_abs_logE_160_vs_archive": 6.649721910889639e-07,
+        "logE_160_quantiles": [
+          39.809034953964435,
+          44.28188825379274,
+          52.89481787946078
+        ],
+        "logE_320_quantiles": [
+          96.89595175475473,
+          101.36880507354746,
+          121.18815517928107
+        ],
+        "foreground_max": 0.4624126453282136,
+        "largest_bound_fraction": 0.0,
+        "tail_nonzero": 0
+      },
+      {
+        "split_M": 160.0,
+        "checked_suffixes": 291,
+        "finite_tail_bound_below_1e_6": 291,
+        "max_sampled_bound": 1.2549886726451868e-66,
+        "max_measured_added_light": 0.0,
+        "unresolved": 291,
+        "unresolved_with_foreground": 291,
+        "final_ln_E_n_range": [
+          96.8959211646836,
+          121.18814990140274
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "step_M": 0.125,
+        "device": {
+          "device": "cpu-skylake-avx512-INTEL(R) XEON(R) PLATINUM 8573C",
+          "device_type": "cpu",
+          "precision": "fp64",
+          "driver": "7.2",
+          "derivative": "analytic",
+          "source_sha256": "fd87dfc9dd73e9dd6b4154b9db6433ae6ca0b5adc70fbebd6ec43e6854b0c6c1",
+          "kernel_s": 1.461012889,
+          "wall_s": 1.9275117900000396
+        },
+        "old_guard_unresolved": 291,
+        "old_guard_sphere": 0,
+        "changed_160_vs_archive": 0,
+        "max_abs_logE_160_vs_archive": 0.0001857523203625533,
+        "logE_160_quantiles": [
+          39.8090095431924,
+          44.28188259594779,
+          52.89481533094623
+        ],
+        "logE_320_quantiles": [
+          96.8959211646836,
+          101.3687942364036,
+          121.18814990140274
+        ],
+        "foreground_max": 0.462433735647753,
+        "largest_bound_fraction": 0.0,
+        "tail_nonzero": 0
+      }
+    ],
+    "step_check": {
+      "coarse_flux": 0.07980052784176338,
+      "fine_flux": 0.07979174368965987,
+      "relative_flux_error": 0.00011008848406257599,
+      "status_changes": 0,
+      "display_max": 4.0,
+      "display_p99": 1.0,
+      "pixels_over_8_codes": 0,
+      "warning": false
+    }
+  },
+  "wide": {
+    "long_trace": [
+      {
+        "split_M": 160.0,
+        "checked_suffixes": 287,
+        "finite_tail_bound_below_1e_6": 287,
+        "max_sampled_bound": 4.939391879926112e-66,
+        "max_measured_added_light": 0.0,
+        "unresolved": 287,
+        "unresolved_with_foreground": 287,
+        "final_ln_E_n_range": [
+          96.5319510479463,
+          121.2002889415462
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "step_M": 0.25,
+        "device": {
+          "device": "cpu-skylake-avx512-INTEL(R) XEON(R) PLATINUM 8573C",
+          "device_type": "cpu",
+          "precision": "fp64",
+          "driver": "7.2",
+          "derivative": "analytic",
+          "source_sha256": "fd87dfc9dd73e9dd6b4154b9db6433ae6ca0b5adc70fbebd6ec43e6854b0c6c1",
+          "kernel_s": 0.5828144580000001,
+          "wall_s": 1.0948575520000077
+        },
+        "old_guard_unresolved": 284,
+        "old_guard_sphere": 7,
+        "changed_160_vs_archive": 0,
+        "max_abs_logE_160_vs_archive": 1.333967610861464e-05,
+        "logE_160_quantiles": [
+          39.44503425727065,
+          44.283086038629634,
+          52.90695164172818
+        ],
+        "logE_320_quantiles": [
+          96.5319510479463,
+          101.40863697454677,
+          121.2002889415462
+        ],
+        "foreground_max": 0.486074040756511,
+        "largest_bound_fraction": 0.0,
+        "tail_nonzero": 0
+      },
+      {
+        "split_M": 160.0,
+        "checked_suffixes": 287,
+        "finite_tail_bound_below_1e_6": 287,
+        "max_sampled_bound": 5.377473792484856e-66,
+        "max_measured_added_light": 0.0,
+        "unresolved": 287,
+        "unresolved_with_foreground": 287,
+        "final_ln_E_n_range": [
+          96.53214811414388,
+          121.20028328656554
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "step_M": 0.125,
+        "device": {
+          "device": "cpu-skylake-avx512-INTEL(R) XEON(R) PLATINUM 8573C",
+          "device_type": "cpu",
+          "precision": "fp64",
+          "driver": "7.2",
+          "derivative": "analytic",
+          "source_sha256": "fd87dfc9dd73e9dd6b4154b9db6433ae6ca0b5adc70fbebd6ec43e6854b0c6c1",
+          "kernel_s": 1.3055187270000002,
+          "wall_s": 2.4571280219998926
+        },
+        "old_guard_unresolved": 284,
+        "old_guard_sphere": 7,
+        "changed_160_vs_archive": 0,
+        "max_abs_logE_160_vs_archive": 0.0027834368137149568,
+        "logE_160_quantiles": [
+          39.445236502763485,
+          44.28308571909784,
+          52.90694871611127
+        ],
+        "logE_320_quantiles": [
+          96.53214811414388,
+          101.40862611756071,
+          121.20028328656554
+        ],
+        "foreground_max": 0.4861006277089549,
+        "largest_bound_fraction": 0.0,
+        "tail_nonzero": 0
+      }
+    ],
+    "step_check": {
+      "coarse_flux": 0.08232210684420772,
+      "fine_flux": 0.08231500281587344,
+      "relative_flux_error": 8.630295925726728e-05,
+      "status_changes": 0,
+      "display_max": 7.0,
+      "display_p99": 1.0,
+      "pixels_over_8_codes": 0,
+      "warning": false
+    }
+  },
+  "early_450": {
+    "0.25_vs_0.125": {
+      "coarse_flux": 0.04250608397368534,
+      "fine_flux": 0.042521511771534334,
+      "relative_flux_error": 0.0003628233617818388,
+      "status_changes": 0,
+      "display_max": 61.0,
+      "display_p99": 26.0,
+      "pixels_over_8_codes": 340,
+      "warning": true
+    },
+    "0.125_vs_0.0625": {
+      "coarse_flux": 0.042521511771534334,
+      "fine_flux": 0.04250714878648275,
+      "relative_flux_error": 0.0003378957531057214,
+      "status_changes": 0,
+      "display_max": 14.0,
+      "display_p99": 8.0,
+      "pixels_over_8_codes": 43,
+      "warning": false
+    }
+  }
+}
