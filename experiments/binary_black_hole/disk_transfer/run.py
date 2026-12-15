@@ -66,10 +66,14 @@ def compile_kernel(kind,match,derivative,quality="legacy"):
         flags.append("-DANALYTIC=1")
     files.append(Path(__file__).with_name("disk.cl"))
     source="\n".join(p.read_text(encoding="utf-8") for p in files)
-    levels={"legacy":0,"film_midpoint":1,"film":8,"film_dense":16}
+    levels={"legacy":0,"film_midpoint":1,"film":8,"film_dense":16,"film_smooth":8,"film_unshifted":8}
     if quality not in levels:
         raise ValueError("Unsupported transfer sampling")
     source=f"#define DISK_LEVEL {levels[quality]}\n"+source
+    if quality in {"film_smooth","film_unshifted"}:
+        source="#define SMOOTH_DISK 1\n"+source
+    if quality=="film_unshifted":
+        source="#define NO_G4 1\n"+source
     kernel=cl.Kernel(cl.Program(ctx,source).build(options=flags),"disk_trace")
     return cl,ds[0],q,kernel,hashlib.sha256(source.encode()).hexdigest()
 

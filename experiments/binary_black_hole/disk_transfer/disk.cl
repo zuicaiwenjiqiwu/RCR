@@ -21,6 +21,9 @@ R gas_increment(__global const R *p,State y,R dt,V center,R mass,R inner,R outer
     R a=phi-.65*phase, b=log(r/inner);
     strands=.81+.105*cos(3*a+10*b)+.06*cos(7*a-19*b+.24*phase)
              +.025*cos(13*a+31*b-.35*phase);
+#if SMOOTH_DISK
+    strands=.81;  // azimuthal mean of the same film prescription
+#endif
     taper*=cubesmooth((4-fabs(z))/.5);
 #endif
     R j=weight*taper*exp(-.5*z*z)*pown(inner/r,2)*strands;
@@ -38,7 +41,11 @@ R gas_increment(__global const R *p,State y,R dt,V center,R mass,R inner,R outer
     R factor_e=(1-dot(velocity,y.q)/en)/sqrt(1-speed*speed);
     if (!(factor_e>0 && alpha>0 && en>0 && speed<.5)) return -1;
     R gobs=exp(-y.L)/(en*factor_e);
+#if NO_G4
+    R f=j*alpha*factor_e*dt;  // emitted proxy on the same path (not an observable)
+#else
     R f=pown(gobs,4)*j*alpha*factor_e*dt;
+#endif
     if (!(isfinite(f) && isfinite(gobs))) return -1;
     // Artistic color temperature only. Keep red channel = bolometric transfer.
     V rgb=(V)(1., .058+.52*pown(1-u,2), .005+.175*pown(1-u,4));
@@ -145,7 +152,7 @@ __kernel void disk_trace(__global const R *table,__global const R *matter,__glob
             R strength=.012+.34*trans;
 #if DISK_LEVEL
             // Birth/death of a vanishingly thin annulus must be continuous.
-            strength*=cubesmooth((9.65-inner)/.35);
+            strength=.065*cubesmooth((9.65-inner)/.35);
 #endif
             R inc=gas_increment(m,mid,dt/count,(V)(0,0,0),remnant,inner,9.65,strength,
                                 .073,phase,&light,2);
