@@ -22,3 +22,7 @@ Linux x86-64, Python 3.12.16, NumPy 2.3.5, SciPy 1.17.0, Matplotlib 3.10.8, Open
 - Matched SKS vs frozen ADM at 64²: 36 classification differences, 0.05397 M/component RMS endpoint shift on 1358 common crossings. At 32² the wider ADM candidate resolves 363 crossings vs frozen 348, with 19 pixels differing and 0.1452 M/component RMS on the 346 common crossings. Differences between approximate models can be much larger than the numerical step sensitivity; that is not an error measurement against general relativity.
 - The selected E18 frozen ADM beam has peak Ricci projection 1.868e−3; wide 8.638e−4. The corresponding Weyl maxima are 6.143e−3 and 6.276e−3. Single Kerr Ricci peak 6.09e−10 with nonzero Weyl; flat Jacobi maximum absolute error 1.78e−15. This supports detecting nonvacuum contamination of one ADM beam; not evidence for lowering Ricci along every trajectory.
 - At 898M, extending 28→52M along the same 64-pixel row increased finite crossings from 4 to 25 in **both** windows. At 895 and 900M, extending the budget identified 17–22 additional crossings depending on the window. Many magenta pixels therefore denote a practical lack of integration time, not a physical shadow; those still unresolved at 52M remain unclassified.
+
+### 相同像素方向的网格加密复核
+
+用 `--part maps --n 16 --m 48` 使细网格包含所有粗网格的中心方向。两档积分步长同为 0.14M，256 个共方向的类别和 87 个同到背景的交点位置一致；这是固定光线离散的复核，不表示增加像素能改善积分误差。有限邻域均存在的 16 个匹配像素上，立体角放大率代理量相对差的 P95 为 5.97%，说明放大率图另有空间采样误差。[完整汇总](results/matched_grid.json)。

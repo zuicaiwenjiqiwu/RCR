@@ -1,0 +1,84 @@
+{
+  "adm_16_0.28": {
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 169,
+      "ESCAPED": 87,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "max_null_escaped": 1.665614567180714e-05
+  },
+  "adm_16_0.14": {
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 169,
+      "ESCAPED": 87,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "max_null_escaped": 3.793549801115591e-06
+  },
+  "adm_48_0.14": {
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 1522,
+      "ESCAPED": 782,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "max_null_escaped": 4.600175047279142e-06
+  },
+  "sks_16_0.14": {
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 171,
+      "ESCAPED": 85,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "max_null_escaped": 4.588670616047802e-06
+  },
+  "same_pixel_step_refinement": {
+    "status_mismatch": 0,
+    "common_finite_background": 87,
+    "sphere_xyz_rms_M": 1.8908609973620766e-05,
+    "travel_rms_M": 1.3873607858450988e-05,
+    "frequency_rms": 6.532060855816178e-07
+  },
+  "SKS_vs_ADM_same_pixels": {
+    "status_mismatch": 2,
+    "common_finite_background": 85,
+    "sphere_xyz_rms_M": 0.05406868575921922,
+    "travel_rms_M": 0.07754935975564882,
+    "frequency_rms": 0.0031102203734104474
+  },
+  "same_pixel_spatial_refinement": {
+    "status_mismatch": 0,
+    "common_finite_background": 87,
+    "sphere_xyz_rms_M": 0.0,
+    "travel_rms_M": 0.0,
+    "frequency_rms": 0.0
+  },
+  "unresolved_fraction_vs_resolution": {
+    "16": 0.66015625,
+    "48": 0.6605902777777778
+  },
+  "matched_magnification_proxy": {
+    "coarse_n": 16,
+    "fine_n": 48,
+    "n": 16,
+    "p50": 0.03248811455409267,
+    "p95": 0.05966021450268688,
+    "max": 0.06432936229842634
+  },
+  "warning": "Only directions with finite estimates on both grids; not a convergence guarantee near unresolved rays."
+}
