@@ -23,6 +23,7 @@ BRANCH_TIMES = (890., 893., 895., 896., 898., 900., 902., 905.)
 OPTICS_TIMES = (895., 898., 900.)
 SEEDS = (.65, 1., 1.35, 1.7, 2.15, 2.7, 3.5)
 SCREEN = 1e-5
+RADIAL_BOUNDS = (.08, 8.)
 KEYS = ("adm-v1", "early", "staggered", "staggered-kinematic")
 
 
@@ -31,6 +32,11 @@ def models(orbit):
                                       ("mass", "spin", "center", "boost")} |
                 {"boost_rule":tr.boost_rule}, metric)
             for k, tr, metric in treatments(orbit) if k in KEYS}
+
+
+def bounded(surface):
+    v=surface["validation"]
+    return RADIAL_BOUNDS[0] <= v["min_radius"] <= v["max_radius"] <= RADIAL_BOUNDS[1]
 
 
 def roots(metric, t, previous=(), seeds=SEEDS):
@@ -45,7 +51,11 @@ def roots(metric, t, previous=(), seeds=SEEDS):
         try:
             a = solve(metric, t, center, seed if np.isscalar(seed) else seed[:36], 5, iterations=16)
             ares = a["validation"]["peak"]
-            row.update(coarse_peak=ares, coarse_status=a["status"])
+            row.update(coarse_peak=ares, coarse_status=a["status"],
+                       coarse_max_radius=a["validation"]["max_radius"])
+            if not bounded(a):
+                row["status"] = "escaped_radius_domain"
+                continue
             if ares > .15 and np.isscalar(seed):
                 row["status"] = "coarse_screen"
                 continue
@@ -55,13 +65,22 @@ def roots(metric, t, previous=(), seeds=SEEDS):
                 continue
             b = solve(metric, t, center, a["coefficients"], 8, iterations=13)
             # If warm start got stuck at low angular order, retry the original higher-order shape.
-            if not np.isscalar(seed) and b["validation"]["peak"] > .02:
+            if not np.isscalar(seed) and (b["validation"]["peak"] > .02 or not bounded(b)):
                 seed_b = solve(metric, t, center, seed[:81], 8, iterations=13)
-                if seed_b["validation"]["peak"] < b["validation"]["peak"]:
+                if bounded(seed_b) and (not bounded(b) or
+                                        seed_b["validation"]["peak"] < b["validation"]["peak"]):
                     b = seed_b
+            if not bounded(b):
+                row.update(status="escaped_radius_domain",
+                           max_radius=b["validation"]["max_radius"])
+                continue
             c = solve(metric, t, center, b["coefficients"], 12, iterations=15)
             valid = measure(metric, t, center, 12, c["coefficients"], 39, H/2)
-            row.update(status="screen_failed", coarse_peak=ares, peak=valid["peak"])
+            row.update(status="screen_failed", coarse_peak=ares, peak=valid["peak"],
+                       max_radius=valid["max_radius"])
+            if not bounded(c) or not bounded({"validation": valid}):
+                row["status"] = "escaped_radius_domain"
+                continue
             if max(c["validation"]["peak"], valid["peak"]) > SCREEN:
                 continue
             row["status"] = "root"
@@ -197,7 +216,8 @@ def main():
     all_models={k:v for k,v in models(orbit).items() if k in a.models}
     report=dict(schema="rcr.bbh.e25-e27/1",t_common=orbit.common,sample_sha256=sha256(SAMPLE.read_bytes()).hexdigest(),
                 parameters={k:p for k,(p,_) in all_models.items()}, quick=a.quick, deformed=a.deformed,
-                python=platform.python_version(), numpy=np.__version__, scipy=scipy.__version__)
+                radial_bounds_M=RADIAL_BOUNDS, python=platform.python_version(),
+                numpy=np.__version__, scipy=scipy.__version__)
     for key,fn in (("surfaces",lambda:run_surfaces(all_models,a.times,a.quick,orbit if a.deformed else None)),
                    ("sweep",lambda:sweep(all_models,orbit,a.quick)),
                    ("optical",lambda:optical(all_models,a.quick))):

@@ -1,4 +1,5 @@
 import unittest
+from unittest.mock import patch
 import numpy as np
 from experiments.binary_black_hole.horizons.stability import principal, null_energy
 from experiments.binary_black_hole.horizons.mots_tube import local_tube
@@ -41,3 +42,11 @@ class MotsStabilityTest(unittest.TestCase):
         tr, _ = models(Orbit(SAMPLE))["staggered-kinematic"]
         self.assertEqual(tr["boost_rule"], "center_derivative")
         self.assertEqual(tr["center"], dict(start=-12., end=3., shape="septic"))
+
+    def test_small_expansion_at_infinity_is_not_a_root(self):
+        fake = dict(validation={"peak": 1.e-9, "min_radius": 1e9, "max_radius": 1e9},
+                    status="step_tolerance")
+        with patch("experiments.binary_black_hole.horizons.mots_branches.solve",return_value=fake):
+            trials, found = roots(Single(0.).metric, 0., seeds=(1.7,))
+        self.assertFalse(found)
+        self.assertEqual(trials[0]["status"], "escaped_radius_domain")
