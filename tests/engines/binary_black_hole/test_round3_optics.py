@@ -28,8 +28,10 @@ class BudgetTest(unittest.TestCase):
         self.assertAlmostEqual(result["travel"],3.)
         self.assertAlmostEqual(result["affine"],3.)
         self.assertAlmostEqual(result["jacobi_det"],9.)
-        self.assertIsNone(result["ricci_to_weyl"])
-        self.assertEqual(result["denominator_flag"],"below_floor")
+        self.assertIsNone(result["eta_optical"])
+        self.assertIsNone(result["squared_integral_ratio"])
+        self.assertEqual(result["eta_denominator_flag"],"below_floor")
+        self.assertEqual(result["squared_denominator_flag"],"below_floor")
 
     def test_unreached_is_not_zero(self):
         result=beam_integrals(Single(None),0.,[0.,0.],1.,position=(9.,0.,.35),radius=13.)

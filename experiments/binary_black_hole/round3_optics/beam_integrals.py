@@ -56,7 +56,9 @@ def beam_integrals(model,t,uv,travel, *, stencil=.006, rtol=2e-7, step=.85,
     parity_changes=np.count_nonzero(np.diff(np.signbit(det[1:])))
     return dict(status="finite_sphere",travel=float(sol.t[-1]),xyz=final[:3].tolist(),affine=lam,
                 ricci_l1=ra,weyl_l1=wa,j_ricci=jr,j_weyl=jw,
-                ricci_to_weyl=jr/jw if jw>floor else None,
-                denominator_flag="ok" if jw>floor else "below_floor",
+                eta_optical=ra/wa if wa>floor else None,
+                squared_integral_ratio=jr/jw if jw>floor else None,
+                eta_denominator_flag="ok" if wa>floor else "below_floor",
+                squared_denominator_flag="ok" if jw>floor else "below_floor",
                 max_defects=worst.tolist(),jacobi_det=float(det[-1]),
                 jacobi_parity_reversals_sampled=int(parity_changes))
