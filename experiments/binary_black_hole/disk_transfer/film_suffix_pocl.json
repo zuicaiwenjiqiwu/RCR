@@ -1,0 +1,980 @@
+{
+  "devices": {
+    "film_midpoint": {
+      "device": "cpu-skylake-avx512-INTEL(R) XEON(R) PLATINUM 8573C",
+      "device_type": "cpu",
+      "precision": "fp64",
+      "driver": "7.2",
+      "derivative": "analytic",
+      "quality": "film_midpoint",
+      "source_sha256": "b7284a744e38b2a931a1c76b1e6306aa128f9293b1d6d5307e84945ca3b9abc0"
+    },
+    "film": {
+      "device": "cpu-skylake-avx512-INTEL(R) XEON(R) PLATINUM 8573C",
+      "device_type": "cpu",
+      "precision": "fp64",
+      "driver": "7.2",
+      "derivative": "analytic",
+      "quality": "film",
+      "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6"
+    },
+    "film_dense": {
+      "device": "cpu-skylake-avx512-INTEL(R) XEON(R) PLATINUM 8573C",
+      "device_type": "cpu",
+      "precision": "fp64",
+      "driver": "7.2",
+      "derivative": "analytic",
+      "quality": "film_dense",
+      "source_sha256": "a5729fb31d2bcb6652a46b9465f32f8659169fa03fbba5d6fdf15223f7053484"
+    },
+    "legacy": {
+      "device": "cpu-skylake-avx512-INTEL(R) XEON(R) PLATINUM 8573C",
+      "device_type": "cpu",
+      "precision": "fp64",
+      "driver": "7.2",
+      "derivative": "analytic",
+      "quality": "legacy",
+      "source_sha256": "15c38faaa53e04c9500afd1ffbb8a7af044f425f091ceee5d1a0223f06d242c2"
+    },
+    "film_smooth": {
+      "device": "cpu-skylake-avx512-INTEL(R) XEON(R) PLATINUM 8573C",
+      "device_type": "cpu",
+      "precision": "fp64",
+      "driver": "7.2",
+      "derivative": "analytic",
+      "quality": "film_smooth",
+      "source_sha256": "47fc08fca9519d4dd9efd477eb7b8d05afc50fe47bc702c0e007258468718d14"
+    },
+    "film_unshifted": {
+      "device": "cpu-skylake-avx512-INTEL(R) XEON(R) PLATINUM 8573C",
+      "device_type": "cpu",
+      "precision": "fp64",
+      "driver": "7.2",
+      "derivative": "analytic",
+      "quality": "film_unshifted",
+      "source_sha256": "750aeb3ec4349a9ae3a1974845bf0cee95bb12df00939b8be5956a3a0863a8ab"
+    }
+  },
+  "step_M": 0.125,
+  "sphere_M": 16,
+  "camera": "E47, center samples, 32x18",
+  "limits": "measured disk suffix only, no bound outside budget or on missing sky",
+  "samples": [
+    {
+      "time_M": 450.0,
+      "model": "wide",
+      "position": [
+        -1.6,
+        11.7,
+        3.4
+      ],
+      "extent": 1.02,
+      "quadrature_96x54": {
+        "midpoint_vs_dense": {
+          "flux": [
+            0.024340666946315363,
+            0.024339418689863078
+          ],
+          "relative_flux_delta": 5.128538475762667e-05,
+          "max_linear": 0.0033211592878246493,
+          "display_p99": 6.0,
+          "display_max": 11,
+          "pixels_over_8": 10,
+          "status_changes": 0
+        },
+        "film_vs_dense": {
+          "flux": [
+            0.024341151544067387,
+            0.024339418689863078
+          ],
+          "relative_flux_delta": 7.1195381713407e-05,
+          "max_linear": 0.0006772072546956664,
+          "display_p99": 1.0,
+          "display_max": 1,
+          "pixels_over_8": 0,
+          "status_changes": 0
+        },
+        "same_step": {
+          "flux": [
+            0.024340666946315363,
+            0.024341151544067387
+          ],
+          "relative_flux_delta": -1.9908579557026407e-05,
+          "max_linear": 0.003318452743597243,
+          "display_p99": 6.0,
+          "display_max": 11,
+          "pixels_over_8": 10,
+          "status_changes": 0
+        }
+      },
+      "mean_R_32x18_80M": {
+        "legacy": 0.01267253795469068,
+        "film": 0.013677267312281055,
+        "film_smooth": 0.013734696002539439,
+        "film_unshifted": 0.0883145104048883
+      },
+      "to_160M": {
+        "split_M": 80.0,
+        "checked_suffixes": 101,
+        "finite_tail_bound_below_1e_6": 101,
+        "max_sampled_bound": 1.784263828641777e-25,
+        "max_measured_added_light": 0.0,
+        "unresolved": 101,
+        "unresolved_with_foreground": 75,
+        "final_ln_E_n_range": [
+          46.67758251964644,
+          66.36345781619063
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 101,
+        "suffix_above_1e_6": 0
+      },
+      "to_240M": {
+        "split_M": 160.0,
+        "checked_suffixes": 101,
+        "finite_tail_bound_below_1e_6": 101,
+        "max_sampled_bound": 7.837255979906007e-79,
+        "max_measured_added_light": 0.0,
+        "unresolved": 101,
+        "unresolved_with_foreground": 75,
+        "final_ln_E_n_range": [
+          77.6947919873905,
+          105.00448719390126
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 101,
+        "suffix_above_1e_6": 0
+      },
+      "to_320M": {
+        "split_M": 240.0,
+        "checked_suffixes": 101,
+        "finite_tail_bound_below_1e_6": 101,
+        "max_sampled_bound": 1.0273720333050635e-132,
+        "max_measured_added_light": 0.0,
+        "unresolved": 101,
+        "unresolved_with_foreground": 75,
+        "final_ln_E_n_range": [
+          108.97237673324723,
+          144.24901352076316
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 101,
+        "suffix_above_1e_6": 0
+      }
+    },
+    {
+      "time_M": 450.0,
+      "model": "v1",
+      "position": [
+        -1.6,
+        11.7,
+        3.4
+      ],
+      "extent": 1.02,
+      "to_160M": {
+        "split_M": 80.0,
+        "checked_suffixes": 101,
+        "finite_tail_bound_below_1e_6": 101,
+        "max_sampled_bound": 1.784263828641777e-25,
+        "max_measured_added_light": 0.0,
+        "unresolved": 101,
+        "unresolved_with_foreground": 75,
+        "final_ln_E_n_range": [
+          46.67758251964644,
+          66.36345781619063
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 101,
+        "suffix_above_1e_6": 0
+      },
+      "to_240M": {
+        "split_M": 160.0,
+        "checked_suffixes": 101,
+        "finite_tail_bound_below_1e_6": 101,
+        "max_sampled_bound": 7.837255979906007e-79,
+        "max_measured_added_light": 0.0,
+        "unresolved": 101,
+        "unresolved_with_foreground": 75,
+        "final_ln_E_n_range": [
+          77.6947919873905,
+          105.00448719390126
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 101,
+        "suffix_above_1e_6": 0
+      },
+      "to_320M": {
+        "split_M": 240.0,
+        "checked_suffixes": 101,
+        "finite_tail_bound_below_1e_6": 101,
+        "max_sampled_bound": 1.0273720333050635e-132,
+        "max_measured_added_light": 0.0,
+        "unresolved": 101,
+        "unresolved_with_foreground": 75,
+        "final_ln_E_n_range": [
+          108.97237673324723,
+          144.24901352076316
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 101,
+        "suffix_above_1e_6": 0
+      }
+    },
+    {
+      "time_M": 800.0,
+      "model": "wide",
+      "position": [
+        -0.1,
+        11.0,
+        2.75
+      ],
+      "extent": 0.96,
+      "mean_R_32x18_80M": {
+        "legacy": 0.012912319644743993,
+        "film": 0.049414059541946456,
+        "film_smooth": 0.04935710378984369,
+        "film_unshifted": 0.15287905795760715
+      },
+      "to_160M": {
+        "split_M": 80.0,
+        "checked_suffixes": 107,
+        "finite_tail_bound_below_1e_6": 107,
+        "max_sampled_bound": 3.52540914786124e-27,
+        "max_measured_added_light": 0.0,
+        "unresolved": 107,
+        "unresolved_with_foreground": 107,
+        "final_ln_E_n_range": [
+          45.64089398781657,
+          58.21059567420098
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 107,
+        "suffix_above_1e_6": 0
+      },
+      "to_240M": {
+        "split_M": 160.0,
+        "checked_suffixes": 107,
+        "finite_tail_bound_below_1e_6": 107,
+        "max_sampled_bound": 4.957033856083217e-77,
+        "max_measured_added_light": 0.0,
+        "unresolved": 107,
+        "unresolved_with_foreground": 107,
+        "final_ln_E_n_range": [
+          74.80423263622875,
+          93.3718803469449
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 107,
+        "suffix_above_1e_6": 0
+      },
+      "to_320M": {
+        "split_M": 240.0,
+        "checked_suffixes": 107,
+        "finite_tail_bound_below_1e_6": 107,
+        "max_sampled_bound": 1.079617453422173e-127,
+        "max_measured_added_light": 0.0,
+        "unresolved": 107,
+        "unresolved_with_foreground": 107,
+        "final_ln_E_n_range": [
+          104.57415071632995,
+          129.58434362916014
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 107,
+        "suffix_above_1e_6": 0
+      }
+    },
+    {
+      "time_M": 800.0,
+      "model": "v1",
+      "position": [
+        -0.1,
+        11.0,
+        2.75
+      ],
+      "extent": 0.96,
+      "to_160M": {
+        "split_M": 80.0,
+        "checked_suffixes": 107,
+        "finite_tail_bound_below_1e_6": 107,
+        "max_sampled_bound": 3.52540914786124e-27,
+        "max_measured_added_light": 0.0,
+        "unresolved": 107,
+        "unresolved_with_foreground": 107,
+        "final_ln_E_n_range": [
+          45.64089398781657,
+          58.21059567420098
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 107,
+        "suffix_above_1e_6": 0
+      },
+      "to_240M": {
+        "split_M": 160.0,
+        "checked_suffixes": 107,
+        "finite_tail_bound_below_1e_6": 107,
+        "max_sampled_bound": 4.957033856083217e-77,
+        "max_measured_added_light": 0.0,
+        "unresolved": 107,
+        "unresolved_with_foreground": 107,
+        "final_ln_E_n_range": [
+          74.80423263622875,
+          93.3718803469449
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 107,
+        "suffix_above_1e_6": 0
+      },
+      "to_320M": {
+        "split_M": 240.0,
+        "checked_suffixes": 107,
+        "finite_tail_bound_below_1e_6": 107,
+        "max_sampled_bound": 1.079617453422173e-127,
+        "max_measured_added_light": 0.0,
+        "unresolved": 107,
+        "unresolved_with_foreground": 107,
+        "final_ln_E_n_range": [
+          104.57415071632995,
+          129.58434362916014
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 107,
+        "suffix_above_1e_6": 0
+      }
+    },
+    {
+      "time_M": 875.0,
+      "model": "wide",
+      "position": [
+        0.26,
+        10.8,
+        2.52
+      ],
+      "extent": 0.93,
+      "mean_R_32x18_80M": {
+        "legacy": 0.00807090411899138,
+        "film": 0.03562785144740279,
+        "film_smooth": 0.03608273727558656,
+        "film_unshifted": 0.18619242503430597
+      },
+      "to_160M": {
+        "split_M": 80.0,
+        "checked_suffixes": 192,
+        "finite_tail_bound_below_1e_6": 192,
+        "max_sampled_bound": 1.7758510699188517e-19,
+        "max_measured_added_light": 0.0,
+        "unresolved": 192,
+        "unresolved_with_foreground": 192,
+        "final_ln_E_n_range": [
+          39.59337201515401,
+          52.955094674399874
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 192,
+        "suffix_above_1e_6": 0
+      },
+      "to_240M": {
+        "split_M": 160.0,
+        "checked_suffixes": 192,
+        "finite_tail_bound_below_1e_6": 192,
+        "max_sampled_bound": 1.5882094709386546e-66,
+        "max_measured_added_light": 0.0,
+        "unresolved": 192,
+        "unresolved_with_foreground": 192,
+        "final_ln_E_n_range": [
+          67.98475062771823,
+          86.84605719886781
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 192,
+        "suffix_above_1e_6": 0
+      },
+      "to_320M": {
+        "split_M": 240.0,
+        "checked_suffixes": 192,
+        "finite_tail_bound_below_1e_6": 192,
+        "max_sampled_bound": 7.585154376243845e-116,
+        "max_measured_added_light": 0.0,
+        "unresolved": 192,
+        "unresolved_with_foreground": 192,
+        "final_ln_E_n_range": [
+          97.19099175563032,
+          122.07994127757073
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 192,
+        "suffix_above_1e_6": 0
+      }
+    },
+    {
+      "time_M": 875.0,
+      "model": "v1",
+      "position": [
+        0.26,
+        10.8,
+        2.52
+      ],
+      "extent": 0.93,
+      "to_160M": {
+        "split_M": 80.0,
+        "checked_suffixes": 192,
+        "finite_tail_bound_below_1e_6": 192,
+        "max_sampled_bound": 1.7758510699188517e-19,
+        "max_measured_added_light": 0.0,
+        "unresolved": 192,
+        "unresolved_with_foreground": 192,
+        "final_ln_E_n_range": [
+          39.59337201515401,
+          52.955094674399874
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 192,
+        "suffix_above_1e_6": 0
+      },
+      "to_240M": {
+        "split_M": 160.0,
+        "checked_suffixes": 192,
+        "finite_tail_bound_below_1e_6": 192,
+        "max_sampled_bound": 1.5882094709386546e-66,
+        "max_measured_added_light": 0.0,
+        "unresolved": 192,
+        "unresolved_with_foreground": 192,
+        "final_ln_E_n_range": [
+          67.98475062771823,
+          86.84605719886781
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 192,
+        "suffix_above_1e_6": 0
+      },
+      "to_320M": {
+        "split_M": 240.0,
+        "checked_suffixes": 192,
+        "finite_tail_bound_below_1e_6": 192,
+        "max_sampled_bound": 7.585154376243845e-116,
+        "max_measured_added_light": 0.0,
+        "unresolved": 192,
+        "unresolved_with_foreground": 192,
+        "final_ln_E_n_range": [
+          97.19099175563032,
+          122.07994127757073
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 192,
+        "suffix_above_1e_6": 0
+      }
+    },
+    {
+      "time_M": 895.0,
+      "model": "wide",
+      "position": [
+        0.36,
+        10.72,
+        2.5
+      ],
+      "extent": 0.9,
+      "mean_R_32x18_80M": {
+        "legacy": 0.03363836571775566,
+        "film": 0.029975293745448803,
+        "film_smooth": 0.03020911474265701,
+        "film_unshifted": 1.0524088475057825
+      },
+      "to_160M": {
+        "split_M": 80.0,
+        "checked_suffixes": 194,
+        "finite_tail_bound_below_1e_6": 194,
+        "max_sampled_bound": 3.534859549049072e-15,
+        "max_measured_added_light": 0.0,
+        "unresolved": 194,
+        "unresolved_with_foreground": 194,
+        "final_ln_E_n_range": [
+          37.586846542543704,
+          51.68054766256083
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 194,
+        "suffix_above_1e_6": 0
+      },
+      "to_240M": {
+        "split_M": 160.0,
+        "checked_suffixes": 194,
+        "finite_tail_bound_below_1e_6": 194,
+        "max_sampled_bound": 4.8598789956883314e-63,
+        "max_measured_added_light": 0.0,
+        "unresolved": 194,
+        "unresolved_with_foreground": 194,
+        "final_ln_E_n_range": [
+          65.71460597765139,
+          85.15128210085156
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 194,
+        "suffix_above_1e_6": 0
+      },
+      "to_320M": {
+        "split_M": 240.0,
+        "checked_suffixes": 194,
+        "finite_tail_bound_below_1e_6": 194,
+        "max_sampled_bound": 6.662271988503469e-112,
+        "max_measured_added_light": 0.0,
+        "unresolved": 194,
+        "unresolved_with_foreground": 194,
+        "final_ln_E_n_range": [
+          94.74410382848194,
+          120.08761207999362
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 194,
+        "suffix_above_1e_6": 0
+      }
+    },
+    {
+      "time_M": 895.0,
+      "model": "v1",
+      "position": [
+        0.36,
+        10.72,
+        2.5
+      ],
+      "extent": 0.9,
+      "to_160M": {
+        "split_M": 80.0,
+        "checked_suffixes": 201,
+        "finite_tail_bound_below_1e_6": 201,
+        "max_sampled_bound": 3.3845448041113646e-14,
+        "max_measured_added_light": 0.0,
+        "unresolved": 201,
+        "unresolved_with_foreground": 201,
+        "final_ln_E_n_range": [
+          36.09755077563992,
+          51.66479134504422
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 201,
+        "suffix_above_1e_6": 0
+      },
+      "to_240M": {
+        "split_M": 160.0,
+        "checked_suffixes": 201,
+        "finite_tail_bound_below_1e_6": 201,
+        "max_sampled_bound": 1.8784394015343534e-60,
+        "max_measured_added_light": 0.0,
+        "unresolved": 201,
+        "unresolved_with_foreground": 201,
+        "final_ln_E_n_range": [
+          64.22531037416994,
+          85.13552578333488
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 201,
+        "suffix_above_1e_6": 0
+      },
+      "to_320M": {
+        "split_M": 240.0,
+        "checked_suffixes": 201,
+        "finite_tail_bound_below_1e_6": 201,
+        "max_sampled_bound": 2.5750982809228345e-109,
+        "max_measured_added_light": 0.0,
+        "unresolved": 201,
+        "unresolved_with_foreground": 201,
+        "final_ln_E_n_range": [
+          93.25480822499976,
+          120.07185576247693
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 201,
+        "suffix_above_1e_6": 0
+      }
+    },
+    {
+      "time_M": 898.0,
+      "model": "wide",
+      "position": [
+        0.39,
+        10.71,
+        2.5
+      ],
+      "extent": 0.895,
+      "quadrature_96x54": {
+        "midpoint_vs_dense": {
+          "flux": [
+            0.032136480753691604,
+            0.032137227548597574
+          ],
+          "relative_flux_delta": -2.3237689213861934e-05,
+          "max_linear": 0.0001983599033408487,
+          "display_p99": 0.0,
+          "display_max": 1,
+          "pixels_over_8": 0,
+          "status_changes": 0
+        },
+        "film_vs_dense": {
+          "flux": [
+            0.03213676486304155,
+            0.032137227548597574
+          ],
+          "relative_flux_delta": -1.4397183307757189e-05,
+          "max_linear": 0.0001284527371578359,
+          "display_p99": 0.0,
+          "display_max": 1,
+          "pixels_over_8": 0,
+          "status_changes": 0
+        },
+        "same_step": {
+          "flux": [
+            0.032136480753691604,
+            0.03213676486304155
+          ],
+          "relative_flux_delta": -8.840633186291136e-06,
+          "max_linear": 7.874758811377003e-05,
+          "display_p99": 0.0,
+          "display_max": 1,
+          "pixels_over_8": 0,
+          "status_changes": 0
+        }
+      },
+      "mean_R_32x18_80M": {
+        "legacy": 0.045241815595899765,
+        "film": 0.02880274993895731,
+        "film_smooth": 0.029038664728417415,
+        "film_unshifted": 1.256155226233456
+      },
+      "to_160M": {
+        "split_M": 80.0,
+        "checked_suffixes": 184,
+        "finite_tail_bound_below_1e_6": 184,
+        "max_sampled_bound": 1.4061642319905343e-15,
+        "max_measured_added_light": 0.0,
+        "unresolved": 184,
+        "unresolved_with_foreground": 184,
+        "final_ln_E_n_range": [
+          36.74058890429708,
+          51.63180902326097
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 184,
+        "suffix_above_1e_6": 0
+      },
+      "to_240M": {
+        "split_M": 160.0,
+        "checked_suffixes": 184,
+        "finite_tail_bound_below_1e_6": 184,
+        "max_sampled_bound": 1.4345979726715027e-61,
+        "max_measured_added_light": 0.0,
+        "unresolved": 184,
+        "unresolved_with_foreground": 184,
+        "final_ln_E_n_range": [
+          64.82576975206567,
+          85.03520504937669
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 184,
+        "suffix_above_1e_6": 0
+      },
+      "to_320M": {
+        "split_M": 240.0,
+        "checked_suffixes": 184,
+        "finite_tail_bound_below_1e_6": 184,
+        "max_sampled_bound": 2.331799904536132e-110,
+        "max_measured_added_light": 0.0,
+        "unresolved": 184,
+        "unresolved_with_foreground": 184,
+        "final_ln_E_n_range": [
+          93.82750058462489,
+          119.92514359371893
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 184,
+        "suffix_above_1e_6": 0
+      }
+    },
+    {
+      "time_M": 898.0,
+      "model": "v1",
+      "position": [
+        0.39,
+        10.71,
+        2.5
+      ],
+      "extent": 0.895,
+      "to_160M": {
+        "split_M": 80.0,
+        "checked_suffixes": 186,
+        "finite_tail_bound_below_1e_6": 186,
+        "max_sampled_bound": 1.9612747973021207e-12,
+        "max_measured_added_light": 0.0,
+        "unresolved": 186,
+        "unresolved_with_foreground": 186,
+        "final_ln_E_n_range": [
+          35.0135914193592,
+          51.601722701747164
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 186,
+        "suffix_above_1e_6": 0
+      },
+      "to_240M": {
+        "split_M": 160.0,
+        "checked_suffixes": 186,
+        "finite_tail_bound_below_1e_6": 186,
+        "max_sampled_bound": 1.4349346532698083e-58,
+        "max_measured_added_light": 0.0,
+        "unresolved": 186,
+        "unresolved_with_foreground": 186,
+        "final_ln_E_n_range": [
+          63.09877243278568,
+          85.005118727863
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 186,
+        "suffix_above_1e_6": 0
+      },
+      "to_320M": {
+        "split_M": 240.0,
+        "checked_suffixes": 186,
+        "finite_tail_bound_below_1e_6": 186,
+        "max_sampled_bound": 2.332345605215672e-107,
+        "max_measured_added_light": 0.0,
+        "unresolved": 186,
+        "unresolved_with_foreground": 186,
+        "final_ln_E_n_range": [
+          92.10050326534407,
+          119.89505727220525
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 186,
+        "suffix_above_1e_6": 0
+      }
+    },
+    {
+      "time_M": 910.0,
+      "model": "wide",
+      "position": [
+        0.55,
+        10.72,
+        2.54
+      ],
+      "extent": 0.88,
+      "mean_R_32x18_80M": {
+        "legacy": 0.08227760817799926,
+        "film": 0.021958404734546466,
+        "film_smooth": 0.02219988104141836,
+        "film_unshifted": 1.6265650866531962
+      },
+      "to_160M": {
+        "split_M": 80.0,
+        "checked_suffixes": 217,
+        "finite_tail_bound_below_1e_6": 217,
+        "max_sampled_bound": 1.5759189617721208e-15,
+        "max_measured_added_light": 0.0,
+        "unresolved": 217,
+        "unresolved_with_foreground": 217,
+        "final_ln_E_n_range": [
+          36.410317448747385,
+          50.38955687203234
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 217,
+        "suffix_above_1e_6": 0
+      },
+      "to_240M": {
+        "split_M": 160.0,
+        "checked_suffixes": 217,
+        "finite_tail_bound_below_1e_6": 217,
+        "max_sampled_bound": 5.376384422185777e-61,
+        "max_measured_added_light": 0.0,
+        "unresolved": 217,
+        "unresolved_with_foreground": 217,
+        "final_ln_E_n_range": [
+          64.31594400326757,
+          83.51037374321676
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 217,
+        "suffix_above_1e_6": 0
+      },
+      "to_320M": {
+        "split_M": 240.0,
+        "checked_suffixes": 217,
+        "finite_tail_bound_below_1e_6": 217,
+        "max_sampled_bound": 1.7920855695523537e-109,
+        "max_measured_added_light": 0.0,
+        "unresolved": 217,
+        "unresolved_with_foreground": 217,
+        "final_ln_E_n_range": [
+          93.20288374119218,
+          118.2094872777723
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 217,
+        "suffix_above_1e_6": 0
+      }
+    },
+    {
+      "time_M": 910.0,
+      "model": "v1",
+      "position": [
+        0.55,
+        10.72,
+        2.54
+      ],
+      "extent": 0.88,
+      "to_160M": {
+        "split_M": 80.0,
+        "checked_suffixes": 230,
+        "finite_tail_bound_below_1e_6": 230,
+        "max_sampled_bound": 4.0134188070749095e-17,
+        "max_measured_added_light": 0.0,
+        "unresolved": 230,
+        "unresolved_with_foreground": 230,
+        "final_ln_E_n_range": [
+          37.71502247966221,
+          50.27317937058033
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 230,
+        "suffix_above_1e_6": 0
+      },
+      "to_240M": {
+        "split_M": 160.0,
+        "checked_suffixes": 230,
+        "finite_tail_bound_below_1e_6": 230,
+        "max_sampled_bound": 2.9106201616790716e-63,
+        "max_measured_added_light": 0.0,
+        "unresolved": 230,
+        "unresolved_with_foreground": 230,
+        "final_ln_E_n_range": [
+          65.62064902338992,
+          83.39399624176139
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 230,
+        "suffix_above_1e_6": 0
+      },
+      "to_320M": {
+        "split_M": 240.0,
+        "checked_suffixes": 230,
+        "finite_tail_bound_below_1e_6": 230,
+        "max_sampled_bound": 9.701837133396238e-112,
+        "max_measured_added_light": 0.0,
+        "unresolved": 230,
+        "unresolved_with_foreground": 230,
+        "final_ln_E_n_range": [
+          94.50758876131506,
+          118.09310977631694
+        ],
+        "infinite_tail_bound": null,
+        "early_stops": 0,
+        "captured": 0,
+        "sphere_after_split": 0,
+        "active_after_split": 230,
+        "suffix_above_1e_6": 0
+      }
+    }
+  ]
+}

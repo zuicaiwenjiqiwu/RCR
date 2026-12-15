@@ -78,13 +78,16 @@ def compile_kernel(kind,match,derivative,quality="legacy"):
     return cl,ds[0],q,kernel,hashlib.sha256(source.encode()).hexdigest()
 
 
-def render(model,t,state,budget,step,kind,match,derivative,radius=RADIUS,tile=8192,*,quality="legacy"):
+def render(model,t,state,budget,step,kind,match,derivative,radius=RADIUS,tile=8192,*,quality="legacy",split_M=None):
     start=perf_counter()
     if not np.isfinite([t,budget,step,radius]).all() or not 0 < step <= .25 or budget<step*2 or t-budget<EARLIEST:
         raise ValueError("Bad integration domain")
     n=round(budget/step)
     if n>20000 or abs(n*step-budget)>1e-9 or n%2:
         raise ValueError("Budget must have an even integer step count <= 20000")
+    split=n//2 if split_M is None else round(split_M/step)
+    if not 0<split<n or (split_M is not None and abs(split_M-step*split)>1.e-9):
+        raise ValueError("Checkpoint must be an interior timestep")
     shape=state.shape[:-1]
     if (state.shape[-1]!=7 or not state.size or not np.isfinite(state).all()
             or not np.allclose(np.linalg.norm(state[...,3:6],axis=-1),1.,rtol=0,atol=1e-7)
@@ -109,7 +112,7 @@ def render(model,t,state,budget,step,kind,match,derivative,radius=RADIUS,tile=81
         cl.enqueue_copy(q,ib,src[sl],is_blocking=False)
         ev=kernel(q,(sl.stop-sl.start,),None,tb,mb,ib,ob,sb,np.int32(n),np.float64(step),
                   np.float64(radius),np.float64(t),np.float64(model.orbit.common),
-                  np.float64(model.orbit.mf),np.int32(n//2))
+                  np.float64(model.orbit.mf),np.int32(split))
         cl.enqueue_copy(q,vals[sl],ob,is_blocking=False)
         cl.enqueue_copy(q,status[sl],sb,is_blocking=True)
         ns+=ev.profile.end-ev.profile.start
@@ -133,14 +136,17 @@ def tail_bound(gmax,duration):
     return 2.352*3**1.5*duration*gmax**4
 
 
-def audit(values,status,budget):
+def audit(values,status,budget,*,split_M=None):
+    split_M=budget/2 if split_M is None else split_M
+    if not 0<split_M<budget:
+        raise ValueError("Expected interior checkpoint")
     late=np.isfinite(values[...,11]) & np.isin(status,[0,1])
-    bound=tail_bound(values[...,16][late],budget/2)
+    bound=tail_bound(values[...,16][late],budget-split_M)
     add=values[...,9][late]
     if not np.all(add<=bound*(1+1e-11)+1e-300):
         raise RuntimeError("Finite interval upper bound violated")
     unresolved=status==0
-    return dict(split_M=budget/2,checked_suffixes=int(late.sum()),
+    return dict(split_M=split_M,checked_suffixes=int(late.sum()),
                 finite_tail_bound_below_1e_6=int(np.count_nonzero(bound<1.e-6)),
                 max_sampled_bound=float(bound.max(initial=0.)),max_measured_added_light=float(add.max(initial=0.)),
                 unresolved=int(unresolved.sum()),unresolved_with_foreground=int((unresolved&(values[...,0]>0)).sum()),
