@@ -37,7 +37,7 @@ def identity(args):
     files = {Path(__file__).resolve(), Path(SAMPLE).resolve()}
     for d in (exp/"film_scene", exp/"disk_transfer", root/"engines/binary_black_hole"):
         if d.is_dir():
-            files.update(p for p in d.rglob("*") if p.suffix in {".py", ".cl", ".json", ".npz"})
+            files.update(p for p in d.rglob("*") if p.suffix in {".py", ".cl", ".npz"})
     files.update(p for p in (exp/"film_scene.py",) if p.is_file())
     sources = {p.relative_to(root).as_posix(): sha(p) for p in sorted(files)}
     data = dict(schema=SCHEMA, width=args.width, height=args.width*9//16, fps=FPS, frames=FRAMES,
