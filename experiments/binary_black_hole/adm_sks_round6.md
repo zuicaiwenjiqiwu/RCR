@@ -58,3 +58,7 @@ bash deploy/slurm/binary_black_hole/e49.sh --dry-run output/r6-hpc-smoke smoke
 ## 自动验收
 
 云端 `python -m rcr test binary_black_hole` 含 PoCL：106 项运行，105 通过、1 跳过。全仓库 CPU 回归：182 项运行，167 通过、15 跳过；使用带 OpenEXR 支持的 OpenCV 4.11，开启 `OPENCV_IO_ENABLE_OPENEXR=1`。另以 PoCL 实追迹 898M 附近三帧，验证了单独的引力波叠层和连续序列输出。
+
+### E49 RTX 实测样片
+
+[RTX 5060 编码与数值验收记录](film_pipeline/results/rtx_preview_160.json)：160×90、24 fps，完整追迹 960 帧，耗时 935.13 秒（与 1080p 关键帧共用同一 GPU，含逐帧写盘，不含末尾编码验证）。视频与双声道音轨均从 0 开始、各 40.000 秒，H.264/AAC 完整解码通过。共 13,824,000 条中心光线，10,011,199 到达有限背景球，3,812,801 在有限预算内未决，数值失效 0；3,663,437 条未决光线仍积累了盘的前景。样片是观察构图和节奏用的低分辨率验证，不具备 E45 的抗锯齿。复跑渲染所用转移默认值未改变；验收 JSON 包含实际采用的文件校验和。交我算只完成脚本预演，未实际提交。
