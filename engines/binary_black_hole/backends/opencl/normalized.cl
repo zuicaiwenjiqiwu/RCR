@@ -76,6 +76,9 @@ int energy(__global const R *p, State y, V *giq, V *shift, R *alpha, R *en) {
     *alpha=sqrt(a2); *giq=solve(l,y.q); *en=sqrt(dot(*giq,y.q));
     return *alpha>0 && *en>0 && isfinite(*alpha) && isfinite(*en) ? 0 : 4;
 }
+#if ANALYTIC
+int derivative(__global const R *p, State y,R h,State *dy);
+#else
 int derivative(__global const R *p, State y,R h,State *dy) {
     V giq,shift; R alpha,n;
     int code=energy(p,y,&giq,&shift,&alpha,&n);
@@ -96,6 +99,12 @@ int derivative(__global const R *p, State y,R h,State *dy) {
     *dy=(State){k/kt,F-y.q*longitudinal,longitudinal};
     return all(isfinite(dy->x)) && all(isfinite(dy->q)) && isfinite(dy->L) ? 0 : 6;
 }
+#endif
+#if MIXED
+typedef float OutputReal;
+#else
+typedef R OutputReal;
+#endif
 State advance(State y, State dy,R dt) {
     return (State){y.x+dt*dy.x,y.q+dt*dy.q,y.L+dt*dy.L};
 }
@@ -104,11 +113,11 @@ State unit(State y) {
     return y;
 }
 __kernel void trace(__global const R *table,__global const R *input,
-                    __global R *output,__global int *status,int steps,
+                    __global OutputReal *output,__global int *status,int steps,
                     int domain_limited,R dt,R h,R rad) {
     size_t i=get_global_id(0);
     __global const R *in=input+7*i;
-    __global R *out=output+10*i;
+    __global OutputReal *out=output+10*i;
     State y={vload3(0,in),vload3(0,in+3),in[6]}, a,b,c,d;
     int tag=0; R elapsed=0, en=0, alpha=0; V giq,shift;
     int j=0; R drift=0;
@@ -141,7 +150,11 @@ __kernel void trace(__global const R *table,__global const R *input,
     // Unescaped energy evaluated here at the last accepted grid node.
     if (tag!=1 && !energy(table+32*j,y,&giq,&shift,&alpha,&en)) out[8]=y.L+log(en);
     else out[8]=(R)NAN;
+#if MIXED
+    vstore3(convert_float3(y.x),0,out); vstore3(convert_float3(y.q),0,out+3);
+#else
     vstore3(y.x,0,out); vstore3(y.q,0,out+3);
+#endif
     out[6]=y.L; out[7]=elapsed; out[9]=drift;
     status[i]=tag;
 }
