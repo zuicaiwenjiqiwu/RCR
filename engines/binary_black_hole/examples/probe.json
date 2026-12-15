@@ -1,0 +1,6 @@
+{
+  "schema": "rcr.task/1",
+  "engine": "binary_black_hole",
+  "task": "probe",
+  "parameters": {"sample": "gw150914.npz"}
+}

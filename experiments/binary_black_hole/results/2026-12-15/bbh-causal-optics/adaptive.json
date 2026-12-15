@@ -1,0 +1,170 @@
+[
+  {
+    "model": "adm",
+    "t": 875,
+    "rtol": 1e-07,
+    "status": "CAUSAL_BOUNDARY_UNCERTAIN",
+    "reason": "disk_proximity",
+    "end_time": 883.9555056650795,
+    "xyz": [
+      -0.6402149625897218,
+      -1.283079313716322,
+      0.049999999999976515
+    ],
+    "evaluations": 653
+  },
+  {
+    "model": "adm",
+    "t": 875,
+    "rtol": 1e-09,
+    "status": "CAUSAL_BOUNDARY_UNCERTAIN",
+    "reason": "disk_proximity",
+    "end_time": 883.9555056646408,
+    "xyz": [
+      -0.6402149624569872,
+      -1.2830793138255696,
+      0.05000000000000052
+    ],
+    "evaluations": 773
+  },
+  {
+    "model": "hybrid",
+    "t": 875,
+    "rtol": 1e-07,
+    "status": "CAUSAL_BOUNDARY_UNCERTAIN",
+    "reason": "disk_proximity",
+    "end_time": 883.3676125667043,
+    "xyz": [
+      -0.6489599061775895,
+      -1.0416073000775905,
+      0.049999999999964684
+    ],
+    "evaluations": 893
+  },
+  {
+    "model": "hybrid",
+    "t": 875,
+    "rtol": 1e-09,
+    "status": "CAUSAL_BOUNDARY_UNCERTAIN",
+    "reason": "disk_proximity",
+    "end_time": 883.3676125505755,
+    "xyz": [
+      -0.6489599148643931,
+      -1.0416073084506612,
+      0.049999999999960555
+    ],
+    "evaluations": 1277
+  },
+  {
+    "model": "adm",
+    "t": 890,
+    "rtol": 1e-07,
+    "status": "CAUSAL_BOUNDARY_UNCERTAIN",
+    "reason": "disk_proximity",
+    "end_time": 893.4476366101351,
+    "xyz": [
+      0.4200450172414312,
+      -0.38137458056847484,
+      0.04999999999999036
+    ],
+    "evaluations": 353
+  },
+  {
+    "model": "adm",
+    "t": 890,
+    "rtol": 1e-09,
+    "status": "CAUSAL_BOUNDARY_UNCERTAIN",
+    "reason": "disk_proximity",
+    "end_time": 893.4476366098592,
+    "xyz": [
+      0.42004501741900785,
+      -0.38137458022459925,
+      0.05000000000003111
+    ],
+    "evaluations": 521
+  },
+  {
+    "model": "hybrid",
+    "t": 890,
+    "rtol": 1e-07,
+    "status": "CAUSAL_BOUNDARY_UNCERTAIN",
+    "reason": "disk_proximity",
+    "end_time": 893.4476366101351,
+    "xyz": [
+      0.4200450172414312,
+      -0.38137458056847484,
+      0.04999999999999036
+    ],
+    "evaluations": 353
+  },
+  {
+    "model": "hybrid",
+    "t": 890,
+    "rtol": 1e-09,
+    "status": "CAUSAL_BOUNDARY_UNCERTAIN",
+    "reason": "disk_proximity",
+    "end_time": 893.4476366098592,
+    "xyz": [
+      0.42004501741900785,
+      -0.38137458022459925,
+      0.05000000000003111
+    ],
+    "evaluations": 521
+  },
+  {
+    "model": "adm",
+    "t": 895,
+    "rtol": 1e-07,
+    "status": "CAUSAL_BOUNDARY_UNCERTAIN",
+    "reason": "disk_proximity",
+    "end_time": 895.7088345422077,
+    "xyz": [
+      0.002327371073561617,
+      -0.15645426546392485,
+      0.024028583344712563
+    ],
+    "evaluations": 197
+  },
+  {
+    "model": "adm",
+    "t": 895,
+    "rtol": 1e-09,
+    "status": "CAUSAL_BOUNDARY_UNCERTAIN",
+    "reason": "disk_proximity",
+    "end_time": 895.7088345382442,
+    "xyz": [
+      0.002327370856584183,
+      -0.15645426516606908,
+      0.024028581796737093
+    ],
+    "evaluations": 293
+  },
+  {
+    "model": "hybrid",
+    "t": 895,
+    "rtol": 1e-07,
+    "status": "CAUSAL_BOUNDARY_UNCERTAIN",
+    "reason": "disk_proximity",
+    "end_time": 895.7088345422077,
+    "xyz": [
+      0.002327371073561617,
+      -0.15645426546392485,
+      0.024028583344712563
+    ],
+    "evaluations": 197
+  },
+  {
+    "model": "hybrid",
+    "t": 895,
+    "rtol": 1e-09,
+    "status": "CAUSAL_BOUNDARY_UNCERTAIN",
+    "reason": "disk_proximity",
+    "end_time": 895.7088345382442,
+    "xyz": [
+      0.002327370856584183,
+      -0.15645426516606908,
+      0.024028581796737093
+    ],
+    "evaluations": 293
+  }
+]

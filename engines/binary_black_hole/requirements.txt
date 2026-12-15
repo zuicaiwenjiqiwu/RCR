@@ -1,0 +1,4 @@
+numpy>=1.26
+scipy>=1.11
+# Only needed to rebuild the diagnostic sample from the original archive
+h5py>=3.10

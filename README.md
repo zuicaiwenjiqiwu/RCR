@@ -23,6 +23,7 @@ python -m rcr produce cold_blue --config productions/cold_blue/configs/preview.j
 | 组件 | 说明 |
 |---|---|
 | [kerr](engines/kerr/README.md) | 黑洞外部轨道与吸积盘 |
+| [binary_black_hole](engines/binary_black_hole/README.md) | 后牛顿与数值轨道匹配、半解析度规及光线诊断 |
 | [kerr_infall](engines/kerr_infall/README.md) | 跨视界世界线与光场 |
 | [wormhole](engines/wormhole/README.md) | 双侧天球及虫洞 |
 | [flyby](productions/flyby/README.md) | 20 秒飞掠 |

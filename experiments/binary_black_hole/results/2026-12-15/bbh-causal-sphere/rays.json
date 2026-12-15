@@ -1,0 +1,434 @@
+[
+  {
+    "t": 450,
+    "model": "sks",
+    "steps": 144,
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 22,
+      "ESCAPED": 19,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "escaped_below_1e_minus_7": 13,
+    "max_residual_escaped": 1.8384219015289026e-06
+  },
+  {
+    "t": 450,
+    "model": "adm",
+    "steps": 144,
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 18,
+      "ESCAPED": 23,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "escaped_below_1e_minus_7": 13,
+    "max_residual_escaped": 8.522999234565431e-06
+  },
+  {
+    "t": 450,
+    "model": "hybrid",
+    "steps": 144,
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 22,
+      "ESCAPED": 19,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "escaped_below_1e_minus_7": 13,
+    "max_residual_escaped": 1.8384219015289026e-06
+  },
+  {
+    "t": 800,
+    "model": "sks",
+    "steps": 144,
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 22,
+      "ESCAPED": 19,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "escaped_below_1e_minus_7": 16,
+    "max_residual_escaped": 1.4341871690478507e-05
+  },
+  {
+    "t": 800,
+    "model": "adm",
+    "steps": 144,
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 21,
+      "ESCAPED": 20,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "escaped_below_1e_minus_7": 16,
+    "max_residual_escaped": 6.0888895720388146e-06
+  },
+  {
+    "t": 800,
+    "model": "hybrid",
+    "steps": 144,
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 22,
+      "ESCAPED": 19,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "escaped_below_1e_minus_7": 16,
+    "max_residual_escaped": 9.048889413378046e-05
+  },
+  {
+    "t": 875,
+    "model": "sks",
+    "steps": 144,
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 24,
+      "ESCAPED": 17,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "escaped_below_1e_minus_7": 9,
+    "max_residual_escaped": 1.8272355793202183e-06
+  },
+  {
+    "t": 875,
+    "model": "adm",
+    "steps": 144,
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 23,
+      "ESCAPED": 18,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "escaped_below_1e_minus_7": 9,
+    "max_residual_escaped": 8.787322145290608e-06
+  },
+  {
+    "t": 875,
+    "model": "hybrid",
+    "steps": 144,
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 22,
+      "ESCAPED": 19,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "escaped_below_1e_minus_7": 9,
+    "max_residual_escaped": 0.0012362386369881987
+  },
+  {
+    "t": 890,
+    "model": "sks",
+    "steps": 144,
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 20,
+      "ESCAPED": 21,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "escaped_below_1e_minus_7": 11,
+    "max_residual_escaped": 3.058806558635246e-07
+  },
+  {
+    "t": 890,
+    "model": "sks",
+    "steps": 288,
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 20,
+      "ESCAPED": 21,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "escaped_below_1e_minus_7": 21,
+    "max_residual_escaped": 8.548197883328937e-08
+  },
+  {
+    "t": 890,
+    "model": "sks",
+    "steps": 576,
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 20,
+      "ESCAPED": 21,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "escaped_below_1e_minus_7": 21,
+    "max_residual_escaped": 6.699498372747434e-08
+  },
+  {
+    "t": 890,
+    "model": "adm",
+    "steps": 144,
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 19,
+      "ESCAPED": 22,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "escaped_below_1e_minus_7": 11,
+    "max_residual_escaped": 5.286645937287969e-06
+  },
+  {
+    "t": 890,
+    "model": "adm",
+    "steps": 288,
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 19,
+      "ESCAPED": 22,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "escaped_below_1e_minus_7": 21,
+    "max_residual_escaped": 6.412023358077652e-07
+  },
+  {
+    "t": 890,
+    "model": "adm",
+    "steps": 576,
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 19,
+      "ESCAPED": 22,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "escaped_below_1e_minus_7": 21,
+    "max_residual_escaped": 1.6430848954574364e-07
+  },
+  {
+    "t": 890,
+    "model": "hybrid",
+    "steps": 144,
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 20,
+      "ESCAPED": 21,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "escaped_below_1e_minus_7": 11,
+    "max_residual_escaped": 3.058806558635246e-07
+  },
+  {
+    "t": 890,
+    "model": "hybrid",
+    "steps": 288,
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 20,
+      "ESCAPED": 21,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "escaped_below_1e_minus_7": 21,
+    "max_residual_escaped": 8.548197883328937e-08
+  },
+  {
+    "t": 890,
+    "model": "hybrid",
+    "steps": 576,
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 20,
+      "ESCAPED": 21,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "escaped_below_1e_minus_7": 21,
+    "max_residual_escaped": 6.699498372747434e-08
+  },
+  {
+    "t": 895,
+    "model": "sks",
+    "steps": 144,
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 21,
+      "ESCAPED": 20,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "escaped_below_1e_minus_7": 4,
+    "max_residual_escaped": 1.8653400072491022e-07
+  },
+  {
+    "t": 895,
+    "model": "adm",
+    "steps": 144,
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 19,
+      "ESCAPED": 22,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "escaped_below_1e_minus_7": 4,
+    "max_residual_escaped": 7.45368781398229e-07
+  },
+  {
+    "t": 895,
+    "model": "hybrid",
+    "steps": 144,
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 21,
+      "ESCAPED": 20,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "escaped_below_1e_minus_7": 4,
+    "max_residual_escaped": 1.8653400072491022e-07
+  },
+  {
+    "t": 900,
+    "model": "sks",
+    "steps": 144,
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 21,
+      "ESCAPED": 20,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "escaped_below_1e_minus_7": 6,
+    "max_residual_escaped": 1.112555331974213e-06
+  },
+  {
+    "t": 900,
+    "model": "adm",
+    "steps": 144,
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 21,
+      "ESCAPED": 20,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "escaped_below_1e_minus_7": 6,
+    "max_residual_escaped": 1.0333128176783115e-06
+  },
+  {
+    "t": 900,
+    "model": "hybrid",
+    "steps": 144,
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 21,
+      "ESCAPED": 20,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "escaped_below_1e_minus_7": 6,
+    "max_residual_escaped": 1.112555331974213e-06
+  },
+  {
+    "t": 903,
+    "model": "sks",
+    "steps": 144,
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 20,
+      "ESCAPED": 21,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "escaped_below_1e_minus_7": 9,
+    "max_residual_escaped": 8.170733466104531e-07
+  },
+  {
+    "t": 903,
+    "model": "adm",
+    "steps": 144,
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 20,
+      "ESCAPED": 21,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "escaped_below_1e_minus_7": 9,
+    "max_residual_escaped": 7.863632624141838e-07
+  },
+  {
+    "t": 903,
+    "model": "hybrid",
+    "steps": 144,
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 20,
+      "ESCAPED": 21,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "escaped_below_1e_minus_7": 9,
+    "max_residual_escaped": 8.170733466104531e-07
+  }
+]

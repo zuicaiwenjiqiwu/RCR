@@ -1,0 +1,29 @@
+{
+  "schema": "rcr.engine/1",
+  "id": "binary_black_hole",
+  "name": "Hybrid PN and numerical-relativity diagnostics",
+  "runtime": "python",
+  "tasks": {
+    "probe": {
+      "module": "engines.binary_black_hole.cli",
+      "defaults": {
+        "sample": null,
+        "time": 903.0,
+        "duration": 16.0,
+        "steps": 128
+      },
+      "paths": [
+        "sample"
+      ],
+      "required": [
+        "sample"
+      ],
+      "outputs": [
+        "orbit.csv",
+        "ray.csv",
+        "psi4_22.csv",
+        "validation.json"
+      ]
+    }
+  }
+}

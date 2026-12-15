@@ -1,0 +1,5 @@
+# Preserve the exact bytes covered by the experiment SHA-256 manifest.
+*.json -text whitespace=cr-at-eol
+*.csv -text whitespace=cr-at-eol
+*.npz binary
+*.png binary

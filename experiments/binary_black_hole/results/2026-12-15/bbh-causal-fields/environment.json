@@ -1,0 +1,14 @@
+{
+  "python": "3.13.5",
+  "numpy": "2.2.6",
+  "scipy": "1.16.2",
+  "system": "Windows-11-10.0.26300-SP0",
+  "precision": "CPU FP64",
+  "tasks": [
+    "scan",
+    "constraints",
+    "sensitivity",
+    "continuity"
+  ],
+  "sample_sha256": "c598e92a519b372c1a6dfcf532b74bb36e0310a47ab366ffdd21603aaf8e377e"
+}

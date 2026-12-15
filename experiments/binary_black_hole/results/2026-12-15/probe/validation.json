@@ -1,0 +1,148 @@
+{
+  "model": "ET GW150914_28 + TaylorT4 1.5PN + approximate boosted SKS",
+  "source_sha256": "e6bbccffcda050219816889a84494b695abf055dd3743fd0b7e29d421d4164a6",
+  "precision": "CPU FP64",
+  "common_first_sample": 898.711912089024,
+  "final_mass": 0.952704327906237,
+  "final_chi": 0.687639510853875,
+  "psi4_22_r100_peak_after_300": 1012.702945056198,
+  "max_radius_difference": 0.037099326619864925,
+  "max_phase_difference_rad": 0.013723052978384942,
+  "max_inverse_residual": 2.220446049250313e-16,
+  "tetrad_residual": 2.220446049250313e-16,
+  "termination": "segment_end_unclassified",
+  "convergence": [
+    {
+      "steps": 32,
+      "max_null": 1.0150072321061546e-06,
+      "end_xyz": [
+        4.009942963338006,
+        4.286840887407496,
+        5.231272490938727
+      ],
+      "delta_pt": 0.03767765634304632
+    },
+    {
+      "steps": 64,
+      "max_null": 6.353729897477073e-08,
+      "end_xyz": [
+        4.00994235938548,
+        4.286840837446275,
+        5.231272501702664
+      ],
+      "delta_pt": 0.03767772568719552
+    },
+    {
+      "steps": 128,
+      "max_null": 4.0467051375429474e-08,
+      "end_xyz": [
+        4.009942315801458,
+        4.2868408308023325,
+        5.231272504868445
+      ],
+      "delta_pt": 0.03767778205841166
+    }
+  ],
+  "signature_scan": {
+    "z": [
+      0.125,
+      0.5,
+      1.0,
+      2.0
+    ],
+    "samples_per_plane": 9216,
+    "snapshots": [
+      {
+        "t": 0.0,
+        "invalid_per_plane": [
+          10,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "t": 450.0,
+        "invalid_per_plane": [
+          20,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "t": 800.0,
+        "invalid_per_plane": [
+          60,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "t": 875.0,
+        "invalid_per_plane": [
+          213,
+          55,
+          0,
+          0
+        ]
+      },
+      {
+        "t": 890.0,
+        "invalid_per_plane": [
+          171,
+          88,
+          0,
+          0
+        ]
+      },
+      {
+        "t": 893.0,
+        "invalid_per_plane": [
+          132,
+          61,
+          0,
+          0
+        ]
+      },
+      {
+        "t": 895.0,
+        "invalid_per_plane": [
+          75,
+          13,
+          0,
+          0
+        ]
+      },
+      {
+        "t": 898.0,
+        "invalid_per_plane": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "t": 900.0,
+        "invalid_per_plane": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "t": 903.0,
+        "invalid_per_plane": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "ray_targets_met": true
+}

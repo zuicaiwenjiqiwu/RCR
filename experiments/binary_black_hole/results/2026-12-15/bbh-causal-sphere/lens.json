@@ -1,0 +1,73 @@
+{
+  "sks": [
+    {
+      "common": 21,
+      "changed": 0,
+      "max_distance": 0.00014009016015454094,
+      "passing": 11,
+      "median_passing": 2.576275589994879e-05,
+      "max_passing": 0.00014009016015454094
+    },
+    {
+      "common": 21,
+      "changed": 0,
+      "max_distance": 2.679892850999513e-05,
+      "passing": 21,
+      "median_passing": 1.0220766293353172e-05,
+      "max_passing": 2.679892850999513e-05
+    }
+  ],
+  "adm": [
+    {
+      "common": 22,
+      "changed": 0,
+      "max_distance": 0.00020124169700622577,
+      "passing": 11,
+      "median_passing": 4.50985040840763e-05,
+      "max_passing": 0.00015829747288932796
+    },
+    {
+      "common": 22,
+      "changed": 0,
+      "max_distance": 2.6765490176753132e-05,
+      "passing": 21,
+      "median_passing": 6.683215481779208e-06,
+      "max_passing": 2.6765490176753132e-05
+    }
+  ],
+  "hybrid": [
+    {
+      "common": 21,
+      "changed": 0,
+      "max_distance": 0.00014009016015454094,
+      "passing": 11,
+      "median_passing": 2.576275589994879e-05,
+      "max_passing": 0.00014009016015454094
+    },
+    {
+      "common": 21,
+      "changed": 0,
+      "max_distance": 2.679892850999513e-05,
+      "passing": 21,
+      "median_passing": 1.0220766293353172e-05,
+      "max_passing": 2.679892850999513e-05
+    }
+  ],
+  "adm_extra": {
+    "common": 22,
+    "changed": 0,
+    "max_distance": 9.020627220681397e-06,
+    "passing": 21,
+    "median_passing": 2.0984001020867127e-06,
+    "max_passing": 9.020627220681397e-06
+  },
+  "adm_fine_peak_escaped": 6.605332852866478e-08,
+  "sks_adm_576": {
+    "common": 21,
+    "changed": 1,
+    "max_distance": 3.5871069246643583,
+    "passing": 21,
+    "median_passing": 0.07971164994596959,
+    "max_passing": 3.5871069246643583
+  }
+}
