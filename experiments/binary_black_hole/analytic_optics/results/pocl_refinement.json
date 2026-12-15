@@ -1,0 +1,115 @@
+{
+  "n": 32,
+  "time": 898.0,
+  "budget": 160.0,
+  "precision": "fp64",
+  "comparisons": {
+    "-8.0": {
+      "central_vs_analytic": [
+        {
+          "stencil": 0.0002,
+          "common_sphere": 733,
+          "status_differences": 0,
+          "disagreement_fraction": 0.0,
+          "endpoint_p95_M": 2.141548137285006e-07,
+          "endpoint_max_M": 6.566891622415503e-05,
+          "log_frequency_max_abs": 4.80840570915575e-07,
+          "finite_frequency_common": 733
+        },
+        {
+          "stencil": 0.0001,
+          "common_sphere": 733,
+          "status_differences": 0,
+          "disagreement_fraction": 0.0,
+          "endpoint_p95_M": 5.309747647707455e-08,
+          "endpoint_max_M": 1.6553851902122507e-05,
+          "log_frequency_max_abs": 1.2120647918667515e-07,
+          "finite_frequency_common": 733
+        },
+        {
+          "stencil": 5e-05,
+          "common_sphere": 733,
+          "status_differences": 0,
+          "disagreement_fraction": 0.0,
+          "endpoint_p95_M": 1.3803918022615129e-08,
+          "endpoint_max_M": 3.4802477445901394e-06,
+          "log_frequency_max_abs": 2.848632998930789e-08,
+          "finite_frequency_common": 733
+        },
+        {
+          "stencil": 2.5e-05,
+          "common_sphere": 733,
+          "status_differences": 0,
+          "disagreement_fraction": 0.0,
+          "endpoint_p95_M": 4.091741766627604e-09,
+          "endpoint_max_M": 9.031892552369898e-07,
+          "log_frequency_max_abs": 7.643677885083022e-09,
+          "finite_frequency_common": 733
+        }
+      ],
+      "analytic_step_halved": {
+        "common_sphere": 733,
+        "status_differences": 0,
+        "disagreement_fraction": 0.0,
+        "endpoint_p95_M": 4.795960779255337e-05,
+        "endpoint_max_M": 0.006189000164544421,
+        "log_frequency_max_abs": 4.9044337838033414e-05,
+        "finite_frequency_common": 733
+      }
+    },
+    "-12.0": {
+      "central_vs_analytic": [
+        {
+          "stencil": 0.0002,
+          "common_sphere": 737,
+          "status_differences": 0,
+          "disagreement_fraction": 0.0,
+          "endpoint_p95_M": 2.5869062584730414e-07,
+          "endpoint_max_M": 0.00029516244439742177,
+          "log_frequency_max_abs": 6.24124708559215e-06,
+          "finite_frequency_common": 737
+        },
+        {
+          "stencil": 0.0001,
+          "common_sphere": 737,
+          "status_differences": 0,
+          "disagreement_fraction": 0.0,
+          "endpoint_p95_M": 6.457669577041503e-08,
+          "endpoint_max_M": 7.383626545728761e-05,
+          "log_frequency_max_abs": 1.5553655613037565e-06,
+          "finite_frequency_common": 737
+        },
+        {
+          "stencil": 5e-05,
+          "common_sphere": 737,
+          "status_differences": 0,
+          "disagreement_fraction": 0.0,
+          "endpoint_p95_M": 1.6776053879323115e-08,
+          "endpoint_max_M": 1.8255783400075923e-05,
+          "log_frequency_max_abs": 3.94588012708752e-07,
+          "finite_frequency_common": 737
+        },
+        {
+          "stencil": 2.5e-05,
+          "common_sphere": 737,
+          "status_differences": 0,
+          "disagreement_fraction": 0.0,
+          "endpoint_p95_M": 4.408545344286365e-09,
+          "endpoint_max_M": 4.549977009906438e-06,
+          "log_frequency_max_abs": 1.2813018610002835e-07,
+          "finite_frequency_common": 737
+        }
+      ],
+      "analytic_step_halved": {
+        "common_sphere": 737,
+        "status_differences": 0,
+        "disagreement_fraction": 0.0,
+        "endpoint_p95_M": 4.850720892376822e-05,
+        "endpoint_max_M": 0.01468286849798774,
+        "log_frequency_max_abs": 0.0003913298422649758,
+        "finite_frequency_common": 737
+      }
+    }
+  },
+  "device": "cpu-skylake-avx512-INTEL(R) XEON(R) PLATINUM 8573C"
+}

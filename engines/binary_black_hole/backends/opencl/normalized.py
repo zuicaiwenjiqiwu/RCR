@@ -55,13 +55,15 @@ def orbit_table(model, time, step, n):
 
 
 def trace(model, time, state, *, budget=160., step=.25, radius=13.,
-          device_type="gpu", match="", precision="fp64", tile_rays=65536, derivative="central"):
+          device_type="gpu", match="", precision="fp64", tile_rays=65536, derivative="central", stencil=1.e-4):
     """Trace externally launched [xyz,q,L] batches; all dynamics after launch are on device.
 
     Finite-sphere frequency diagnostics are evaluated once on the host at the
     interpolated endpoint. Device time excludes copies, compilation and setup.
     """
     start = perf_counter()
+    if not np.isfinite(stencil) or stencil<=0:
+        raise ValueError("Expected a finite positive central stencil spacing")
     if derivative not in {"central", "analytic"}:
         raise ValueError("Unsupported spatial derivative")
     if precision not in {"fp64", "fp32", "mixed"} or device_type not in {"gpu", "cpu"}:
@@ -101,7 +103,7 @@ def trace(model, time, state, *, budget=160., step=.25, radius=13.,
         sl=slice(i,min(i+cap,num))
         cl.enqueue_copy(q,ib,src[sl],is_blocking=False)
         event=kernel(q,(sl.stop-i,),None,tb,ib,ob,sb,np.int32(n),
-                     np.int32(n<n_requested),real(step),real(1.e-4),real(radius))
+                     np.int32(n<n_requested),real(step),real(stencil),real(radius))
         cl.enqueue_copy(q,result[sl],ob,is_blocking=False)
         cl.enqueue_copy(q,status[sl],sb,is_blocking=True)
         ns+=event.profile.end-event.profile.start

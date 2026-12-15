@@ -1,0 +1,516 @@
+{
+  "time": 898.0,
+  "model": "v1",
+  "n": 32,
+  "budget": 160.0,
+  "step": 0.25,
+  "sample_sha256": "c598e92a519b372c1a6dfcf532b74bb36e0310a47ab366ffdd21603aaf8e377e",
+  "cpu_fp64_s": 29.405391645999998,
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "pyopencl": "2026.1.5"
+  },
+  "derivative_control": {
+    "points_per_case": 64,
+    "seed": 36,
+    "rows": [
+      {
+        "start": -8.0,
+        "t": 450.0,
+        "errors": [
+          {
+            "h": 0.001,
+            "max": 1.1778307701382218e-07,
+            "p95": 4.1819879994554824e-08
+          },
+          {
+            "h": 0.0001,
+            "max": 1.1784621611887758e-09,
+            "p95": 4.188261718343627e-10
+          },
+          {
+            "h": 1e-05,
+            "max": 3.119943192686492e-11,
+            "p95": 2.1377706896363865e-11
+          },
+          {
+            "h": 1e-06,
+            "max": 2.768649060014283e-10,
+            "p95": 2.384621416995358e-10
+          }
+        ]
+      },
+      {
+        "start": -8.0,
+        "t": 800.0,
+        "errors": [
+          {
+            "h": 0.001,
+            "max": 1.7823758184635983e-06,
+            "p95": 1.8891242443801137e-07
+          },
+          {
+            "h": 0.0001,
+            "max": 1.7822885022142113e-08,
+            "p95": 1.8894301245103664e-09
+          },
+          {
+            "h": 1e-05,
+            "max": 1.821895006137213e-10,
+            "p95": 3.372975440618649e-11
+          },
+          {
+            "h": 1e-06,
+            "max": 2.7965375501426415e-10,
+            "p95": 2.0314150812883457e-10
+          }
+        ]
+      },
+      {
+        "start": -8.0,
+        "t": 875.0,
+        "errors": [
+          {
+            "h": 0.001,
+            "max": 2.770248228082515e-06,
+            "p95": 1.7284187208838042e-07
+          },
+          {
+            "h": 0.0001,
+            "max": 2.7703210665331622e-08,
+            "p95": 1.7282099598614464e-09
+          },
+          {
+            "h": 1e-05,
+            "max": 2.7618343850839074e-10,
+            "p95": 3.0417487972833606e-11
+          },
+          {
+            "h": 1e-06,
+            "max": 3.842644258345018e-10,
+            "p95": 2.678484191387386e-10
+          }
+        ]
+      },
+      {
+        "start": -8.0,
+        "t": 895.0,
+        "errors": [
+          {
+            "h": 0.001,
+            "max": 4.554736074934298e-06,
+            "p95": 2.9461698886484796e-07
+          },
+          {
+            "h": 0.0001,
+            "max": 4.5547121813910385e-08,
+            "p95": 2.9461964853871796e-09
+          },
+          {
+            "h": 1e-05,
+            "max": 4.65970716033223e-10,
+            "p95": 4.269873898898874e-11
+          },
+          {
+            "h": 1e-06,
+            "max": 4.638042727656e-10,
+            "p95": 2.3223530043470207e-10
+          }
+        ]
+      },
+      {
+        "start": -8.0,
+        "t": 898.0,
+        "errors": [
+          {
+            "h": 0.001,
+            "max": 3.213017472389874e-06,
+            "p95": 4.447342442925869e-07
+          },
+          {
+            "h": 0.0001,
+            "max": 3.213088296940735e-08,
+            "p95": 4.449885321333709e-09
+          },
+          {
+            "h": 1e-05,
+            "max": 3.4345065901303894e-10,
+            "p95": 7.717950722962967e-11
+          },
+          {
+            "h": 1e-06,
+            "max": 3.8220024480837207e-10,
+            "p95": 2.7402982036295295e-10
+          }
+        ]
+      },
+      {
+        "start": -8.0,
+        "t": 910.0,
+        "errors": [
+          {
+            "h": 0.001,
+            "max": 3.7196544906236107e-06,
+            "p95": 3.11905662467304e-07
+          },
+          {
+            "h": 0.0001,
+            "max": 3.7198157888750683e-08,
+            "p95": 3.1190328680930032e-09
+          },
+          {
+            "h": 1e-05,
+            "max": 3.723007484711129e-10,
+            "p95": 4.1006648077157527e-11
+          },
+          {
+            "h": 1e-06,
+            "max": 3.271066750798468e-10,
+            "p95": 2.3528697340377793e-10
+          }
+        ]
+      },
+      {
+        "start": -12.0,
+        "t": 450.0,
+        "errors": [
+          {
+            "h": 0.001,
+            "max": 1.1778307701382218e-07,
+            "p95": 4.1819879994554824e-08
+          },
+          {
+            "h": 0.0001,
+            "max": 1.1784621611887758e-09,
+            "p95": 4.188261718343627e-10
+          },
+          {
+            "h": 1e-05,
+            "max": 3.119943192686492e-11,
+            "p95": 2.1377706896363865e-11
+          },
+          {
+            "h": 1e-06,
+            "max": 2.768649060014283e-10,
+            "p95": 2.384621416995358e-10
+          }
+        ]
+      },
+      {
+        "start": -12.0,
+        "t": 800.0,
+        "errors": [
+          {
+            "h": 0.001,
+            "max": 1.7823758184635983e-06,
+            "p95": 1.8891242443801137e-07
+          },
+          {
+            "h": 0.0001,
+            "max": 1.7822885022142113e-08,
+            "p95": 1.8894301245103664e-09
+          },
+          {
+            "h": 1e-05,
+            "max": 1.821895006137213e-10,
+            "p95": 3.372975440618649e-11
+          },
+          {
+            "h": 1e-06,
+            "max": 2.7965375501426415e-10,
+            "p95": 2.0314150812883457e-10
+          }
+        ]
+      },
+      {
+        "start": -12.0,
+        "t": 875.0,
+        "errors": [
+          {
+            "h": 0.001,
+            "max": 2.770248228082515e-06,
+            "p95": 1.7284187208838042e-07
+          },
+          {
+            "h": 0.0001,
+            "max": 2.7703210665331622e-08,
+            "p95": 1.7282099598614464e-09
+          },
+          {
+            "h": 1e-05,
+            "max": 2.7618343850839074e-10,
+            "p95": 3.0417487972833606e-11
+          },
+          {
+            "h": 1e-06,
+            "max": 3.842644258345018e-10,
+            "p95": 2.678484191387386e-10
+          }
+        ]
+      },
+      {
+        "start": -12.0,
+        "t": 895.0,
+        "errors": [
+          {
+            "h": 0.001,
+            "max": 4.0852749613318055e-06,
+            "p95": 3.809145226303644e-07
+          },
+          {
+            "h": 0.0001,
+            "max": 4.0853713578111125e-08,
+            "p95": 3.809454624664742e-09
+          },
+          {
+            "h": 1e-05,
+            "max": 4.182740792662009e-10,
+            "p95": 4.448855242533683e-11
+          },
+          {
+            "h": 1e-06,
+            "max": 3.6365447458885924e-10,
+            "p95": 2.642430656230044e-10
+          }
+        ]
+      },
+      {
+        "start": -12.0,
+        "t": 898.0,
+        "errors": [
+          {
+            "h": 0.001,
+            "max": 3.472558234602981e-06,
+            "p95": 3.82462381293135e-07
+          },
+          {
+            "h": 0.0001,
+            "max": 3.47251516186518e-08,
+            "p95": 3.823966227001197e-09
+          },
+          {
+            "h": 1e-05,
+            "max": 3.4919366064613474e-10,
+            "p95": 5.8186258589109986e-11
+          },
+          {
+            "h": 1e-06,
+            "max": 3.2568586482028527e-10,
+            "p95": 2.4526597142138225e-10
+          }
+        ]
+      },
+      {
+        "start": -12.0,
+        "t": 910.0,
+        "errors": [
+          {
+            "h": 0.001,
+            "max": 3.7196544906236107e-06,
+            "p95": 3.11905662467304e-07
+          },
+          {
+            "h": 0.0001,
+            "max": 3.7198157888750683e-08,
+            "p95": 3.1190328680930032e-09
+          },
+          {
+            "h": 1e-05,
+            "max": 3.723007484711129e-10,
+            "p95": 4.1006648077157527e-11
+          },
+          {
+            "h": 1e-06,
+            "max": 3.271066750798468e-10,
+            "p95": 2.3528697340377793e-10
+          }
+        ]
+      }
+    ],
+    "gate_passed": true
+  },
+  "results": {
+    "central64": {
+      "common_sphere": 733,
+      "status_differences": 0,
+      "disagreement_fraction": 0.0,
+      "endpoint_p95_M": 3.046458634680652e-10,
+      "endpoint_max_M": 2.8174049442852553e-07,
+      "log_frequency_max_abs": 2.0608348361150775e-09,
+      "finite_frequency_common": 733,
+      "counts": {
+        "0": 291,
+        "1": 733
+      },
+      "opencl": [
+        {
+          "device": "cpu-skylake-avx512-INTEL(R) XEON(R) PLATINUM 8573C",
+          "vendor": "GenuineIntel",
+          "driver": "7.2",
+          "device_type": "cpu",
+          "precision": "fp64",
+          "derivative": "central",
+          "output_bytes": 81920,
+          "buffer_bytes": 307328,
+          "kernel_s": 0.8737923740000001,
+          "setup_s": 2.0587448429999995,
+          "wall_s": 3.540457200999981
+        },
+        {
+          "device": "cpu-skylake-avx512-INTEL(R) XEON(R) PLATINUM 8573C",
+          "vendor": "GenuineIntel",
+          "driver": "7.2",
+          "device_type": "cpu",
+          "precision": "fp64",
+          "derivative": "central",
+          "output_bytes": 81920,
+          "buffer_bytes": 307328,
+          "kernel_s": 0.8289656700000001,
+          "setup_s": 0.09114426899998307,
+          "wall_s": 1.163229613999988
+        }
+      ],
+      "bad_status": 0,
+      "all_finite": true,
+      "unresolved_log_energy_max_abs": 8.222400538215879e-10,
+      "reference_gate_passed": true
+    },
+    "analytic64": {
+      "common_sphere": 733,
+      "status_differences": 0,
+      "disagreement_fraction": 0.0,
+      "endpoint_p95_M": 5.3008737096335685e-08,
+      "endpoint_max_M": 1.6835592244860735e-05,
+      "log_frequency_max_abs": 1.2326731402279023e-07,
+      "finite_frequency_common": 733,
+      "counts": {
+        "0": 291,
+        "1": 733
+      },
+      "opencl": [
+        {
+          "device": "cpu-skylake-avx512-INTEL(R) XEON(R) PLATINUM 8573C",
+          "vendor": "GenuineIntel",
+          "driver": "7.2",
+          "device_type": "cpu",
+          "precision": "fp64",
+          "derivative": "analytic",
+          "output_bytes": 81920,
+          "buffer_bytes": 307328,
+          "kernel_s": 0.338388287,
+          "setup_s": 0.13469967200001065,
+          "wall_s": 0.9401551619999964
+        },
+        {
+          "device": "cpu-skylake-avx512-INTEL(R) XEON(R) PLATINUM 8573C",
+          "vendor": "GenuineIntel",
+          "driver": "7.2",
+          "device_type": "cpu",
+          "precision": "fp64",
+          "derivative": "analytic",
+          "output_bytes": 81920,
+          "buffer_bytes": 307328,
+          "kernel_s": 0.315958285,
+          "setup_s": 0.07899154599999747,
+          "wall_s": 0.6342126490000055
+        }
+      ],
+      "bad_status": 0,
+      "all_finite": true,
+      "unresolved_log_energy_max_abs": 6.649721910889639e-07,
+      "reference_gate_passed": true
+    },
+    "mixed": {
+      "common_sphere": 733,
+      "status_differences": 0,
+      "disagreement_fraction": 0.0,
+      "endpoint_p95_M": 4.951468715595138e-07,
+      "endpoint_max_M": 1.688640233710996e-05,
+      "log_frequency_max_abs": 1.3253784036937333e-07,
+      "finite_frequency_common": 733,
+      "counts": {
+        "0": 291,
+        "1": 733
+      },
+      "opencl": [
+        {
+          "device": "cpu-skylake-avx512-INTEL(R) XEON(R) PLATINUM 8573C",
+          "vendor": "GenuineIntel",
+          "driver": "7.2",
+          "device_type": "cpu",
+          "precision": "mixed",
+          "derivative": "analytic",
+          "output_bytes": 40960,
+          "buffer_bytes": 266368,
+          "kernel_s": 0.386334387,
+          "setup_s": 0.1287760249999792,
+          "wall_s": 0.8847403929999018
+        },
+        {
+          "device": "cpu-skylake-avx512-INTEL(R) XEON(R) PLATINUM 8573C",
+          "vendor": "GenuineIntel",
+          "driver": "7.2",
+          "device_type": "cpu",
+          "precision": "mixed",
+          "derivative": "analytic",
+          "output_bytes": 40960,
+          "buffer_bytes": 266368,
+          "kernel_s": 0.40947230900000003,
+          "setup_s": 0.08780064500001572,
+          "wall_s": 0.7235811150000018
+        }
+      ],
+      "bad_status": 0,
+      "all_finite": true,
+      "unresolved_log_energy_max_abs": 2.025535643213061e-06,
+      "reference_gate_passed": true
+    },
+    "analytic32": {
+      "common_sphere": 733,
+      "status_differences": 0,
+      "disagreement_fraction": 0.0,
+      "endpoint_p95_M": 4.2615004842209334e-05,
+      "endpoint_max_M": 0.02283661321288575,
+      "log_frequency_max_abs": 0.00016778513607584866,
+      "finite_frequency_common": 733,
+      "counts": {
+        "0": 291,
+        "1": 733
+      },
+      "opencl": [
+        {
+          "device": "cpu-skylake-avx512-INTEL(R) XEON(R) PLATINUM 8573C",
+          "vendor": "GenuineIntel",
+          "driver": "7.2",
+          "device_type": "cpu",
+          "precision": "fp32",
+          "derivative": "analytic",
+          "output_bytes": 40960,
+          "buffer_bytes": 155712,
+          "kernel_s": 0.49649131300000005,
+          "setup_s": 0.14028065600007267,
+          "wall_s": 1.1460272880000275
+        },
+        {
+          "device": "cpu-skylake-avx512-INTEL(R) XEON(R) PLATINUM 8573C",
+          "vendor": "GenuineIntel",
+          "driver": "7.2",
+          "device_type": "cpu",
+          "precision": "fp32",
+          "derivative": "analytic",
+          "output_bytes": 40960,
+          "buffer_bytes": 155712,
+          "kernel_s": 0.325071023,
+          "setup_s": 0.09556103500005975,
+          "wall_s": 0.6705496280000034
+        }
+      ],
+      "bad_status": 0,
+      "all_finite": true,
+      "unresolved_log_energy_max_abs": 0.0002449990775801325,
+      "reference_gate_passed": false
+    }
+  },
+  "validated_analytic64": true
+}
