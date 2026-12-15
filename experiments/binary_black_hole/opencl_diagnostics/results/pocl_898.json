@@ -1,0 +1,68 @@
+{
+  "camera_time_M": 898.0,
+  "map_size": 32,
+  "model": "v1",
+  "budget_M": 160.0,
+  "step_M": 0.25,
+  "cpu_reference_s": 13.071073455000032,
+  "validated_gpu": false,
+  "status_meanings": {
+    "0": "budget unresolved",
+    "1": "finite shell",
+    "4": "metric invalid",
+    "5": "time domain",
+    "6": "integration failure"
+  },
+  "results": {
+    "fp64": {
+      "opencl": {
+        "device": "cpu-skylake-avx512-INTEL(R) XEON(R) PLATINUM 8573C",
+        "vendor": "GenuineIntel",
+        "driver": "7.2",
+        "device_type": "cpu",
+        "precision": "fp64",
+        "buffer_bytes": 307328,
+        "kernel_s": 0.5179659520000001,
+        "setup_s": 0.23702898900000946,
+        "wall_s": 1.25843139899996
+      },
+      "counts": {
+        "0": 291,
+        "1": 733
+      },
+      "common_sphere": 733,
+      "status_differences": 0,
+      "disagreement_fraction": 0.0,
+      "endpoint_p95_M": 3.046458634680652e-10,
+      "endpoint_max_M": 2.8174049442852553e-07,
+      "log_frequency_max_abs": 2.0608348361150775e-09,
+      "finite_frequency_common": 733,
+      "reference_gate_passed": true
+    },
+    "fp32": {
+      "opencl": {
+        "device": "cpu-skylake-avx512-INTEL(R) XEON(R) PLATINUM 8573C",
+        "vendor": "GenuineIntel",
+        "driver": "7.2",
+        "device_type": "cpu",
+        "precision": "fp32",
+        "buffer_bytes": 155712,
+        "kernel_s": 0.470712726,
+        "setup_s": 2.5206343429999833,
+        "wall_s": 3.461596600000007
+      },
+      "counts": {
+        "0": 291,
+        "1": 733
+      },
+      "common_sphere": 733,
+      "status_differences": 0,
+      "disagreement_fraction": 0.0,
+      "endpoint_p95_M": 0.26217647685839346,
+      "endpoint_max_M": 25.911246040936852,
+      "log_frequency_max_abs": 0.5063822206955708,
+      "finite_frequency_common": 733,
+      "reference_gate_passed": false
+    }
+  }
+}

@@ -1,0 +1,2 @@
+# Optional E33 hardware diagnostics only; defaults and CPU commands are unchanged.
+pyopencl>=2024.3
