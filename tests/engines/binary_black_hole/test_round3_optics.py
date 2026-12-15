@@ -4,7 +4,8 @@ import numpy as np
 
 from experiments.binary_black_hole.round2_optics.run import Single,pixel_grid
 from experiments.binary_black_hole.round3_optics.long_trace import trace_budget,Reason
-from experiments.binary_black_hole.round3_optics.beam_integrals import beam_integrals
+from experiments.binary_black_hole.round3_optics.beam_integrals import beam_integrals,batched_geometry
+from engines.binary_black_hole.optics.jacobi import geometry
 
 
 class BudgetTest(unittest.TestCase):
@@ -32,6 +33,11 @@ class BudgetTest(unittest.TestCase):
         self.assertIsNone(result["squared_integral_ratio"])
         self.assertEqual(result["eta_denominator_flag"],"below_floor")
         self.assertEqual(result["squared_denominator_flag"],"below_floor")
+
+    def test_batch_curvature(self):
+        q=np.array([898.,8.,.2,.4])
+        for a,b in zip(geometry(Single(.6),q,.006),batched_geometry(Single(.6),q,.006)):
+            np.testing.assert_allclose(a,b,atol=1e-10,rtol=0)
 
     def test_unreached_is_not_zero(self):
         result=beam_integrals(Single(None),0.,[0.,0.],1.,position=(9.,0.,.35),radius=13.)

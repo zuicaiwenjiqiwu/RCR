@@ -1,10 +1,33 @@
 """E28 affine Sachs diagnostics with a coordinate-lookback parameter."""
 
+import itertools
+
 import numpy as np
 from scipy.integrate import solve_ivp
 
 from engines.binary_black_hole.optics.jacobi import camera_basis, geometry, screen_tidal
 from .long_trace import direction, FIELD, POSITION, RADIUS
+
+
+# Group the 33 coordinate stencil points into the three distinct time slices.
+# For Candidate this reuses each orbit evaluation instead of resampling it
+# for every spatial stencil point. geometry() retains the original algebra.
+_OFFSETS=tuple(p for p in itertools.product((-1,0,1),repeat=4)
+               if sum(q!=0 for q in p)<=2)
+_SLICES=tuple((t,np.array([p[1:] for p in _OFFSETS if p[0]==t])) for t in (-1,0,1))
+
+
+def batched_geometry(model,q,h):
+    sampled={}
+    for dt, xyz in _SLICES:
+        g=model.metric(q[0]+h*dt,q[1:]+h*xyz)
+        sampled.update(((dt,*offset),v) for offset,v in zip(xyz,g))
+
+    class At:
+        def metric(self,t,x):
+            return sampled[tuple(np.rint((np.r_[t,x]-q)/h).astype(int))]
+
+    return geometry(At(),q,h)
 
 
 def beam_integrals(model,t,uv,travel, *, stencil=.006, rtol=2e-7, step=.85,
@@ -27,7 +50,7 @@ def beam_integrals(model,t,uv,travel, *, stencil=.006, rtol=2e-7, step=.85,
         e=e.reshape(2,4)
         if not np.isfinite(y).all() or k[0]>=0:
             raise ValueError("Invalid beam tangent")
-        g,con,r,ric=geometry(model,np.r_[t-tau,p],stencil)
+        g,con,r,ric=batched_geometry(model,np.r_[t-tau,p],stencil)
         cov=g@k
         if np.max(abs(cov))>1e4:
             raise ValueError("Beam momentum guard")
