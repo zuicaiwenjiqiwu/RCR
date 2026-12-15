@@ -1,0 +1,842 @@
+{
+  "camera": [
+    898.0,
+    9.0,
+    0.0,
+    0.35
+  ],
+  "radius": 13.0,
+  "field": 0.78,
+  "sample_sha256": "c598e92a519b372c1a6dfcf532b74bb36e0310a47ab366ffdd21603aaf8e377e",
+  "configurations": {
+    "frozen-fine": {
+      "grid": [
+        32,
+        32
+      ],
+      "rows": [
+        {
+          "budget": 28.0,
+          "cap": 10.0,
+          "counts": {
+            "BUDGET": 527,
+            "SPHERE": 348,
+            "MOMENTUM_GUARD": 149,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 3.528367210708901e-06
+        },
+        {
+          "budget": 28.0,
+          "cap": 100.0,
+          "counts": {
+            "BUDGET": 654,
+            "SPHERE": 348,
+            "MOMENTUM_GUARD": 22,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 3.528367210708901e-06
+        },
+        {
+          "budget": 28.0,
+          "cap": 10000.0,
+          "counts": {
+            "BUDGET": 676,
+            "SPHERE": 348,
+            "MOMENTUM_GUARD": 0,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 3.528367210708901e-06
+        },
+        {
+          "budget": 52.0,
+          "cap": 10.0,
+          "counts": {
+            "BUDGET": 9,
+            "SPHERE": 724,
+            "MOMENTUM_GUARD": 291,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 3.528367210708901e-06
+        },
+        {
+          "budget": 52.0,
+          "cap": 100.0,
+          "counts": {
+            "BUDGET": 9,
+            "SPHERE": 724,
+            "MOMENTUM_GUARD": 291,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 3.528367210708901e-06
+        },
+        {
+          "budget": 52.0,
+          "cap": 10000.0,
+          "counts": {
+            "BUDGET": 151,
+            "SPHERE": 724,
+            "MOMENTUM_GUARD": 149,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 3.528367210708901e-06
+        },
+        {
+          "budget": 80.0,
+          "cap": 10.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 733,
+            "MOMENTUM_GUARD": 291,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 8.996322118256793e-06
+        },
+        {
+          "budget": 80.0,
+          "cap": 100.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 733,
+            "MOMENTUM_GUARD": 291,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 8.996322118256793e-06
+        },
+        {
+          "budget": 80.0,
+          "cap": 10000.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 733,
+            "MOMENTUM_GUARD": 291,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 8.996322118256793e-06
+        },
+        {
+          "budget": 120.0,
+          "cap": 10.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 733,
+            "MOMENTUM_GUARD": 291,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 8.996322118256793e-06
+        },
+        {
+          "budget": 120.0,
+          "cap": 100.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 733,
+            "MOMENTUM_GUARD": 291,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 8.996322118256793e-06
+        },
+        {
+          "budget": 120.0,
+          "cap": 10000.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 733,
+            "MOMENTUM_GUARD": 291,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 8.996322118256793e-06
+        },
+        {
+          "budget": 160.0,
+          "cap": 10.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 733,
+            "MOMENTUM_GUARD": 291,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 8.996322118256793e-06
+        },
+        {
+          "budget": 160.0,
+          "cap": 100.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 733,
+            "MOMENTUM_GUARD": 291,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 8.996322118256793e-06
+        },
+        {
+          "budget": 160.0,
+          "cap": 10000.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 733,
+            "MOMENTUM_GUARD": 291,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 8.996322118256793e-06
+        }
+      ]
+    },
+    "frozen": {
+      "grid": [
+        32,
+        32
+      ],
+      "rows": [
+        {
+          "budget": 28.0,
+          "cap": 10.0,
+          "counts": {
+            "BUDGET": 527,
+            "SPHERE": 348,
+            "MOMENTUM_GUARD": 149,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 1.485012421479193e-05
+        },
+        {
+          "budget": 28.0,
+          "cap": 100.0,
+          "counts": {
+            "BUDGET": 654,
+            "SPHERE": 348,
+            "MOMENTUM_GUARD": 22,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 1.485012421479193e-05
+        },
+        {
+          "budget": 28.0,
+          "cap": 10000.0,
+          "counts": {
+            "BUDGET": 676,
+            "SPHERE": 348,
+            "MOMENTUM_GUARD": 0,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 1.485012421479193e-05
+        },
+        {
+          "budget": 52.0,
+          "cap": 10.0,
+          "counts": {
+            "BUDGET": 9,
+            "SPHERE": 724,
+            "MOMENTUM_GUARD": 291,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 4.2341392146755443e-05
+        },
+        {
+          "budget": 52.0,
+          "cap": 100.0,
+          "counts": {
+            "BUDGET": 9,
+            "SPHERE": 724,
+            "MOMENTUM_GUARD": 291,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 4.2341392146755443e-05
+        },
+        {
+          "budget": 52.0,
+          "cap": 10000.0,
+          "counts": {
+            "BUDGET": 151,
+            "SPHERE": 724,
+            "MOMENTUM_GUARD": 149,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 4.2341392146755443e-05
+        },
+        {
+          "budget": 80.0,
+          "cap": 10.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 733,
+            "MOMENTUM_GUARD": 291,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 4.2341392146755443e-05
+        },
+        {
+          "budget": 80.0,
+          "cap": 100.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 733,
+            "MOMENTUM_GUARD": 291,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 4.2341392146755443e-05
+        },
+        {
+          "budget": 80.0,
+          "cap": 10000.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 733,
+            "MOMENTUM_GUARD": 291,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 4.2341392146755443e-05
+        },
+        {
+          "budget": 120.0,
+          "cap": 10.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 733,
+            "MOMENTUM_GUARD": 291,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 4.2341392146755443e-05
+        },
+        {
+          "budget": 120.0,
+          "cap": 100.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 733,
+            "MOMENTUM_GUARD": 291,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 4.2341392146755443e-05
+        },
+        {
+          "budget": 120.0,
+          "cap": 10000.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 733,
+            "MOMENTUM_GUARD": 291,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 4.2341392146755443e-05
+        },
+        {
+          "budget": 160.0,
+          "cap": 10.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 733,
+            "MOMENTUM_GUARD": 291,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 4.2341392146755443e-05
+        },
+        {
+          "budget": 160.0,
+          "cap": 100.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 733,
+            "MOMENTUM_GUARD": 291,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 4.2341392146755443e-05
+        },
+        {
+          "budget": 160.0,
+          "cap": 10000.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 733,
+            "MOMENTUM_GUARD": 291,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 4.2341392146755443e-05
+        }
+      ]
+    },
+    "staggered-kinematic": {
+      "grid": [
+        32,
+        32
+      ],
+      "rows": [
+        {
+          "budget": 28.0,
+          "cap": 10.0,
+          "counts": {
+            "BUDGET": 532,
+            "SPHERE": 344,
+            "MOMENTUM_GUARD": 148,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 1.3678511549804403e-05
+        },
+        {
+          "budget": 28.0,
+          "cap": 100.0,
+          "counts": {
+            "BUDGET": 657,
+            "SPHERE": 344,
+            "MOMENTUM_GUARD": 23,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 1.3678511549804403e-05
+        },
+        {
+          "budget": 28.0,
+          "cap": 10000.0,
+          "counts": {
+            "BUDGET": 680,
+            "SPHERE": 344,
+            "MOMENTUM_GUARD": 0,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 1.3678511549804403e-05
+        },
+        {
+          "budget": 52.0,
+          "cap": 10.0,
+          "counts": {
+            "BUDGET": 7,
+            "SPHERE": 726,
+            "MOMENTUM_GUARD": 291,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 4.416614218035132e-05
+        },
+        {
+          "budget": 52.0,
+          "cap": 100.0,
+          "counts": {
+            "BUDGET": 7,
+            "SPHERE": 726,
+            "MOMENTUM_GUARD": 291,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 4.416614218035132e-05
+        },
+        {
+          "budget": 52.0,
+          "cap": 10000.0,
+          "counts": {
+            "BUDGET": 153,
+            "SPHERE": 726,
+            "MOMENTUM_GUARD": 145,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 4.416614218035132e-05
+        },
+        {
+          "budget": 80.0,
+          "cap": 10.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 733,
+            "MOMENTUM_GUARD": 291,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 4.416614218035132e-05
+        },
+        {
+          "budget": 80.0,
+          "cap": 100.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 733,
+            "MOMENTUM_GUARD": 291,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 4.416614218035132e-05
+        },
+        {
+          "budget": 80.0,
+          "cap": 10000.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 733,
+            "MOMENTUM_GUARD": 291,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 4.416614218035132e-05
+        },
+        {
+          "budget": 120.0,
+          "cap": 10.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 733,
+            "MOMENTUM_GUARD": 291,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 4.416614218035132e-05
+        },
+        {
+          "budget": 120.0,
+          "cap": 100.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 733,
+            "MOMENTUM_GUARD": 291,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 4.416614218035132e-05
+        },
+        {
+          "budget": 120.0,
+          "cap": 10000.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 733,
+            "MOMENTUM_GUARD": 291,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 4.416614218035132e-05
+        },
+        {
+          "budget": 160.0,
+          "cap": 10.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 733,
+            "MOMENTUM_GUARD": 291,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 4.416614218035132e-05
+        },
+        {
+          "budget": 160.0,
+          "cap": 100.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 733,
+            "MOMENTUM_GUARD": 291,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 4.416614218035132e-05
+        },
+        {
+          "budget": 160.0,
+          "cap": 10000.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 733,
+            "MOMENTUM_GUARD": 291,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 4.416614218035132e-05
+        }
+      ]
+    },
+    "wide": {
+      "grid": [
+        32,
+        32
+      ],
+      "rows": [
+        {
+          "budget": 28.0,
+          "cap": 10.0,
+          "counts": {
+            "BUDGET": 508,
+            "SPHERE": 363,
+            "MOMENTUM_GUARD": 153,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 1.4324687079981226e-05
+        },
+        {
+          "budget": 28.0,
+          "cap": 100.0,
+          "counts": {
+            "BUDGET": 638,
+            "SPHERE": 363,
+            "MOMENTUM_GUARD": 23,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 1.4324687079981226e-05
+        },
+        {
+          "budget": 28.0,
+          "cap": 10000.0,
+          "counts": {
+            "BUDGET": 661,
+            "SPHERE": 363,
+            "MOMENTUM_GUARD": 0,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 1.4324687079981226e-05
+        },
+        {
+          "budget": 52.0,
+          "cap": 10.0,
+          "counts": {
+            "BUDGET": 12,
+            "SPHERE": 726,
+            "MOMENTUM_GUARD": 286,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 3.195537624060122e-05
+        },
+        {
+          "budget": 52.0,
+          "cap": 100.0,
+          "counts": {
+            "BUDGET": 14,
+            "SPHERE": 726,
+            "MOMENTUM_GUARD": 284,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 3.195537624060122e-05
+        },
+        {
+          "budget": 52.0,
+          "cap": 10000.0,
+          "counts": {
+            "BUDGET": 146,
+            "SPHERE": 726,
+            "MOMENTUM_GUARD": 152,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 3.195537624060122e-05
+        },
+        {
+          "budget": 80.0,
+          "cap": 10.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 737,
+            "MOMENTUM_GUARD": 287,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 3.195537624060122e-05
+        },
+        {
+          "budget": 80.0,
+          "cap": 100.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 737,
+            "MOMENTUM_GUARD": 287,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 3.195537624060122e-05
+        },
+        {
+          "budget": 80.0,
+          "cap": 10000.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 737,
+            "MOMENTUM_GUARD": 287,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 3.195537624060122e-05
+        },
+        {
+          "budget": 120.0,
+          "cap": 10.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 737,
+            "MOMENTUM_GUARD": 287,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 3.195537624060122e-05
+        },
+        {
+          "budget": 120.0,
+          "cap": 100.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 737,
+            "MOMENTUM_GUARD": 287,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 3.195537624060122e-05
+        },
+        {
+          "budget": 120.0,
+          "cap": 10000.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 737,
+            "MOMENTUM_GUARD": 287,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 3.195537624060122e-05
+        },
+        {
+          "budget": 160.0,
+          "cap": 10.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 737,
+            "MOMENTUM_GUARD": 287,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 3.195537624060122e-05
+        },
+        {
+          "budget": 160.0,
+          "cap": 100.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 737,
+            "MOMENTUM_GUARD": 287,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 3.195537624060122e-05
+        },
+        {
+          "budget": 160.0,
+          "cap": 10000.0,
+          "counts": {
+            "BUDGET": 0,
+            "SPHERE": 737,
+            "MOMENTUM_GUARD": 287,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN": 0,
+            "INTEGRATION_FAILURE": 0
+          },
+          "max_null_escaped": 3.195537624060122e-05
+        }
+      ]
+    }
+  },
+  "window_checks": {
+    "wide": {
+      "common": 730,
+      "status_differences": 10,
+      "xyz_rms_component_M": 0.6779126054945426
+    },
+    "staggered-kinematic": {
+      "common": 727,
+      "status_differences": 12,
+      "xyz_rms_component_M": 1.581395861383225
+    }
+  },
+  "step_check": {
+    "common": 733,
+    "differences": 0,
+    "xyz_rms_component_M": 0.00025851989422849114
+  }
+}
