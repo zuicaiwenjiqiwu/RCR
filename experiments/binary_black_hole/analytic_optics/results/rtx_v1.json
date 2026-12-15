@@ -1,0 +1,568 @@
+{
+  "time": 898.0,
+  "model": "v1",
+  "n": 32,
+  "budget": 160.0,
+  "step": 0.25,
+  "sample_sha256": "c598e92a519b372c1a6dfcf532b74bb36e0310a47ab366ffdd21603aaf8e377e",
+  "cpu_fp64_s": 5.8685546000015165,
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.5.5",
+    "pyopencl": "2026.1.5"
+  },
+  "derivative_control": {
+    "points_per_case": 64,
+    "seed": 36,
+    "rows": [
+      {
+        "start": -8.0,
+        "t": 450.0,
+        "errors": [
+          {
+            "h": 0.001,
+            "max": 1.1778307701382218e-07,
+            "p95": 4.1819879994554824e-08
+          },
+          {
+            "h": 0.0001,
+            "max": 1.1784621611887758e-09,
+            "p95": 4.188261718343627e-10
+          },
+          {
+            "h": 1e-05,
+            "max": 3.119943192686492e-11,
+            "p95": 2.1377706896363865e-11
+          },
+          {
+            "h": 1e-06,
+            "max": 2.7686497539036736e-10,
+            "p95": 2.384621416995358e-10
+          }
+        ]
+      },
+      {
+        "start": -8.0,
+        "t": 800.0,
+        "errors": [
+          {
+            "h": 0.001,
+            "max": 1.7823758184635983e-06,
+            "p95": 1.8891242131550912e-07
+          },
+          {
+            "h": 0.0001,
+            "max": 1.7822885022142113e-08,
+            "p95": 1.8894301245103664e-09
+          },
+          {
+            "h": 1e-05,
+            "max": 1.821895006137213e-10,
+            "p95": 3.372975232451832e-11
+          },
+          {
+            "h": 1e-06,
+            "max": 2.7965376195315805e-10,
+            "p95": 2.1611479116695467e-10
+          }
+        ]
+      },
+      {
+        "start": -8.0,
+        "t": 875.0,
+        "errors": [
+          {
+            "h": 0.001,
+            "max": 2.770248228082515e-06,
+            "p95": 1.7284187208838042e-07
+          },
+          {
+            "h": 0.0001,
+            "max": 2.7702645007996116e-08,
+            "p95": 1.7281891431797347e-09
+          },
+          {
+            "h": 1e-05,
+            "max": 2.7618343850839074e-10,
+            "p95": 2.7876533720272388e-11
+          },
+          {
+            "h": 1e-06,
+            "max": 4.3977560482133526e-10,
+            "p95": 2.479306052127761e-10
+          }
+        ]
+      },
+      {
+        "start": -8.0,
+        "t": 895.0,
+        "errors": [
+          {
+            "h": 0.001,
+            "max": 4.554736054584022e-06,
+            "p95": 2.946169888690113e-07
+          },
+          {
+            "h": 0.0001,
+            "max": 4.5547121813910385e-08,
+            "p95": 2.9461548561870927e-09
+          },
+          {
+            "h": 1e-05,
+            "max": 4.65970716033223e-10,
+            "p95": 3.284548466542247e-11
+          },
+          {
+            "h": 1e-06,
+            "max": 4.638042727656e-10,
+            "p95": 2.1169650754604416e-10
+          }
+        ]
+      },
+      {
+        "start": -8.0,
+        "t": 898.0,
+        "errors": [
+          {
+            "h": 0.001,
+            "max": 3.213017472389874e-06,
+            "p95": 4.447342442925869e-07
+          },
+          {
+            "h": 0.0001,
+            "max": 3.213088296940735e-08,
+            "p95": 4.449885321333709e-09
+          },
+          {
+            "h": 1e-05,
+            "max": 3.4345065901303894e-10,
+            "p95": 7.735641051331814e-11
+          },
+          {
+            "h": 1e-06,
+            "max": 3.82200244808372e-10,
+            "p95": 2.7402982036295295e-10
+          }
+        ]
+      },
+      {
+        "start": -8.0,
+        "t": 910.0,
+        "errors": [
+          {
+            "h": 0.001,
+            "max": 3.7196544906236107e-06,
+            "p95": 3.11905662467304e-07
+          },
+          {
+            "h": 0.0001,
+            "max": 3.7198157888750683e-08,
+            "p95": 3.1171454889511405e-09
+          },
+          {
+            "h": 1e-05,
+            "max": 3.7051133996881324e-10,
+            "p95": 4.782330642605356e-11
+          },
+          {
+            "h": 1e-06,
+            "max": 3.271066750798468e-10,
+            "p95": 2.294926107332156e-10
+          }
+        ]
+      },
+      {
+        "start": -12.0,
+        "t": 450.0,
+        "errors": [
+          {
+            "h": 0.001,
+            "max": 1.1778307701382218e-07,
+            "p95": 4.1819879994554824e-08
+          },
+          {
+            "h": 0.0001,
+            "max": 1.1784621611887758e-09,
+            "p95": 4.188261718343627e-10
+          },
+          {
+            "h": 1e-05,
+            "max": 3.119943192686492e-11,
+            "p95": 2.1377706896363865e-11
+          },
+          {
+            "h": 1e-06,
+            "max": 2.7686497539036736e-10,
+            "p95": 2.384621416995358e-10
+          }
+        ]
+      },
+      {
+        "start": -12.0,
+        "t": 800.0,
+        "errors": [
+          {
+            "h": 0.001,
+            "max": 1.7823758184635983e-06,
+            "p95": 1.8891242131550912e-07
+          },
+          {
+            "h": 0.0001,
+            "max": 1.7822885022142113e-08,
+            "p95": 1.8894301245103664e-09
+          },
+          {
+            "h": 1e-05,
+            "max": 1.821895006137213e-10,
+            "p95": 3.372975232451832e-11
+          },
+          {
+            "h": 1e-06,
+            "max": 2.7965376195315805e-10,
+            "p95": 2.1611479116695467e-10
+          }
+        ]
+      },
+      {
+        "start": -12.0,
+        "t": 875.0,
+        "errors": [
+          {
+            "h": 0.001,
+            "max": 2.770248228082515e-06,
+            "p95": 1.7284187208838042e-07
+          },
+          {
+            "h": 0.0001,
+            "max": 2.7702645007996116e-08,
+            "p95": 1.7281891431797347e-09
+          },
+          {
+            "h": 1e-05,
+            "max": 2.7618343850839074e-10,
+            "p95": 2.7876533720272388e-11
+          },
+          {
+            "h": 1e-06,
+            "max": 4.3977560482133526e-10,
+            "p95": 2.479306052127761e-10
+          }
+        ]
+      },
+      {
+        "start": -12.0,
+        "t": 895.0,
+        "errors": [
+          {
+            "h": 0.001,
+            "max": 4.085274884866838e-06,
+            "p95": 3.809145267465163e-07
+          },
+          {
+            "h": 0.0001,
+            "max": 4.085294892843257e-08,
+            "p95": 3.809496210843687e-09
+          },
+          {
+            "h": 1e-05,
+            "max": 4.182740792662009e-10,
+            "p95": 4.4488505240858285e-11
+          },
+          {
+            "h": 1e-06,
+            "max": 3.741081333608065e-10,
+            "p95": 2.1566891675317546e-10
+          }
+        ]
+      },
+      {
+        "start": -12.0,
+        "t": 898.0,
+        "errors": [
+          {
+            "h": 0.001,
+            "max": 3.4725582346029794e-06,
+            "p95": 3.8246239794648034e-07
+          },
+          {
+            "h": 0.0001,
+            "max": 3.472515161865179e-08,
+            "p95": 3.823966227001197e-09
+          },
+          {
+            "h": 1e-05,
+            "max": 3.491936606461346e-10,
+            "p95": 5.8186258589109986e-11
+          },
+          {
+            "h": 1e-06,
+            "max": 4.095549455129799e-10,
+            "p95": 2.631528051022512e-10
+          }
+        ]
+      },
+      {
+        "start": -12.0,
+        "t": 910.0,
+        "errors": [
+          {
+            "h": 0.001,
+            "max": 3.7196544906236107e-06,
+            "p95": 3.11905662467304e-07
+          },
+          {
+            "h": 0.0001,
+            "max": 3.7198157888750683e-08,
+            "p95": 3.1171454889511405e-09
+          },
+          {
+            "h": 1e-05,
+            "max": 3.7051133996881324e-10,
+            "p95": 4.782330642605356e-11
+          },
+          {
+            "h": 1e-06,
+            "max": 3.271066750798468e-10,
+            "p95": 2.294926107332156e-10
+          }
+        ]
+      }
+    ],
+    "gate_passed": true
+  },
+  "results": {
+    "central64": {
+      "common_sphere": 733,
+      "status_differences": 0,
+      "disagreement_fraction": 0.0,
+      "endpoint_p95_M": 3.354862074866114e-10,
+      "endpoint_max_M": 5.113703493428485e-08,
+      "log_frequency_max_abs": 3.76542019786541e-10,
+      "finite_frequency_common": 733,
+      "counts": {
+        "0": 291,
+        "1": 733
+      },
+      "opencl": [
+        {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "vendor": "NVIDIA Corporation",
+          "driver": "616.56",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "derivative": "central",
+          "output_bytes": 81920,
+          "buffer_bytes": 307328,
+          "kernel_s": 0.408561312,
+          "setup_s": 0.6726978000006056,
+          "wall_s": 1.1492536000005202
+        },
+        {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "vendor": "NVIDIA Corporation",
+          "driver": "616.56",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "derivative": "central",
+          "output_bytes": 81920,
+          "buffer_bytes": 307328,
+          "kernel_s": 0.408365792,
+          "setup_s": 0.02565150000009453,
+          "wall_s": 0.5028283999999985
+        },
+        {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "vendor": "NVIDIA Corporation",
+          "driver": "616.56",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "derivative": "central",
+          "output_bytes": 81920,
+          "buffer_bytes": 307328,
+          "kernel_s": 0.408400384,
+          "setup_s": 0.02640880000035395,
+          "wall_s": 0.5011548000002222
+        }
+      ],
+      "bad_status": 0,
+      "all_finite": true,
+      "unresolved_log_energy_max_abs": 3.97208310687347e-09,
+      "reference_gate_passed": true
+    },
+    "analytic64": {
+      "common_sphere": 733,
+      "status_differences": 0,
+      "disagreement_fraction": 0.0,
+      "endpoint_p95_M": 5.331761122682864e-08,
+      "endpoint_max_M": 1.6833694703619354e-05,
+      "log_frequency_max_abs": 1.232524119432199e-07,
+      "finite_frequency_common": 733,
+      "counts": {
+        "0": 291,
+        "1": 733
+      },
+      "opencl": [
+        {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "vendor": "NVIDIA Corporation",
+          "driver": "616.56",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "derivative": "analytic",
+          "output_bytes": 81920,
+          "buffer_bytes": 307328,
+          "kernel_s": 0.190025088,
+          "setup_s": 0.9763800000000629,
+          "wall_s": 1.2322987999978068
+        },
+        {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "vendor": "NVIDIA Corporation",
+          "driver": "616.56",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "derivative": "analytic",
+          "output_bytes": 81920,
+          "buffer_bytes": 307328,
+          "kernel_s": 0.190046816,
+          "setup_s": 0.025088300000788877,
+          "wall_s": 0.28102960000251187
+        },
+        {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "vendor": "NVIDIA Corporation",
+          "driver": "616.56",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "derivative": "analytic",
+          "output_bytes": 81920,
+          "buffer_bytes": 307328,
+          "kernel_s": 0.19005606400000002,
+          "setup_s": 0.025124899999354966,
+          "wall_s": 0.2857003999997687
+        }
+      ],
+      "bad_status": 0,
+      "all_finite": true,
+      "unresolved_log_energy_max_abs": 6.642101553211432e-07,
+      "reference_gate_passed": true
+    },
+    "mixed": {
+      "common_sphere": 733,
+      "status_differences": 0,
+      "disagreement_fraction": 0.0,
+      "endpoint_p95_M": 4.951564557140185e-07,
+      "endpoint_max_M": 1.688450612616523e-05,
+      "log_frequency_max_abs": 1.3196835155215858e-07,
+      "finite_frequency_common": 733,
+      "counts": {
+        "0": 291,
+        "1": 733
+      },
+      "opencl": [
+        {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "vendor": "NVIDIA Corporation",
+          "driver": "616.56",
+          "device_type": "gpu",
+          "precision": "mixed",
+          "derivative": "analytic",
+          "output_bytes": 40960,
+          "buffer_bytes": 266368,
+          "kernel_s": 0.19002496000000002,
+          "setup_s": 0.9503493999982311,
+          "wall_s": 1.207786999999371
+        },
+        {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "vendor": "NVIDIA Corporation",
+          "driver": "616.56",
+          "device_type": "gpu",
+          "precision": "mixed",
+          "derivative": "analytic",
+          "output_bytes": 40960,
+          "buffer_bytes": 266368,
+          "kernel_s": 0.19004204800000002,
+          "setup_s": 0.024216099998739082,
+          "wall_s": 0.2817643999987922
+        },
+        {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "vendor": "NVIDIA Corporation",
+          "driver": "616.56",
+          "device_type": "gpu",
+          "precision": "mixed",
+          "derivative": "analytic",
+          "output_bytes": 40960,
+          "buffer_bytes": 266368,
+          "kernel_s": 0.190040448,
+          "setup_s": 0.024851099999068538,
+          "wall_s": 0.2821600999996008
+        }
+      ],
+      "bad_status": 0,
+      "all_finite": true,
+      "unresolved_log_energy_max_abs": 2.0255348189834876e-06,
+      "reference_gate_passed": true
+    },
+    "analytic32": {
+      "common_sphere": 733,
+      "status_differences": 0,
+      "disagreement_fraction": 0.0,
+      "endpoint_p95_M": 4.8320058635512297e-05,
+      "endpoint_max_M": 0.019241668960358012,
+      "log_frequency_max_abs": 0.00014025371603165748,
+      "finite_frequency_common": 733,
+      "counts": {
+        "0": 291,
+        "1": 733
+      },
+      "opencl": [
+        {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "vendor": "NVIDIA Corporation",
+          "driver": "616.56",
+          "device_type": "gpu",
+          "precision": "fp32",
+          "derivative": "analytic",
+          "output_bytes": 40960,
+          "buffer_bytes": 155712,
+          "kernel_s": 0.004217216,
+          "setup_s": 0.4897468999988632,
+          "wall_s": 0.5613006999992649
+        },
+        {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "vendor": "NVIDIA Corporation",
+          "driver": "616.56",
+          "device_type": "gpu",
+          "precision": "fp32",
+          "derivative": "analytic",
+          "output_bytes": 40960,
+          "buffer_bytes": 155712,
+          "kernel_s": 0.0042183360000000005,
+          "setup_s": 0.022379500001989072,
+          "wall_s": 0.09690110000155983
+        },
+        {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "vendor": "NVIDIA Corporation",
+          "driver": "616.56",
+          "device_type": "gpu",
+          "precision": "fp32",
+          "derivative": "analytic",
+          "output_bytes": 40960,
+          "buffer_bytes": 155712,
+          "kernel_s": 0.004218304,
+          "setup_s": 0.023322000000916887,
+          "wall_s": 0.09341979999953764
+        }
+      ],
+      "bad_status": 0,
+      "all_finite": true,
+      "unresolved_log_energy_max_abs": 0.00010990580625502844,
+      "reference_gate_passed": false
+    }
+  },
+  "validated_analytic64": true
+}

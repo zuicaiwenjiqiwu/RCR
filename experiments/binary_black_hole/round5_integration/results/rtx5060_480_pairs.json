@@ -1,0 +1,128 @@
+[
+  {
+    "time_M": 450,
+    "size_hw": [
+      270,
+      480
+    ],
+    "v1_sphere": 107286,
+    "wide_sphere": 107286,
+    "common_sphere": 107286,
+    "finite_disk_shift_pairs": 115253,
+    "causal_unknown_either": 22314,
+    "status_disagreements": 0,
+    "peak_linear_disk_radiance": 5.408226006191926,
+    "mean_disk_red": {
+      "v1": 0.030613779431222284,
+      "wide": 0.030613779431222284
+    },
+    "mean_relative_disk_red_difference": 0.0,
+    "paired_disk_radiance_diff_rms": 0.0,
+    "common_sphere_disk_radiance_diff_rms": 0.0
+  },
+  {
+    "time_M": 800,
+    "size_hw": [
+      270,
+      480
+    ],
+    "v1_sphere": 113290,
+    "wide_sphere": 113290,
+    "common_sphere": 113290,
+    "finite_disk_shift_pairs": 114268,
+    "causal_unknown_either": 16310,
+    "status_disagreements": 0,
+    "peak_linear_disk_radiance": 2.024351388471398,
+    "mean_disk_red": {
+      "v1": 0.01984534034729136,
+      "wide": 0.01984534034729136
+    },
+    "mean_relative_disk_red_difference": 0.0,
+    "paired_disk_radiance_diff_rms": 0.0,
+    "common_sphere_disk_radiance_diff_rms": 0.0
+  },
+  {
+    "time_M": 875,
+    "size_hw": [
+      270,
+      480
+    ],
+    "v1_sphere": 103844,
+    "wide_sphere": 103844,
+    "common_sphere": 103844,
+    "finite_disk_shift_pairs": 115354,
+    "causal_unknown_either": 25756,
+    "status_disagreements": 0,
+    "peak_linear_disk_radiance": 1.9926487649900377,
+    "mean_disk_red": {
+      "v1": 0.010747912944134254,
+      "wide": 0.010747912944134254
+    },
+    "mean_relative_disk_red_difference": 0.0,
+    "paired_disk_radiance_diff_rms": 0.0,
+    "common_sphere_disk_radiance_diff_rms": 0.0
+  },
+  {
+    "time_M": 895,
+    "size_hw": [
+      270,
+      480
+    ],
+    "v1_sphere": 104320,
+    "wide_sphere": 104621,
+    "common_sphere": 104071,
+    "finite_disk_shift_pairs": 114406,
+    "causal_unknown_either": 25529,
+    "status_disagreements": 799,
+    "peak_linear_disk_radiance": 1.861205043199017,
+    "mean_disk_red": {
+      "v1": 0.04816411938898318,
+      "wide": 0.04953268899254346
+    },
+    "mean_relative_disk_red_difference": 0.028414712464842135,
+    "paired_disk_radiance_diff_rms": 0.006102368839959974,
+    "common_sphere_disk_radiance_diff_rms": 0.005269544824000241
+  },
+  {
+    "time_M": 898,
+    "size_hw": [
+      270,
+      480
+    ],
+    "v1_sphere": 105220,
+    "wide_sphere": 105707,
+    "common_sphere": 105011,
+    "finite_disk_shift_pairs": 113491,
+    "causal_unknown_either": 24589,
+    "status_disagreements": 905,
+    "peak_linear_disk_radiance": 1.1766771114364012,
+    "mean_disk_red": {
+      "v1": 0.06128654626895795,
+      "wide": 0.06302513812620328
+    },
+    "mean_relative_disk_red_difference": 0.028368246590621416,
+    "paired_disk_radiance_diff_rms": 0.01014486916678496,
+    "common_sphere_disk_radiance_diff_rms": 0.010087976623695975
+  },
+  {
+    "time_M": 910,
+    "size_hw": [
+      270,
+      480
+    ],
+    "v1_sphere": 102327,
+    "wide_sphere": 102465,
+    "common_sphere": 101740,
+    "finite_disk_shift_pairs": 114190,
+    "causal_unknown_either": 27860,
+    "status_disagreements": 1312,
+    "peak_linear_disk_radiance": 2.5653860395897863,
+    "mean_disk_red": {
+      "v1": 0.10509319781965318,
+      "wide": 0.10586753038846491
+    },
+    "mean_relative_disk_red_difference": 0.007368056019577422,
+    "paired_disk_radiance_diff_rms": 0.01100225130239367,
+    "common_sphere_disk_radiance_diff_rms": 0.01234874352959727
+  }
+]

@@ -37,3 +37,13 @@ python -m rcr test binary_black_hole
 | E39 | 已验证脚本语法及提交预演。交我算 SSH 需要交互认证，未提交也无 A100 MIG 实测速率。 | [A100 MIG 短测试](analytic_optics/README.md#e39) |
 
 E39 从仓库根目录预演：`bash deploy/slurm/binary_black_hole/e39.sh`。登录思源并激活现有环境后，给脚本加 `--submit` 可申请一次 15 分钟的 `debuga100` 诊断；不会启动全片。分区说明见 [交我算 GPU 节点使用文档](https://docs.hpc.sjtu.edu.cn/job/dgx.html)。
+
+
+## RTX 5060 实测交付
+
+同一台 RTX 5060 Laptop（驱动 616.56）完成 256×144（步长 0.25M）和 480×270（步长 0.125M）各六对关键帧。480 版每时刻每模型 129,600 条光线，未报告度规失效或积分失败；仍保留有限预算内的未决区域。898M 两种窗口的球面分类有 905 个像素不同。选择 V1 作研究基准，15M 作待审的电影候选。
+
+- [六时刻关键帧和未决掩膜](round5_integration/results/rtx5060_480_keyframes.png) · [480 逐帧验证](round5_integration/results/rtx5060_480_frames.json) · [独立配对审计](round5_integration/results/rtx5060_480_pairs.json) · [256 逐帧验证](round5_integration/results/rtx5060_256_frames.json)
+- [RTX 解析导数三次基准](analytic_optics/results/rtx_v1.json)：898M V1 的 32² 测试，热态内核 0.408→0.190s（约 2.15×），端到端约 0.502→0.283s。解析 FP64 对 CPU 固定差分参考的最大背景交点差 1.68×10⁻⁵M，分类一致。混合写回通过，但没有改善内核时间；解析全 FP32 的最大交点差仍约 0.0192M，未通过。
+- RTX 渲染使用集成中间提交 fe19b3d；交付的 E37 内核保持一致，E36 对旧差分半宽只新增可选参数并保留默认值。没有提交高清全片或者 A100 实测。
+- [450M 再减半步长检查](round5_integration/results/rtx5060_450_stepcheck.json)；即使总强度稳定，薄盘的逐像素收敛仍需单独判断。

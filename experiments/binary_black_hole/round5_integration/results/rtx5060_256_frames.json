@@ -1,0 +1,1094 @@
+[
+  {
+    "model": "v1",
+    "window_M": [
+      -8.0,
+      3.0
+    ],
+    "time_M": 450,
+    "width": 256,
+    "height": 144,
+    "camera": [
+      0.0,
+      11.0,
+      2.65
+    ],
+    "screen_half_width": 0.96,
+    "background_radius_M": 16.0,
+    "geometry": "dynamic ADM-SKS, no validated capture",
+    "transfer": "optically thin midpoint bolometric g^4 j d\u2113_e; partial foreground on unresolved rays",
+    "emission": "prescribed two tapered minis + shared disk; no fog/sky/absorption/merger flash",
+    "matter_table": "V1 frozen centers in both metrics; local metric determines velocity normalization",
+    "controls": {
+      "fog": "omitted by design",
+      "sky": "vacuum",
+      "absorption": false,
+      "synthetic_flash": false,
+      "mini_aspect": 0.089,
+      "common_aspect": 0.073,
+      "speed_coefficient": 0.72
+    },
+    "exposure": 4.0,
+    "display": "fixed 1-exp(-exposure*linear), sRGB; hatch on unresolved",
+    "frequency_shift": "bolometric-weighted camera / emitter; NaN if no gas contribution",
+    "opencl": {
+      "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "device_type": "gpu",
+      "precision": "fp64",
+      "driver": "616.56",
+      "derivative": "analytic",
+      "source_sha256": "fd87dfc9dd73e9dd6b4154b9db6433ae6ca0b5adc70fbebd6ec43e6854b0c6c1",
+      "kernel_s": 0.53715184,
+      "wall_s": 4.246745600001304
+    },
+    "step_M": 0.25,
+    "budget_M": 80.0,
+    "status_legend": {
+      "0": "unresolved at budget",
+      "1": "finite background",
+      "4": "metric invalid",
+      "5": "time domain exceeded",
+      "6": "integration failed"
+    },
+    "counts": {
+      "0": 6349,
+      "1": 30515,
+      "4": 0,
+      "5": 0,
+      "6": 0
+    },
+    "rgb_mean": [
+      0.030928807169006787,
+      0.005518944713123073,
+      0.0006526164465983696
+    ],
+    "component_means": [
+      0.026629390610258322,
+      0.00340606593569042,
+      0.0008933506230580571
+    ],
+    "max_norm_drift": 2.563972963276484e-06,
+    "tail": {
+      "split_M": 40.0,
+      "checked_suffixes": 8386,
+      "finite_tail_bound_below_1e_6": 6162,
+      "max_sampled_bound": 13573.244317155768,
+      "max_measured_added_light": 0.5242340868840624,
+      "unresolved": 6349,
+      "unresolved_with_foreground": 6349,
+      "final_ln_E_n_range": [
+        10.778053947727065,
+        29.09542922900818
+      ],
+      "infinite_tail_bound": null,
+      "early_stops": 0,
+      "captured": 0
+    },
+    "model_difference": {
+      "type": "absolute difference of partial linear disk RGB, fixed exposure",
+      "mean_absolute": 0.0,
+      "status_changes": 0
+    }
+  },
+  {
+    "model": "wide",
+    "window_M": [
+      -12.0,
+      3.0
+    ],
+    "time_M": 450,
+    "width": 256,
+    "height": 144,
+    "camera": [
+      0.0,
+      11.0,
+      2.65
+    ],
+    "screen_half_width": 0.96,
+    "background_radius_M": 16.0,
+    "geometry": "dynamic ADM-SKS, no validated capture",
+    "transfer": "optically thin midpoint bolometric g^4 j d\u2113_e; partial foreground on unresolved rays",
+    "emission": "prescribed two tapered minis + shared disk; no fog/sky/absorption/merger flash",
+    "matter_table": "V1 frozen centers in both metrics; local metric determines velocity normalization",
+    "controls": {
+      "fog": "omitted by design",
+      "sky": "vacuum",
+      "absorption": false,
+      "synthetic_flash": false,
+      "mini_aspect": 0.089,
+      "common_aspect": 0.073,
+      "speed_coefficient": 0.72
+    },
+    "exposure": 4.0,
+    "display": "fixed 1-exp(-exposure*linear), sRGB; hatch on unresolved",
+    "frequency_shift": "bolometric-weighted camera / emitter; NaN if no gas contribution",
+    "opencl": {
+      "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "device_type": "gpu",
+      "precision": "fp64",
+      "driver": "616.56",
+      "derivative": "analytic",
+      "source_sha256": "fd87dfc9dd73e9dd6b4154b9db6433ae6ca0b5adc70fbebd6ec43e6854b0c6c1",
+      "kernel_s": 0.5373622720000001,
+      "wall_s": 0.6045744000002742
+    },
+    "step_M": 0.25,
+    "budget_M": 80.0,
+    "status_legend": {
+      "0": "unresolved at budget",
+      "1": "finite background",
+      "4": "metric invalid",
+      "5": "time domain exceeded",
+      "6": "integration failed"
+    },
+    "counts": {
+      "0": 6349,
+      "1": 30515,
+      "4": 0,
+      "5": 0,
+      "6": 0
+    },
+    "rgb_mean": [
+      0.030928807169006787,
+      0.005518944713123073,
+      0.0006526164465983696
+    ],
+    "component_means": [
+      0.026629390610258322,
+      0.00340606593569042,
+      0.0008933506230580571
+    ],
+    "max_norm_drift": 2.563972963276484e-06,
+    "tail": {
+      "split_M": 40.0,
+      "checked_suffixes": 8386,
+      "finite_tail_bound_below_1e_6": 6162,
+      "max_sampled_bound": 13573.244317155768,
+      "max_measured_added_light": 0.5242340868840624,
+      "unresolved": 6349,
+      "unresolved_with_foreground": 6349,
+      "final_ln_E_n_range": [
+        10.778053947727065,
+        29.09542922900818
+      ],
+      "infinite_tail_bound": null,
+      "early_stops": 0,
+      "captured": 0
+    },
+    "model_difference": {
+      "type": "absolute difference of partial linear disk RGB, fixed exposure",
+      "mean_absolute": 0.0,
+      "status_changes": 0
+    }
+  },
+  {
+    "model": "v1",
+    "window_M": [
+      -8.0,
+      3.0
+    ],
+    "time_M": 800,
+    "width": 256,
+    "height": 144,
+    "camera": [
+      0.0,
+      11.0,
+      2.65
+    ],
+    "screen_half_width": 0.96,
+    "background_radius_M": 16.0,
+    "geometry": "dynamic ADM-SKS, no validated capture",
+    "transfer": "optically thin midpoint bolometric g^4 j d\u2113_e; partial foreground on unresolved rays",
+    "emission": "prescribed two tapered minis + shared disk; no fog/sky/absorption/merger flash",
+    "matter_table": "V1 frozen centers in both metrics; local metric determines velocity normalization",
+    "controls": {
+      "fog": "omitted by design",
+      "sky": "vacuum",
+      "absorption": false,
+      "synthetic_flash": false,
+      "mini_aspect": 0.089,
+      "common_aspect": 0.073,
+      "speed_coefficient": 0.72
+    },
+    "exposure": 4.0,
+    "display": "fixed 1-exp(-exposure*linear), sRGB; hatch on unresolved",
+    "frequency_shift": "bolometric-weighted camera / emitter; NaN if no gas contribution",
+    "opencl": {
+      "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "device_type": "gpu",
+      "precision": "fp64",
+      "driver": "616.56",
+      "derivative": "analytic",
+      "source_sha256": "fd87dfc9dd73e9dd6b4154b9db6433ae6ca0b5adc70fbebd6ec43e6854b0c6c1",
+      "kernel_s": 0.529928864,
+      "wall_s": 0.561181500001112
+    },
+    "step_M": 0.25,
+    "budget_M": 80.0,
+    "status_legend": {
+      "0": "unresolved at budget",
+      "1": "finite background",
+      "4": "metric invalid",
+      "5": "time domain exceeded",
+      "6": "integration failed"
+    },
+    "counts": {
+      "0": 4642,
+      "1": 32222,
+      "4": 0,
+      "5": 0,
+      "6": 0
+    },
+    "rgb_mean": [
+      0.0198302643889655,
+      0.0041253905933083534,
+      0.0005704250333832148
+    ],
+    "component_means": [
+      0.0026337454640269846,
+      0.003748881998988743,
+      0.013447636925949625
+    ],
+    "max_norm_drift": 3.1296028734084658e-06,
+    "tail": {
+      "split_M": 40.0,
+      "checked_suffixes": 7707,
+      "finite_tail_bound_below_1e_6": 4021,
+      "max_sampled_bound": 16994.76023250196,
+      "max_measured_added_light": 0.5961438875709999,
+      "unresolved": 4642,
+      "unresolved_with_foreground": 4642,
+      "final_ln_E_n_range": [
+        -0.33308876335729865,
+        25.7804961771025
+      ],
+      "infinite_tail_bound": null,
+      "early_stops": 0,
+      "captured": 0
+    },
+    "model_difference": {
+      "type": "absolute difference of partial linear disk RGB, fixed exposure",
+      "mean_absolute": 0.0,
+      "status_changes": 0
+    }
+  },
+  {
+    "model": "wide",
+    "window_M": [
+      -12.0,
+      3.0
+    ],
+    "time_M": 800,
+    "width": 256,
+    "height": 144,
+    "camera": [
+      0.0,
+      11.0,
+      2.65
+    ],
+    "screen_half_width": 0.96,
+    "background_radius_M": 16.0,
+    "geometry": "dynamic ADM-SKS, no validated capture",
+    "transfer": "optically thin midpoint bolometric g^4 j d\u2113_e; partial foreground on unresolved rays",
+    "emission": "prescribed two tapered minis + shared disk; no fog/sky/absorption/merger flash",
+    "matter_table": "V1 frozen centers in both metrics; local metric determines velocity normalization",
+    "controls": {
+      "fog": "omitted by design",
+      "sky": "vacuum",
+      "absorption": false,
+      "synthetic_flash": false,
+      "mini_aspect": 0.089,
+      "common_aspect": 0.073,
+      "speed_coefficient": 0.72
+    },
+    "exposure": 4.0,
+    "display": "fixed 1-exp(-exposure*linear), sRGB; hatch on unresolved",
+    "frequency_shift": "bolometric-weighted camera / emitter; NaN if no gas contribution",
+    "opencl": {
+      "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "device_type": "gpu",
+      "precision": "fp64",
+      "driver": "616.56",
+      "derivative": "analytic",
+      "source_sha256": "fd87dfc9dd73e9dd6b4154b9db6433ae6ca0b5adc70fbebd6ec43e6854b0c6c1",
+      "kernel_s": 0.5300971200000001,
+      "wall_s": 0.5665442999998049
+    },
+    "step_M": 0.25,
+    "budget_M": 80.0,
+    "status_legend": {
+      "0": "unresolved at budget",
+      "1": "finite background",
+      "4": "metric invalid",
+      "5": "time domain exceeded",
+      "6": "integration failed"
+    },
+    "counts": {
+      "0": 4642,
+      "1": 32222,
+      "4": 0,
+      "5": 0,
+      "6": 0
+    },
+    "rgb_mean": [
+      0.0198302643889655,
+      0.0041253905933083534,
+      0.0005704250333832148
+    ],
+    "component_means": [
+      0.0026337454640269846,
+      0.003748881998988743,
+      0.013447636925949625
+    ],
+    "max_norm_drift": 3.1296028734084658e-06,
+    "tail": {
+      "split_M": 40.0,
+      "checked_suffixes": 7707,
+      "finite_tail_bound_below_1e_6": 4021,
+      "max_sampled_bound": 16994.76023250196,
+      "max_measured_added_light": 0.5961438875709999,
+      "unresolved": 4642,
+      "unresolved_with_foreground": 4642,
+      "final_ln_E_n_range": [
+        -0.33308876335729865,
+        25.7804961771025
+      ],
+      "infinite_tail_bound": null,
+      "early_stops": 0,
+      "captured": 0
+    },
+    "model_difference": {
+      "type": "absolute difference of partial linear disk RGB, fixed exposure",
+      "mean_absolute": 0.0,
+      "status_changes": 0
+    }
+  },
+  {
+    "model": "v1",
+    "window_M": [
+      -8.0,
+      3.0
+    ],
+    "time_M": 875,
+    "width": 256,
+    "height": 144,
+    "camera": [
+      0.0,
+      11.0,
+      2.65
+    ],
+    "screen_half_width": 0.96,
+    "background_radius_M": 16.0,
+    "geometry": "dynamic ADM-SKS, no validated capture",
+    "transfer": "optically thin midpoint bolometric g^4 j d\u2113_e; partial foreground on unresolved rays",
+    "emission": "prescribed two tapered minis + shared disk; no fog/sky/absorption/merger flash",
+    "matter_table": "V1 frozen centers in both metrics; local metric determines velocity normalization",
+    "controls": {
+      "fog": "omitted by design",
+      "sky": "vacuum",
+      "absorption": false,
+      "synthetic_flash": false,
+      "mini_aspect": 0.089,
+      "common_aspect": 0.073,
+      "speed_coefficient": 0.72
+    },
+    "exposure": 4.0,
+    "display": "fixed 1-exp(-exposure*linear), sRGB; hatch on unresolved",
+    "frequency_shift": "bolometric-weighted camera / emitter; NaN if no gas contribution",
+    "opencl": {
+      "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "device_type": "gpu",
+      "precision": "fp64",
+      "driver": "616.56",
+      "derivative": "analytic",
+      "source_sha256": "fd87dfc9dd73e9dd6b4154b9db6433ae6ca0b5adc70fbebd6ec43e6854b0c6c1",
+      "kernel_s": 0.640350176,
+      "wall_s": 0.6729205999981787
+    },
+    "step_M": 0.25,
+    "budget_M": 80.0,
+    "status_legend": {
+      "0": "unresolved at budget",
+      "1": "finite background",
+      "4": "metric invalid",
+      "5": "time domain exceeded",
+      "6": "integration failed"
+    },
+    "counts": {
+      "0": 7319,
+      "1": 29545,
+      "4": 0,
+      "5": 0,
+      "6": 0
+    },
+    "rgb_mean": [
+      0.010699588413379849,
+      0.0022171230137259805,
+      0.00031221170027715176
+    ],
+    "component_means": [
+      0.0006114939926398743,
+      0.0008662715316475511,
+      0.009221822889092407
+    ],
+    "max_norm_drift": 2.563435810398751e-06,
+    "tail": {
+      "split_M": 40.0,
+      "checked_suffixes": 13064,
+      "finite_tail_bound_below_1e_6": 5636,
+      "max_sampled_bound": 27312.50592885977,
+      "max_measured_added_light": 0.5010005942961774,
+      "unresolved": 7319,
+      "unresolved_with_foreground": 7162,
+      "final_ln_E_n_range": [
+        -0.4011273484172152,
+        20.959688329234595
+      ],
+      "infinite_tail_bound": null,
+      "early_stops": 0,
+      "captured": 0
+    },
+    "model_difference": {
+      "type": "absolute difference of partial linear disk RGB, fixed exposure",
+      "mean_absolute": 0.0,
+      "status_changes": 0
+    }
+  },
+  {
+    "model": "wide",
+    "window_M": [
+      -12.0,
+      3.0
+    ],
+    "time_M": 875,
+    "width": 256,
+    "height": 144,
+    "camera": [
+      0.0,
+      11.0,
+      2.65
+    ],
+    "screen_half_width": 0.96,
+    "background_radius_M": 16.0,
+    "geometry": "dynamic ADM-SKS, no validated capture",
+    "transfer": "optically thin midpoint bolometric g^4 j d\u2113_e; partial foreground on unresolved rays",
+    "emission": "prescribed two tapered minis + shared disk; no fog/sky/absorption/merger flash",
+    "matter_table": "V1 frozen centers in both metrics; local metric determines velocity normalization",
+    "controls": {
+      "fog": "omitted by design",
+      "sky": "vacuum",
+      "absorption": false,
+      "synthetic_flash": false,
+      "mini_aspect": 0.089,
+      "common_aspect": 0.073,
+      "speed_coefficient": 0.72
+    },
+    "exposure": 4.0,
+    "display": "fixed 1-exp(-exposure*linear), sRGB; hatch on unresolved",
+    "frequency_shift": "bolometric-weighted camera / emitter; NaN if no gas contribution",
+    "opencl": {
+      "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "device_type": "gpu",
+      "precision": "fp64",
+      "driver": "616.56",
+      "derivative": "analytic",
+      "source_sha256": "fd87dfc9dd73e9dd6b4154b9db6433ae6ca0b5adc70fbebd6ec43e6854b0c6c1",
+      "kernel_s": 0.640377696,
+      "wall_s": 0.6739601000008406
+    },
+    "step_M": 0.25,
+    "budget_M": 80.0,
+    "status_legend": {
+      "0": "unresolved at budget",
+      "1": "finite background",
+      "4": "metric invalid",
+      "5": "time domain exceeded",
+      "6": "integration failed"
+    },
+    "counts": {
+      "0": 7319,
+      "1": 29545,
+      "4": 0,
+      "5": 0,
+      "6": 0
+    },
+    "rgb_mean": [
+      0.010699588413379849,
+      0.0022171230137259805,
+      0.00031221170027715176
+    ],
+    "component_means": [
+      0.0006114939926398743,
+      0.0008662715316475511,
+      0.009221822889092407
+    ],
+    "max_norm_drift": 2.563435810398751e-06,
+    "tail": {
+      "split_M": 40.0,
+      "checked_suffixes": 13064,
+      "finite_tail_bound_below_1e_6": 5636,
+      "max_sampled_bound": 27312.50592885977,
+      "max_measured_added_light": 0.5010005942961774,
+      "unresolved": 7319,
+      "unresolved_with_foreground": 7162,
+      "final_ln_E_n_range": [
+        -0.4011273484172152,
+        20.959688329234595
+      ],
+      "infinite_tail_bound": null,
+      "early_stops": 0,
+      "captured": 0
+    },
+    "model_difference": {
+      "type": "absolute difference of partial linear disk RGB, fixed exposure",
+      "mean_absolute": 0.0,
+      "status_changes": 0
+    }
+  },
+  {
+    "model": "v1",
+    "window_M": [
+      -8.0,
+      3.0
+    ],
+    "time_M": 895,
+    "width": 256,
+    "height": 144,
+    "camera": [
+      0.0,
+      11.0,
+      2.65
+    ],
+    "screen_half_width": 0.96,
+    "background_radius_M": 16.0,
+    "geometry": "dynamic ADM-SKS, no validated capture",
+    "transfer": "optically thin midpoint bolometric g^4 j d\u2113_e; partial foreground on unresolved rays",
+    "emission": "prescribed two tapered minis + shared disk; no fog/sky/absorption/merger flash",
+    "matter_table": "V1 frozen centers in both metrics; local metric determines velocity normalization",
+    "controls": {
+      "fog": "omitted by design",
+      "sky": "vacuum",
+      "absorption": false,
+      "synthetic_flash": false,
+      "mini_aspect": 0.089,
+      "common_aspect": 0.073,
+      "speed_coefficient": 0.72
+    },
+    "exposure": 4.0,
+    "display": "fixed 1-exp(-exposure*linear), sRGB; hatch on unresolved",
+    "frequency_shift": "bolometric-weighted camera / emitter; NaN if no gas contribution",
+    "opencl": {
+      "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "device_type": "gpu",
+      "precision": "fp64",
+      "driver": "616.56",
+      "derivative": "analytic",
+      "source_sha256": "fd87dfc9dd73e9dd6b4154b9db6433ae6ca0b5adc70fbebd6ec43e6854b0c6c1",
+      "kernel_s": 0.598865952,
+      "wall_s": 0.6313512999986415
+    },
+    "step_M": 0.25,
+    "budget_M": 80.0,
+    "status_legend": {
+      "0": "unresolved at budget",
+      "1": "finite background",
+      "4": "metric invalid",
+      "5": "time domain exceeded",
+      "6": "integration failed"
+    },
+    "counts": {
+      "0": 7207,
+      "1": 29657,
+      "4": 0,
+      "5": 0,
+      "6": 0
+    },
+    "rgb_mean": [
+      0.048145297322942766,
+      0.0075664537958061405,
+      0.0008286941887460955
+    ],
+    "component_means": [
+      5.899944422817816e-05,
+      0.00020063814820007518,
+      0.04788565973051461
+    ],
+    "max_norm_drift": 2.939023071024671e-06,
+    "tail": {
+      "split_M": 40.0,
+      "checked_suffixes": 12747,
+      "finite_tail_bound_below_1e_6": 5206,
+      "max_sampled_bound": 20074.533494925,
+      "max_measured_added_light": 0.3842460787041395,
+      "unresolved": 7207,
+      "unresolved_with_foreground": 7198,
+      "final_ln_E_n_range": [
+        5.893675010628457,
+        20.219725774041148
+      ],
+      "infinite_tail_bound": null,
+      "early_stops": 0,
+      "captured": 0
+    },
+    "model_difference": {
+      "type": "absolute difference of partial linear disk RGB, fixed exposure",
+      "mean_absolute": 0.0009205546935787961,
+      "status_changes": 242
+    }
+  },
+  {
+    "model": "wide",
+    "window_M": [
+      -12.0,
+      3.0
+    ],
+    "time_M": 895,
+    "width": 256,
+    "height": 144,
+    "camera": [
+      0.0,
+      11.0,
+      2.65
+    ],
+    "screen_half_width": 0.96,
+    "background_radius_M": 16.0,
+    "geometry": "dynamic ADM-SKS, no validated capture",
+    "transfer": "optically thin midpoint bolometric g^4 j d\u2113_e; partial foreground on unresolved rays",
+    "emission": "prescribed two tapered minis + shared disk; no fog/sky/absorption/merger flash",
+    "matter_table": "V1 frozen centers in both metrics; local metric determines velocity normalization",
+    "controls": {
+      "fog": "omitted by design",
+      "sky": "vacuum",
+      "absorption": false,
+      "synthetic_flash": false,
+      "mini_aspect": 0.089,
+      "common_aspect": 0.073,
+      "speed_coefficient": 0.72
+    },
+    "exposure": 4.0,
+    "display": "fixed 1-exp(-exposure*linear), sRGB; hatch on unresolved",
+    "frequency_shift": "bolometric-weighted camera / emitter; NaN if no gas contribution",
+    "opencl": {
+      "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "device_type": "gpu",
+      "precision": "fp64",
+      "driver": "616.56",
+      "derivative": "analytic",
+      "source_sha256": "fd87dfc9dd73e9dd6b4154b9db6433ae6ca0b5adc70fbebd6ec43e6854b0c6c1",
+      "kernel_s": 0.5962786880000001,
+      "wall_s": 0.6312381000025198
+    },
+    "step_M": 0.25,
+    "budget_M": 80.0,
+    "status_legend": {
+      "0": "unresolved at budget",
+      "1": "finite background",
+      "4": "metric invalid",
+      "5": "time domain exceeded",
+      "6": "integration failed"
+    },
+    "counts": {
+      "0": 7101,
+      "1": 29763,
+      "4": 0,
+      "5": 0,
+      "6": 0
+    },
+    "rgb_mean": [
+      0.04966967913688725,
+      0.007813058464951764,
+      0.0008548068129440132
+    ],
+    "component_means": [
+      6.947005773782236e-05,
+      0.00030850988042374703,
+      0.04929169919872576
+    ],
+    "max_norm_drift": 2.720494796104589e-06,
+    "tail": {
+      "split_M": 40.0,
+      "checked_suffixes": 12497,
+      "finite_tail_bound_below_1e_6": 5153,
+      "max_sampled_bound": 30979.003041517917,
+      "max_measured_added_light": 3.151247466650444,
+      "unresolved": 7101,
+      "unresolved_with_foreground": 7098,
+      "final_ln_E_n_range": [
+        2.624834605117514,
+        20.24237488077113
+      ],
+      "infinite_tail_bound": null,
+      "early_stops": 0,
+      "captured": 0
+    },
+    "model_difference": {
+      "type": "absolute difference of partial linear disk RGB, fixed exposure",
+      "mean_absolute": 0.0009205546935787961,
+      "status_changes": 242
+    }
+  },
+  {
+    "model": "v1",
+    "window_M": [
+      -8.0,
+      3.0
+    ],
+    "time_M": 898,
+    "width": 256,
+    "height": 144,
+    "camera": [
+      0.0,
+      11.0,
+      2.65
+    ],
+    "screen_half_width": 0.96,
+    "background_radius_M": 16.0,
+    "geometry": "dynamic ADM-SKS, no validated capture",
+    "transfer": "optically thin midpoint bolometric g^4 j d\u2113_e; partial foreground on unresolved rays",
+    "emission": "prescribed two tapered minis + shared disk; no fog/sky/absorption/merger flash",
+    "matter_table": "V1 frozen centers in both metrics; local metric determines velocity normalization",
+    "controls": {
+      "fog": "omitted by design",
+      "sky": "vacuum",
+      "absorption": false,
+      "synthetic_flash": false,
+      "mini_aspect": 0.089,
+      "common_aspect": 0.073,
+      "speed_coefficient": 0.72
+    },
+    "exposure": 4.0,
+    "display": "fixed 1-exp(-exposure*linear), sRGB; hatch on unresolved",
+    "frequency_shift": "bolometric-weighted camera / emitter; NaN if no gas contribution",
+    "opencl": {
+      "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "device_type": "gpu",
+      "precision": "fp64",
+      "driver": "616.56",
+      "derivative": "analytic",
+      "source_sha256": "fd87dfc9dd73e9dd6b4154b9db6433ae6ca0b5adc70fbebd6ec43e6854b0c6c1",
+      "kernel_s": 0.5826228800000001,
+      "wall_s": 0.6164793999996618
+    },
+    "step_M": 0.25,
+    "budget_M": 80.0,
+    "status_legend": {
+      "0": "unresolved at budget",
+      "1": "finite background",
+      "4": "metric invalid",
+      "5": "time domain exceeded",
+      "6": "integration failed"
+    },
+    "counts": {
+      "0": 6948,
+      "1": 29916,
+      "4": 0,
+      "5": 0,
+      "6": 0
+    },
+    "rgb_mean": [
+      0.061327100808538856,
+      0.00996879606558241,
+      0.0011308895852461785
+    ],
+    "component_means": [
+      4.122731428801834e-05,
+      0.00013485697093261554,
+      0.061151016523318114
+    ],
+    "max_norm_drift": 4.43662662374944e-06,
+    "tail": {
+      "split_M": 40.0,
+      "checked_suffixes": 12407,
+      "finite_tail_bound_below_1e_6": 5125,
+      "max_sampled_bound": 24361.039676359094,
+      "max_measured_added_light": 1.5433414410568607,
+      "unresolved": 6948,
+      "unresolved_with_foreground": 6911,
+      "final_ln_E_n_range": [
+        -0.4198613705046346,
+        20.31889810462495
+      ],
+      "infinite_tail_bound": null,
+      "early_stops": 0,
+      "captured": 0
+    },
+    "model_difference": {
+      "type": "absolute difference of partial linear disk RGB, fixed exposure",
+      "mean_absolute": 0.0013797362443597944,
+      "status_changes": 265
+    }
+  },
+  {
+    "model": "wide",
+    "window_M": [
+      -12.0,
+      3.0
+    ],
+    "time_M": 898,
+    "width": 256,
+    "height": 144,
+    "camera": [
+      0.0,
+      11.0,
+      2.65
+    ],
+    "screen_half_width": 0.96,
+    "background_radius_M": 16.0,
+    "geometry": "dynamic ADM-SKS, no validated capture",
+    "transfer": "optically thin midpoint bolometric g^4 j d\u2113_e; partial foreground on unresolved rays",
+    "emission": "prescribed two tapered minis + shared disk; no fog/sky/absorption/merger flash",
+    "matter_table": "V1 frozen centers in both metrics; local metric determines velocity normalization",
+    "controls": {
+      "fog": "omitted by design",
+      "sky": "vacuum",
+      "absorption": false,
+      "synthetic_flash": false,
+      "mini_aspect": 0.089,
+      "common_aspect": 0.073,
+      "speed_coefficient": 0.72
+    },
+    "exposure": 4.0,
+    "display": "fixed 1-exp(-exposure*linear), sRGB; hatch on unresolved",
+    "frequency_shift": "bolometric-weighted camera / emitter; NaN if no gas contribution",
+    "opencl": {
+      "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "device_type": "gpu",
+      "precision": "fp64",
+      "driver": "616.56",
+      "derivative": "analytic",
+      "source_sha256": "fd87dfc9dd73e9dd6b4154b9db6433ae6ca0b5adc70fbebd6ec43e6854b0c6c1",
+      "kernel_s": 0.579643424,
+      "wall_s": 0.6118188999971608
+    },
+    "step_M": 0.25,
+    "budget_M": 80.0,
+    "status_legend": {
+      "0": "unresolved at budget",
+      "1": "finite background",
+      "4": "metric invalid",
+      "5": "time domain exceeded",
+      "6": "integration failed"
+    },
+    "counts": {
+      "0": 6793,
+      "1": 30071,
+      "4": 0,
+      "5": 0,
+      "6": 0
+    },
+    "rgb_mean": [
+      0.06307168236297238,
+      0.010310808082367505,
+      0.0011732343617106022
+    ],
+    "component_means": [
+      3.374275169524135e-05,
+      0.0001042658815369891,
+      0.06293367372974
+    ],
+    "max_norm_drift": 2.7799132240602376e-06,
+    "tail": {
+      "split_M": 40.0,
+      "checked_suffixes": 12092,
+      "finite_tail_bound_below_1e_6": 5040,
+      "max_sampled_bound": 55601.09697344485,
+      "max_measured_added_light": 0.6778712981305988,
+      "unresolved": 6793,
+      "unresolved_with_foreground": 6761,
+      "final_ln_E_n_range": [
+        -0.25581183789155815,
+        20.353867555216862
+      ],
+      "infinite_tail_bound": null,
+      "early_stops": 0,
+      "captured": 0
+    },
+    "model_difference": {
+      "type": "absolute difference of partial linear disk RGB, fixed exposure",
+      "mean_absolute": 0.0013797362443597944,
+      "status_changes": 265
+    }
+  },
+  {
+    "model": "v1",
+    "window_M": [
+      -8.0,
+      3.0
+    ],
+    "time_M": 910,
+    "width": 256,
+    "height": 144,
+    "camera": [
+      0.0,
+      11.0,
+      2.65
+    ],
+    "screen_half_width": 0.96,
+    "background_radius_M": 16.0,
+    "geometry": "dynamic ADM-SKS, no validated capture",
+    "transfer": "optically thin midpoint bolometric g^4 j d\u2113_e; partial foreground on unresolved rays",
+    "emission": "prescribed two tapered minis + shared disk; no fog/sky/absorption/merger flash",
+    "matter_table": "V1 frozen centers in both metrics; local metric determines velocity normalization",
+    "controls": {
+      "fog": "omitted by design",
+      "sky": "vacuum",
+      "absorption": false,
+      "synthetic_flash": false,
+      "mini_aspect": 0.089,
+      "common_aspect": 0.073,
+      "speed_coefficient": 0.72
+    },
+    "exposure": 4.0,
+    "display": "fixed 1-exp(-exposure*linear), sRGB; hatch on unresolved",
+    "frequency_shift": "bolometric-weighted camera / emitter; NaN if no gas contribution",
+    "opencl": {
+      "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "device_type": "gpu",
+      "precision": "fp64",
+      "driver": "616.56",
+      "derivative": "analytic",
+      "source_sha256": "fd87dfc9dd73e9dd6b4154b9db6433ae6ca0b5adc70fbebd6ec43e6854b0c6c1",
+      "kernel_s": 0.577709472,
+      "wall_s": 0.6080905999988317
+    },
+    "step_M": 0.25,
+    "budget_M": 80.0,
+    "status_legend": {
+      "0": "unresolved at budget",
+      "1": "finite background",
+      "4": "metric invalid",
+      "5": "time domain exceeded",
+      "6": "integration failed"
+    },
+    "counts": {
+      "0": 7747,
+      "1": 29117,
+      "4": 0,
+      "5": 0,
+      "6": 0
+    },
+    "rgb_mean": [
+      0.10509149208583132,
+      0.0188110181790749,
+      0.002284406972836294
+    ],
+    "component_means": [
+      2.7409335501005164e-06,
+      7.737736479058446e-06,
+      0.10508101341580228
+    ],
+    "max_norm_drift": 3.8001941480292345e-06,
+    "tail": {
+      "split_M": 40.0,
+      "checked_suffixes": 11559,
+      "finite_tail_bound_below_1e_6": 3865,
+      "max_sampled_bound": 6368.7536388380695,
+      "max_measured_added_light": 0.15705375758115717,
+      "unresolved": 7747,
+      "unresolved_with_foreground": 7399,
+      "final_ln_E_n_range": [
+        0.040091921399112274,
+        19.63042631857378
+      ],
+      "infinite_tail_bound": null,
+      "early_stops": 0,
+      "captured": 0
+    },
+    "model_difference": {
+      "type": "absolute difference of partial linear disk RGB, fixed exposure",
+      "mean_absolute": 0.002736125104840038,
+      "status_changes": 380
+    }
+  },
+  {
+    "model": "wide",
+    "window_M": [
+      -12.0,
+      3.0
+    ],
+    "time_M": 910,
+    "width": 256,
+    "height": 144,
+    "camera": [
+      0.0,
+      11.0,
+      2.65
+    ],
+    "screen_half_width": 0.96,
+    "background_radius_M": 16.0,
+    "geometry": "dynamic ADM-SKS, no validated capture",
+    "transfer": "optically thin midpoint bolometric g^4 j d\u2113_e; partial foreground on unresolved rays",
+    "emission": "prescribed two tapered minis + shared disk; no fog/sky/absorption/merger flash",
+    "matter_table": "V1 frozen centers in both metrics; local metric determines velocity normalization",
+    "controls": {
+      "fog": "omitted by design",
+      "sky": "vacuum",
+      "absorption": false,
+      "synthetic_flash": false,
+      "mini_aspect": 0.089,
+      "common_aspect": 0.073,
+      "speed_coefficient": 0.72
+    },
+    "exposure": 4.0,
+    "display": "fixed 1-exp(-exposure*linear), sRGB; hatch on unresolved",
+    "frequency_shift": "bolometric-weighted camera / emitter; NaN if no gas contribution",
+    "opencl": {
+      "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "device_type": "gpu",
+      "precision": "fp64",
+      "driver": "616.56",
+      "derivative": "analytic",
+      "source_sha256": "fd87dfc9dd73e9dd6b4154b9db6433ae6ca0b5adc70fbebd6ec43e6854b0c6c1",
+      "kernel_s": 0.5750301760000001,
+      "wall_s": 0.609005199999956
+    },
+    "step_M": 0.25,
+    "budget_M": 80.0,
+    "status_legend": {
+      "0": "unresolved at budget",
+      "1": "finite background",
+      "4": "metric invalid",
+      "5": "time domain exceeded",
+      "6": "integration failed"
+    },
+    "counts": {
+      "0": 7715,
+      "1": 29149,
+      "4": 0,
+      "5": 0,
+      "6": 0
+    },
+    "rgb_mean": [
+      0.10586765653623526,
+      0.01918289449203532,
+      0.0023619112633315766
+    ],
+    "component_means": [
+      2.745581902756202e-06,
+      2.341598835045721e-06,
+      0.10586256935549737
+    ],
+    "max_norm_drift": 4.113412580997178e-06,
+    "tail": {
+      "split_M": 40.0,
+      "checked_suffixes": 11364,
+      "finite_tail_bound_below_1e_6": 3841,
+      "max_sampled_bound": 4331.284245071951,
+      "max_measured_added_light": 0.17199725494593437,
+      "unresolved": 7715,
+      "unresolved_with_foreground": 7397,
+      "final_ln_E_n_range": [
+        -0.4040630899837226,
+        19.734502237433997
+      ],
+      "infinite_tail_bound": null,
+      "early_stops": 0,
+      "captured": 0
+    },
+    "model_difference": {
+      "type": "absolute difference of partial linear disk RGB, fixed exposure",
+      "mean_absolute": 0.002736125104840038,
+      "status_changes": 380
+    }
+  }
+]

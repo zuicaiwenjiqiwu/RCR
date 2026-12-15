@@ -1,0 +1,26 @@
+[
+  {
+    "model": "v1",
+    "screen": [
+      480,
+      270
+    ],
+    "relative_mean_red": -9.821745616966915e-05,
+    "image_code_diff_p99": 8.0,
+    "image_code_diff_max": 15,
+    "pixels_gt_8": 982,
+    "status_disagreements": 0
+  },
+  {
+    "model": "wide",
+    "screen": [
+      480,
+      270
+    ],
+    "relative_mean_red": -9.821745616966915e-05,
+    "image_code_diff_p99": 8.0,
+    "image_code_diff_max": 15,
+    "pixels_gt_8": 982,
+    "status_disagreements": 0
+  }
+]
