@@ -1,0 +1,1097 @@
+{
+  "n": 20,
+  "sample_sha256": "c598e92a519b372c1a6dfcf532b74bb36e0310a47ab366ffdd21603aaf8e377e",
+  "parent_dx": 0.42105263157894735,
+  "times": [
+    887.0,
+    886.75,
+    886.5,
+    886.25,
+    886.0,
+    885.75,
+    885.5,
+    885.25,
+    885.0,
+    884.75,
+    884.5,
+    884.25,
+    884.0,
+    883.75,
+    883.5,
+    883.25,
+    883.0
+  ],
+  "center": [
+    0.0,
+    0.42105263157894735,
+    0.0
+  ],
+  "tag_value": -0.5255474570383918,
+  "parent": [
+    [
+      1,
+      1,
+      true
+    ],
+    [
+      1,
+      1,
+      true
+    ],
+    [
+      1,
+      1,
+      true
+    ],
+    [
+      1,
+      1,
+      true
+    ],
+    [
+      1,
+      1,
+      true
+    ],
+    [
+      1,
+      1,
+      true
+    ],
+    [
+      1,
+      1,
+      true
+    ],
+    [
+      1,
+      1,
+      true
+    ],
+    [
+      2,
+      2,
+      true
+    ],
+    [
+      2,
+      2,
+      true
+    ],
+    [
+      2,
+      2,
+      true
+    ],
+    [
+      2,
+      2,
+      true
+    ],
+    [
+      2,
+      2,
+      true
+    ],
+    [
+      2,
+      2,
+      true
+    ],
+    [
+      2,
+      2,
+      true
+    ],
+    [
+      2,
+      2,
+      true
+    ],
+    [
+      2,
+      2,
+      true
+    ]
+  ],
+  "cases": [
+    {
+      "ratio": 2,
+      "half": 4,
+      "rows": [
+        {
+          "dx": 0.21052631578947367,
+          "steps": 6,
+          "peak_cfl": 0.6799999999999999,
+          "t": 886.75,
+          "interpolated": [
+            1,
+            1,
+            true
+          ],
+          "composite": [
+            1,
+            1,
+            true
+          ],
+          "changed_signs": 34,
+          "seam_max": 0.22261734085765247,
+          "axis_peak": -0.4642113763116139,
+          "refined_axis_peak": -0.4559393934537326
+        },
+        {
+          "dx": 0.21052631578947367,
+          "steps": 12,
+          "peak_cfl": 0.6799999999999999,
+          "t": 886.5,
+          "interpolated": [
+            1,
+            1,
+            true
+          ],
+          "composite": [
+            1,
+            1,
+            true
+          ],
+          "changed_signs": 88,
+          "seam_max": 0.327210771109257,
+          "axis_peak": -0.39865081482034026,
+          "refined_axis_peak": -0.39435718734819764
+        },
+        {
+          "dx": 0.21052631578947367,
+          "steps": 18,
+          "peak_cfl": 0.6799999999999999,
+          "t": 886.25,
+          "interpolated": [
+            1,
+            1,
+            true
+          ],
+          "composite": [
+            1,
+            1,
+            true
+          ],
+          "changed_signs": 130,
+          "seam_max": 0.41524532336407305,
+          "axis_peak": -0.32777169488905034,
+          "refined_axis_peak": -0.3409173586277493
+        },
+        {
+          "dx": 0.21052631578947367,
+          "steps": 24,
+          "peak_cfl": 0.6799999999999999,
+          "t": 886.0,
+          "interpolated": [
+            1,
+            1,
+            true
+          ],
+          "composite": [
+            1,
+            1,
+            true
+          ],
+          "changed_signs": 158,
+          "seam_max": 0.5370030692691667,
+          "axis_peak": -0.2513506898591612,
+          "refined_axis_peak": -0.2913044150959085
+        },
+        {
+          "dx": 0.21052631578947367,
+          "steps": 30,
+          "peak_cfl": 0.6799999999999999,
+          "t": 885.75,
+          "interpolated": [
+            1,
+            1,
+            true
+          ],
+          "composite": [
+            1,
+            1,
+            true
+          ],
+          "changed_signs": 170,
+          "seam_max": 0.6568711487331926,
+          "axis_peak": -0.1694781733280734,
+          "refined_axis_peak": -0.24079011543467932
+        },
+        {
+          "dx": 0.21052631578947367,
+          "steps": 36,
+          "peak_cfl": 0.6799999999999999,
+          "t": 885.5,
+          "interpolated": [
+            1,
+            1,
+            true
+          ],
+          "composite": [
+            1,
+            1,
+            true
+          ],
+          "changed_signs": 212,
+          "seam_max": 0.7620025848561327,
+          "axis_peak": -0.082130154799586,
+          "refined_axis_peak": -0.18735011239129226
+        },
+        {
+          "dx": 0.21052631578947367,
+          "steps": 42,
+          "peak_cfl": 0.6799999999999999,
+          "t": 885.25,
+          "interpolated": [
+            1,
+            1,
+            true
+          ],
+          "composite": [
+            1,
+            1,
+            true
+          ],
+          "changed_signs": 226,
+          "seam_max": 0.8976120140225108,
+          "axis_peak": 0.011849258230242885,
+          "refined_axis_peak": -0.13067241005382102
+        },
+        {
+          "dx": 0.21052631578947367,
+          "steps": 48,
+          "peak_cfl": 0.6799999999999999,
+          "t": 885.0,
+          "interpolated": [
+            1,
+            1,
+            true
+          ],
+          "composite": [
+            1,
+            1,
+            true
+          ],
+          "changed_signs": 246,
+          "seam_max": 1.1230114508075277,
+          "axis_peak": 0.11248068035505188,
+          "refined_axis_peak": -0.07116903030835617
+        },
+        {
+          "dx": 0.21052631578947367,
+          "steps": 54,
+          "peak_cfl": 0.6799999999999999,
+          "t": 884.75,
+          "interpolated": [
+            2,
+            2,
+            true
+          ],
+          "composite": [
+            1,
+            1,
+            true
+          ],
+          "changed_signs": 222,
+          "seam_max": 1.2167709790661245,
+          "axis_peak": 0.22025156613867897,
+          "refined_axis_peak": -0.008192542890790728
+        },
+        {
+          "dx": 0.21052631578947367,
+          "steps": 60,
+          "peak_cfl": 0.6799999999999999,
+          "t": 884.5,
+          "interpolated": [
+            2,
+            2,
+            true
+          ],
+          "composite": [
+            1,
+            1,
+            true
+          ],
+          "changed_signs": 190,
+          "seam_max": 1.2928807202538455,
+          "axis_peak": 0.33554793290414653,
+          "refined_axis_peak": 0.058682730066998486
+        },
+        {
+          "dx": 0.21052631578947367,
+          "steps": 66,
+          "peak_cfl": 0.6799999999999999,
+          "t": 884.25,
+          "interpolated": [
+            2,
+            2,
+            true
+          ],
+          "composite": [
+            2,
+            2,
+            true
+          ],
+          "changed_signs": 192,
+          "seam_max": 1.3228520917265287,
+          "axis_peak": 0.45836934187738904,
+          "refined_axis_peak": 0.1299612616858168
+        },
+        {
+          "dx": 0.21052631578947367,
+          "steps": 72,
+          "peak_cfl": 0.6799999999999999,
+          "t": 884.0,
+          "interpolated": [
+            2,
+            2,
+            true
+          ],
+          "composite": [
+            2,
+            2,
+            true
+          ],
+          "changed_signs": 164,
+          "seam_max": 1.3755603465987467,
+          "axis_peak": 0.5883105040702991,
+          "refined_axis_peak": 0.20644332859894862
+        },
+        {
+          "dx": 0.21052631578947367,
+          "steps": 78,
+          "peak_cfl": 0.6799999999999999,
+          "t": 883.75,
+          "interpolated": [
+            2,
+            2,
+            true
+          ],
+          "composite": [
+            2,
+            2,
+            true
+          ],
+          "changed_signs": 154,
+          "seam_max": 1.291144488284068,
+          "axis_peak": 0.7250258399854476,
+          "refined_axis_peak": 0.2895034142457019
+        },
+        {
+          "dx": 0.21052631578947367,
+          "steps": 84,
+          "peak_cfl": 0.6799999999999999,
+          "t": 883.5,
+          "interpolated": [
+            2,
+            2,
+            true
+          ],
+          "composite": [
+            2,
+            2,
+            true
+          ],
+          "changed_signs": 168,
+          "seam_max": 1.1926340629209151,
+          "axis_peak": 0.8680595985610788,
+          "refined_axis_peak": 0.3813339532174068
+        },
+        {
+          "dx": 0.21052631578947367,
+          "steps": 90,
+          "peak_cfl": 0.6799999999999999,
+          "t": 883.25,
+          "interpolated": [
+            2,
+            2,
+            true
+          ],
+          "composite": [
+            2,
+            2,
+            true
+          ],
+          "changed_signs": 134,
+          "seam_max": 1.2559519532466852,
+          "axis_peak": 1.0170785780387477,
+          "refined_axis_peak": 0.48193597948937544
+        },
+        {
+          "dx": 0.21052631578947367,
+          "steps": 96,
+          "peak_cfl": 0.6799999999999999,
+          "t": 883.0,
+          "interpolated": [
+            2,
+            2,
+            true
+          ],
+          "composite": [
+            2,
+            2,
+            true
+          ],
+          "changed_signs": 118,
+          "seam_max": 1.2597864400432992,
+          "axis_peak": 1.1718791816427139,
+          "refined_axis_peak": 0.591892038287208
+        }
+      ]
+    },
+    {
+      "ratio": 3,
+      "half": 4,
+      "rows": [
+        {
+          "dx": 0.14035087719298245,
+          "steps": 8,
+          "peak_cfl": 0.68,
+          "t": 886.75,
+          "interpolated": [
+            1,
+            1,
+            true
+          ],
+          "composite": [
+            1,
+            1,
+            true
+          ],
+          "changed_signs": 182,
+          "seam_max": 0.22981952311651843,
+          "axis_peak": -0.4642113763116139,
+          "refined_axis_peak": -0.45696508517649165
+        },
+        {
+          "dx": 0.14035087719298245,
+          "steps": 16,
+          "peak_cfl": 0.6800000000000002,
+          "t": 886.5,
+          "interpolated": [
+            1,
+            1,
+            true
+          ],
+          "composite": [
+            1,
+            1,
+            true
+          ],
+          "changed_signs": 372,
+          "seam_max": 0.43131198920727176,
+          "axis_peak": -0.39865081482034026,
+          "refined_axis_peak": -0.3987021959380986
+        },
+        {
+          "dx": 0.14035087719298245,
+          "steps": 24,
+          "peak_cfl": 0.6800000000000002,
+          "t": 886.25,
+          "interpolated": [
+            1,
+            1,
+            true
+          ],
+          "composite": [
+            1,
+            1,
+            true
+          ],
+          "changed_signs": 536,
+          "seam_max": 0.6556653625867033,
+          "axis_peak": -0.32777169488905034,
+          "refined_axis_peak": -0.34798100677667587
+        },
+        {
+          "dx": 0.14035087719298245,
+          "steps": 32,
+          "peak_cfl": 0.6800000000000002,
+          "t": 886.0,
+          "interpolated": [
+            1,
+            1,
+            true
+          ],
+          "composite": [
+            1,
+            1,
+            true
+          ],
+          "changed_signs": 672,
+          "seam_max": 0.8440508020771686,
+          "axis_peak": -0.2513506898591612,
+          "refined_axis_peak": -0.29737730137049906
+        },
+        {
+          "dx": 0.14035087719298245,
+          "steps": 40,
+          "peak_cfl": 0.6800000000000002,
+          "t": 885.75,
+          "interpolated": [
+            1,
+            1,
+            true
+          ],
+          "composite": [
+            1,
+            1,
+            true
+          ],
+          "changed_signs": 828,
+          "seam_max": 1.0190661134863972,
+          "axis_peak": -0.1694781733280734,
+          "refined_axis_peak": -0.24455612426197257
+        },
+        {
+          "dx": 0.14035087719298245,
+          "steps": 48,
+          "peak_cfl": 0.6800000000000002,
+          "t": 885.5,
+          "interpolated": [
+            1,
+            1,
+            true
+          ],
+          "composite": [
+            1,
+            1,
+            true
+          ],
+          "changed_signs": 902,
+          "seam_max": 1.1923214313912405,
+          "axis_peak": -0.082130154799586,
+          "refined_axis_peak": -0.18920034035200858
+        },
+        {
+          "dx": 0.14035087719298245,
+          "steps": 56,
+          "peak_cfl": 0.6800000000000002,
+          "t": 885.25,
+          "interpolated": [
+            1,
+            1,
+            true
+          ],
+          "composite": [
+            1,
+            1,
+            true
+          ],
+          "changed_signs": 1012,
+          "seam_max": 1.3464698815416207,
+          "axis_peak": 0.011849258230242885,
+          "refined_axis_peak": -0.1304938640456257
+        },
+        {
+          "dx": 0.14035087719298245,
+          "steps": 64,
+          "peak_cfl": 0.6800000000000002,
+          "t": 885.0,
+          "interpolated": [
+            1,
+            1,
+            true
+          ],
+          "composite": [
+            1,
+            1,
+            true
+          ],
+          "changed_signs": 1058,
+          "seam_max": 1.5071465315610526,
+          "axis_peak": 0.11248068035505188,
+          "refined_axis_peak": -0.0680680744824402
+        },
+        {
+          "dx": 0.14035087719298245,
+          "steps": 72,
+          "peak_cfl": 0.6800000000000002,
+          "t": 884.75,
+          "interpolated": [
+            2,
+            2,
+            true
+          ],
+          "composite": [
+            1,
+            1,
+            true
+          ],
+          "changed_signs": 1092,
+          "seam_max": 1.631724447928427,
+          "axis_peak": 0.22025156613867897,
+          "refined_axis_peak": -0.0018992968946948841
+        },
+        {
+          "dx": 0.14035087719298245,
+          "steps": 80,
+          "peak_cfl": 0.6800000000000002,
+          "t": 884.5,
+          "interpolated": [
+            2,
+            2,
+            true
+          ],
+          "composite": [
+            1,
+            1,
+            true
+          ],
+          "changed_signs": 1008,
+          "seam_max": 1.8395825647424378,
+          "axis_peak": 0.33554793290414653,
+          "refined_axis_peak": 0.06860299905047068
+        },
+        {
+          "dx": 0.14035087719298245,
+          "steps": 88,
+          "peak_cfl": 0.6800000000000002,
+          "t": 884.25,
+          "interpolated": [
+            2,
+            2,
+            true
+          ],
+          "composite": [
+            2,
+            1,
+            true
+          ],
+          "changed_signs": 908,
+          "seam_max": 1.9365212078515754,
+          "axis_peak": 0.45836934187738904,
+          "refined_axis_peak": 0.14418253191923208
+        },
+        {
+          "dx": 0.14035087719298245,
+          "steps": 96,
+          "peak_cfl": 0.6800000000000002,
+          "t": 884.0,
+          "interpolated": [
+            2,
+            2,
+            true
+          ],
+          "composite": [
+            2,
+            2,
+            true
+          ],
+          "changed_signs": 832,
+          "seam_max": 2.0252073422891357,
+          "axis_peak": 0.5883105040702991,
+          "refined_axis_peak": 0.22489989302727328
+        },
+        {
+          "dx": 0.14035087719298245,
+          "steps": 104,
+          "peak_cfl": 0.6800000000000002,
+          "t": 883.75,
+          "interpolated": [
+            2,
+            2,
+            true
+          ],
+          "composite": [
+            2,
+            2,
+            true
+          ],
+          "changed_signs": 754,
+          "seam_max": 2.0740066253349343,
+          "axis_peak": 0.7250258399854476,
+          "refined_axis_peak": 0.3111936945560384
+        },
+        {
+          "dx": 0.14035087719298245,
+          "steps": 112,
+          "peak_cfl": 0.6800000000000002,
+          "t": 883.5,
+          "interpolated": [
+            2,
+            2,
+            true
+          ],
+          "composite": [
+            2,
+            2,
+            true
+          ],
+          "changed_signs": 716,
+          "seam_max": 2.096113022978748,
+          "axis_peak": 0.8680595985610788,
+          "refined_axis_peak": 0.40473390422229344
+        },
+        {
+          "dx": 0.14035087719298245,
+          "steps": 120,
+          "peak_cfl": 0.6800000000000002,
+          "t": 883.25,
+          "interpolated": [
+            2,
+            2,
+            true
+          ],
+          "composite": [
+            2,
+            2,
+            true
+          ],
+          "changed_signs": 676,
+          "seam_max": 2.0555415396511605,
+          "axis_peak": 1.0170785780387477,
+          "refined_axis_peak": 0.506785423865019
+        },
+        {
+          "dx": 0.14035087719298245,
+          "steps": 128,
+          "peak_cfl": 0.6800000000000002,
+          "t": 883.0,
+          "interpolated": [
+            2,
+            2,
+            true
+          ],
+          "composite": [
+            2,
+            2,
+            true
+          ],
+          "changed_signs": 626,
+          "seam_max": 2.113559522366162,
+          "axis_peak": 1.1718791816427139,
+          "refined_axis_peak": 0.6176080624728411
+        }
+      ]
+    },
+    {
+      "ratio": 2,
+      "half": 5,
+      "rows": [
+        {
+          "dx": 0.21052631578947367,
+          "steps": 6,
+          "peak_cfl": 0.6799999999999999,
+          "t": 886.75,
+          "interpolated": [
+            1,
+            1,
+            true
+          ],
+          "composite": [
+            1,
+            1,
+            true
+          ],
+          "changed_signs": 50,
+          "seam_max": 0.19534081793696095,
+          "axis_peak": -0.4642113763116139,
+          "refined_axis_peak": -0.45593936215744685
+        },
+        {
+          "dx": 0.21052631578947367,
+          "steps": 12,
+          "peak_cfl": 0.6799999999999999,
+          "t": 886.5,
+          "interpolated": [
+            1,
+            1,
+            true
+          ],
+          "composite": [
+            1,
+            1,
+            true
+          ],
+          "changed_signs": 128,
+          "seam_max": 0.31506445889244983,
+          "axis_peak": -0.39865081482034026,
+          "refined_axis_peak": -0.3943552313560946
+        },
+        {
+          "dx": 0.21052631578947367,
+          "steps": 18,
+          "peak_cfl": 0.6799999999999999,
+          "t": 886.25,
+          "interpolated": [
+            1,
+            1,
+            true
+          ],
+          "composite": [
+            1,
+            1,
+            true
+          ],
+          "changed_signs": 166,
+          "seam_max": 0.5146968951857107,
+          "axis_peak": -0.32777169488905034,
+          "refined_axis_peak": -0.34091053981388936
+        },
+        {
+          "dx": 0.21052631578947367,
+          "steps": 24,
+          "peak_cfl": 0.6799999999999999,
+          "t": 886.0,
+          "interpolated": [
+            1,
+            1,
+            true
+          ],
+          "composite": [
+            1,
+            1,
+            true
+          ],
+          "changed_signs": 202,
+          "seam_max": 0.7589722103471259,
+          "axis_peak": -0.2513506898591612,
+          "refined_axis_peak": -0.29130653336455625
+        },
+        {
+          "dx": 0.21052631578947367,
+          "steps": 30,
+          "peak_cfl": 0.6799999999999999,
+          "t": 885.75,
+          "interpolated": [
+            1,
+            1,
+            true
+          ],
+          "composite": [
+            1,
+            1,
+            true
+          ],
+          "changed_signs": 220,
+          "seam_max": 0.9842104495856776,
+          "axis_peak": -0.1694781733280734,
+          "refined_axis_peak": -0.24082551213098988
+        },
+        {
+          "dx": 0.21052631578947367,
+          "steps": 36,
+          "peak_cfl": 0.6799999999999999,
+          "t": 885.5,
+          "interpolated": [
+            1,
+            1,
+            true
+          ],
+          "composite": [
+            1,
+            1,
+            true
+          ],
+          "changed_signs": 272,
+          "seam_max": 1.1734137590668654,
+          "axis_peak": -0.082130154799586,
+          "refined_axis_peak": -0.18744915094088502
+        },
+        {
+          "dx": 0.21052631578947367,
+          "steps": 42,
+          "peak_cfl": 0.6799999999999999,
+          "t": 885.25,
+          "interpolated": [
+            1,
+            1,
+            true
+          ],
+          "composite": [
+            1,
+            1,
+            true
+          ],
+          "changed_signs": 294,
+          "seam_max": 1.426826809722769,
+          "axis_peak": 0.011849258230242885,
+          "refined_axis_peak": -0.1309547591845206
+        },
+        {
+          "dx": 0.21052631578947367,
+          "steps": 48,
+          "peak_cfl": 0.6799999999999999,
+          "t": 885.0,
+          "interpolated": [
+            1,
+            1,
+            true
+          ],
+          "composite": [
+            1,
+            1,
+            true
+          ],
+          "changed_signs": 306,
+          "seam_max": 1.6219131477847228,
+          "axis_peak": 0.11248068035505188,
+          "refined_axis_peak": -0.07176423660884301
+        },
+        {
+          "dx": 0.21052631578947367,
+          "steps": 54,
+          "peak_cfl": 0.6799999999999999,
+          "t": 884.75,
+          "interpolated": [
+            2,
+            2,
+            true
+          ],
+          "composite": [
+            1,
+            1,
+            true
+          ],
+          "changed_signs": 298,
+          "seam_max": 1.7426958795590122,
+          "axis_peak": 0.22025156613867897,
+          "refined_axis_peak": -0.008962227349795278
+        },
+        {
+          "dx": 0.21052631578947367,
+          "steps": 60,
+          "peak_cfl": 0.6799999999999999,
+          "t": 884.5,
+          "interpolated": [
+            2,
+            2,
+            true
+          ],
+          "composite": [
+            1,
+            1,
+            true
+          ],
+          "changed_signs": 264,
+          "seam_max": 1.8464566870539212,
+          "axis_peak": 0.33554793290414653,
+          "refined_axis_peak": 0.05807030756367332
+        },
+        {
+          "dx": 0.21052631578947367,
+          "steps": 66,
+          "peak_cfl": 0.6799999999999999,
+          "t": 884.25,
+          "interpolated": [
+            2,
+            2,
+            true
+          ],
+          "composite": [
+            2,
+            2,
+            true
+          ],
+          "changed_signs": 272,
+          "seam_max": 1.9512930065833567,
+          "axis_peak": 0.45836934187738904,
+          "refined_axis_peak": 0.1296596153043416
+        },
+        {
+          "dx": 0.21052631578947367,
+          "steps": 72,
+          "peak_cfl": 0.6799999999999999,
+          "t": 884.0,
+          "interpolated": [
+            2,
+            2,
+            true
+          ],
+          "composite": [
+            2,
+            2,
+            true
+          ],
+          "changed_signs": 244,
+          "seam_max": 2.0903909111956978,
+          "axis_peak": 0.5883105040702991,
+          "refined_axis_peak": 0.20657363402900716
+        },
+        {
+          "dx": 0.21052631578947367,
+          "steps": 78,
+          "peak_cfl": 0.6799999999999999,
+          "t": 883.75,
+          "interpolated": [
+            2,
+            2,
+            true
+          ],
+          "composite": [
+            2,
+            2,
+            true
+          ],
+          "changed_signs": 242,
+          "seam_max": 2.1767970676707797,
+          "axis_peak": 0.7250258399854476,
+          "refined_axis_peak": 0.2901522868677356
+        },
+        {
+          "dx": 0.21052631578947367,
+          "steps": 84,
+          "peak_cfl": 0.6799999999999999,
+          "t": 883.5,
+          "interpolated": [
+            2,
+            2,
+            true
+          ],
+          "composite": [
+            2,
+            2,
+            true
+          ],
+          "changed_signs": 252,
+          "seam_max": 2.2311845082487967,
+          "axis_peak": 0.8680595985610788,
+          "refined_axis_peak": 0.38235622682884834
+        },
+        {
+          "dx": 0.21052631578947367,
+          "steps": 90,
+          "peak_cfl": 0.6799999999999999,
+          "t": 883.25,
+          "interpolated": [
+            2,
+            2,
+            true
+          ],
+          "composite": [
+            2,
+            2,
+            true
+          ],
+          "changed_signs": 234,
+          "seam_max": 2.279150155694839,
+          "axis_peak": 1.0170785780387477,
+          "refined_axis_peak": 0.48330023465240324
+        },
+        {
+          "dx": 0.21052631578947367,
+          "steps": 96,
+          "peak_cfl": 0.6799999999999999,
+          "t": 883.0,
+          "interpolated": [
+            2,
+            2,
+            true
+          ],
+          "composite": [
+            2,
+            2,
+            true
+          ],
+          "changed_signs": 236,
+          "seam_max": 2.3337426845971874,
+          "axis_peak": 1.1718791816427139,
+          "refined_axis_peak": 0.5935408480471541
+        }
+      ]
+    }
+  ]
+}
