@@ -1,0 +1,614 @@
+[
+  {
+    "time_M": 450.0,
+    "width": 1920,
+    "height": 1080,
+    "step_M": 0.125,
+    "budget_M": 80.0,
+    "aa": true,
+    "quality": "film",
+    "refined_pixels": 102531,
+    "total_rays": 2483724,
+    "unresolved_centers": 349525,
+    "mixed_pixels": 2789,
+    "center_to_aa_max_channel_code_change_selected_p99": 45.0,
+    "all_pixel_mean_linear_rgb": [
+      0.016714115118282677,
+      0.004068060371722327,
+      0.0025196716716249195
+    ],
+    "wall_s": 158.9369652000023,
+    "kernel_s": 155.247089536,
+    "calls": [
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 107.39782576,
+          "wall_s": 108.39569600000323
+        },
+        "rays": 2073600,
+        "unresolved": 349525
+      },
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 11.768964928,
+          "wall_s": 11.912112300000445
+        },
+        "rays": 102531,
+        "unresolved": 3064
+      },
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 12.124686752,
+          "wall_s": 12.26023350000105
+        },
+        "rays": 102531,
+        "unresolved": 3033
+      },
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 11.623378496,
+          "wall_s": 11.763497500000085
+        },
+        "rays": 102531,
+        "unresolved": 3018
+      },
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 12.3322336,
+          "wall_s": 12.468926900000952
+        },
+        "rays": 102531,
+        "unresolved": 3037
+      }
+    ],
+    "model": "wide",
+    "mig": null,
+    "trial": 0,
+    "pixel_and_mask_sha256": "a63e6f1407557ed8f9703314f1186fe8ea9bf67f71fa91caf716ff7d745895da"
+  },
+  {
+    "time_M": 800.0,
+    "width": 1920,
+    "height": 1080,
+    "step_M": 0.125,
+    "budget_M": 80.0,
+    "aa": true,
+    "quality": "film",
+    "refined_pixels": 108799,
+    "total_rays": 2508796,
+    "unresolved_centers": 374535,
+    "mixed_pixels": 3381,
+    "center_to_aa_max_channel_code_change_selected_p99": 51.0,
+    "all_pixel_mean_linear_rgb": [
+      0.050385947532792894,
+      0.014012870628045572,
+      0.004279182821635707
+    ],
+    "wall_s": 230.79616939999687,
+    "kernel_s": 227.66643651200002,
+    "calls": [
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 176.003866624,
+          "wall_s": 177.4513479999987
+        },
+        "rays": 2073600,
+        "unresolved": 374535
+      },
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 12.978119520000002,
+          "wall_s": 13.050192000002426
+        },
+        "rays": 108799,
+        "unresolved": 3951
+      },
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 13.047089152000002,
+          "wall_s": 13.12587799999892
+        },
+        "rays": 108799,
+        "unresolved": 3964
+      },
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 13.074950048000002,
+          "wall_s": 13.146735699996498
+        },
+        "rays": 108799,
+        "unresolved": 3978
+      },
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 12.562411168,
+          "wall_s": 12.635513599998376
+        },
+        "rays": 108799,
+        "unresolved": 3973
+      }
+    ],
+    "model": "wide",
+    "mig": null,
+    "trial": 0,
+    "pixel_and_mask_sha256": "e5e606420fac0409c6c33e194ed2531f60e74f580527c2c1c2ce89efd76148c0"
+  },
+  {
+    "time_M": 875.0,
+    "width": 1920,
+    "height": 1080,
+    "step_M": 0.125,
+    "budget_M": 80.0,
+    "aa": true,
+    "quality": "film",
+    "refined_pixels": 157881,
+    "total_rays": 2705124,
+    "unresolved_centers": 685540,
+    "mixed_pixels": 6953,
+    "center_to_aa_max_channel_code_change_selected_p99": 52.0,
+    "all_pixel_mean_linear_rgb": [
+      0.036105187839645954,
+      0.0096486581716253,
+      0.0030922932285784924
+    ],
+    "wall_s": 294.22240789999705,
+    "kernel_s": 291.648334528,
+    "calls": [
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 210.20271545600002,
+          "wall_s": 210.83568039999955
+        },
+        "rays": 2073600,
+        "unresolved": 685540
+      },
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 17.4549568,
+          "wall_s": 17.56002879999869
+        },
+        "rays": 157881,
+        "unresolved": 8000
+      },
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 20.67456784,
+          "wall_s": 20.771684899998945
+        },
+        "rays": 157881,
+        "unresolved": 8090
+      },
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 22.277509696000003,
+          "wall_s": 22.371616800002812
+        },
+        "rays": 157881,
+        "unresolved": 7998
+      },
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 21.038584736,
+          "wall_s": 21.134435299998586
+        },
+        "rays": 157881,
+        "unresolved": 8039
+      }
+    ],
+    "model": "wide",
+    "mig": null,
+    "trial": 0,
+    "pixel_and_mask_sha256": "9f3030a12fcf8531eaf3fc675d1d1e5c2361204280ea0004b14438c9a8425ff2"
+  },
+  {
+    "time_M": 895.0,
+    "width": 1920,
+    "height": 1080,
+    "step_M": 0.125,
+    "budget_M": 80.0,
+    "aa": true,
+    "quality": "film",
+    "refined_pixels": 132741,
+    "total_rays": 2604564,
+    "unresolved_centers": 702458,
+    "mixed_pixels": 6693,
+    "center_to_aa_max_channel_code_change_selected_p99": 72.0,
+    "all_pixel_mean_linear_rgb": [
+      0.03135673522640489,
+      0.0082582470469358,
+      0.002707530646826875
+    ],
+    "wall_s": 309.1979780999973,
+    "kernel_s": 306.672846208,
+    "calls": [
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 223.52591056,
+          "wall_s": 224.23717390000093
+        },
+        "rays": 2073600,
+        "unresolved": 702458
+      },
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 21.071153184,
+          "wall_s": 21.154078199997457
+        },
+        "rays": 132741,
+        "unresolved": 8517
+      },
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 21.083044768,
+          "wall_s": 21.16690500000186
+        },
+        "rays": 132741,
+        "unresolved": 8599
+      },
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 20.910309504,
+          "wall_s": 20.996149099999457
+        },
+        "rays": 132741,
+        "unresolved": 8598
+      },
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 20.082428192000002,
+          "wall_s": 20.165547900000092
+        },
+        "rays": 132741,
+        "unresolved": 8584
+      }
+    ],
+    "model": "wide",
+    "mig": null,
+    "trial": 0,
+    "pixel_and_mask_sha256": "afffe0564e2c1c36d4256ca0856caa0b7ce9ca5a9b5bf6b6d5e9e9f7cb358b70"
+  },
+  {
+    "time_M": 898.0,
+    "width": 1920,
+    "height": 1080,
+    "step_M": 0.125,
+    "budget_M": 80.0,
+    "aa": true,
+    "quality": "film",
+    "refined_pixels": 131450,
+    "total_rays": 2599400,
+    "unresolved_centers": 667216,
+    "mixed_pixels": 7357,
+    "center_to_aa_max_channel_code_change_selected_p99": 75.0,
+    "all_pixel_mean_linear_rgb": [
+      0.030141789500886473,
+      0.007971744893536671,
+      0.0027360890675611994
+    ],
+    "wall_s": 140.90216769999824,
+    "kernel_s": 138.496048032,
+    "calls": [
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 103.31421612800001,
+          "wall_s": 103.89556230000017
+        },
+        "rays": 2073600,
+        "unresolved": 667216
+      },
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 8.809970144000001,
+          "wall_s": 8.888853200001904
+        },
+        "rays": 131450,
+        "unresolved": 9660
+      },
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 8.758184096,
+          "wall_s": 8.848846500000946
+        },
+        "rays": 131450,
+        "unresolved": 9711
+      },
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 8.829130304000001,
+          "wall_s": 8.908921300000657
+        },
+        "rays": 131450,
+        "unresolved": 9654
+      },
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 8.784547360000001,
+          "wall_s": 8.863119099998585
+        },
+        "rays": 131450,
+        "unresolved": 9658
+      }
+    ],
+    "model": "wide",
+    "mig": null,
+    "trial": 0,
+    "pixel_and_mask_sha256": "055b428d49d5c87aeea009a510ca2485392d27edf64a58808c8af9424cf45c7c"
+  },
+  {
+    "time_M": 910.0,
+    "width": 1920,
+    "height": 1080,
+    "step_M": 0.125,
+    "budget_M": 80.0,
+    "aa": true,
+    "quality": "film",
+    "refined_pixels": 105684,
+    "total_rays": 2496336,
+    "unresolved_centers": 818251,
+    "mixed_pixels": 8062,
+    "center_to_aa_max_channel_code_change_selected_p99": 65.0,
+    "all_pixel_mean_linear_rgb": [
+      0.02221108849381711,
+      0.005761608350478071,
+      0.002316385135392067
+    ],
+    "wall_s": 143.59814469999765,
+    "kernel_s": 141.32041104,
+    "calls": [
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 110.263559904,
+          "wall_s": 110.85529079999833
+        },
+        "rays": 2073600,
+        "unresolved": 818251
+      },
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 7.772332064,
+          "wall_s": 7.842052700001659
+        },
+        "rays": 105684,
+        "unresolved": 8803
+      },
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 7.768701408,
+          "wall_s": 7.835383699999511
+        },
+        "rays": 105684,
+        "unresolved": 8801
+      },
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 7.7496312640000005,
+          "wall_s": 7.815933899997617
+        },
+        "rays": 105684,
+        "unresolved": 8815
+      },
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 7.7661864000000005,
+          "wall_s": 7.830473300000449
+        },
+        "rays": 105684,
+        "unresolved": 8777
+      }
+    ],
+    "model": "wide",
+    "mig": null,
+    "trial": 0,
+    "pixel_and_mask_sha256": "cb5ba3fc86688794a5be4cd2276dff7dc43b6331bd0bc5aee12324cf20404c6c"
+  }
+]
