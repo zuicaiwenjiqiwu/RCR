@@ -16,7 +16,8 @@ class EventTopologyTest(unittest.TestCase):
         new[3,2] = 1
         faces=np.array([[0,1,2]])
         found,stat=contacts(old,new,faces,mesh_edges(faces))
-        self.assertEqual(found,[(.5,3,0)])
+        self.assertEqual([(v,f) for _,v,f in found], [(3,0)])
+        self.assertAlmostEqual(found[0][0], .5, delta=1.e-12)
         self.assertFalse(stat["cap_hit"])
         # Plane crossing outside the triangle is not contact.
         old[3,1]=new[3,1]=2.
