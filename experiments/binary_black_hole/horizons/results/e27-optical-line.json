@@ -1,0 +1,344 @@
+{
+  "schema": "rcr.bbh.e25-e27/1",
+  "t_common": 898.711912089024,
+  "sample_sha256": "c598e92a519b372c1a6dfcf532b74bb36e0310a47ab366ffdd21603aaf8e377e",
+  "parameters": {
+    "adm-v1": null,
+    "early": {
+      "mass": {
+        "start": -12.0,
+        "end": 3.0,
+        "shape": "quintic"
+      },
+      "spin": {
+        "start": -12.0,
+        "end": 3.0,
+        "shape": "quintic"
+      },
+      "center": {
+        "start": -12.0,
+        "end": 3.0,
+        "shape": "quintic"
+      },
+      "boost": {
+        "start": -12.0,
+        "end": 3.0,
+        "shape": "quintic"
+      },
+      "boost_rule": "independent"
+    },
+    "staggered": {
+      "mass": {
+        "start": -8.0,
+        "end": 3.0,
+        "shape": "septic"
+      },
+      "spin": {
+        "start": -8.0,
+        "end": 1.0,
+        "shape": "septic"
+      },
+      "center": {
+        "start": -12.0,
+        "end": 3.0,
+        "shape": "septic"
+      },
+      "boost": {
+        "start": -12.0,
+        "end": 3.0,
+        "shape": "septic"
+      },
+      "boost_rule": "independent"
+    },
+    "staggered-kinematic": {
+      "mass": {
+        "start": -8.0,
+        "end": 3.0,
+        "shape": "septic"
+      },
+      "spin": {
+        "start": -8.0,
+        "end": 1.0,
+        "shape": "septic"
+      },
+      "center": {
+        "start": -12.0,
+        "end": 3.0,
+        "shape": "septic"
+      },
+      "boost": {
+        "start": -12.0,
+        "end": 3.0,
+        "shape": "septic"
+      },
+      "boost_rule": "center_derivative"
+    }
+  },
+  "quick": false,
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "optical": [
+    {
+      "t": 895.0,
+      "n": 48,
+      "duration": 52.0,
+      "step": 0.14,
+      "models": {
+        "adm-v1": {
+          "counts": {
+            "CAUSAL_BOUNDARY_UNCERTAIN": 30,
+            "ESCAPED": 18,
+            "EMISSION_HIT": 0,
+            "CAPTURED_VALIDATED": 0,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN_EXCEEDED": 0,
+            "INTEGRATION_FAILED": 0
+          },
+          "max_null_escaped": 4.02133439734545e-06
+        },
+        "early": {
+          "counts": {
+            "CAUSAL_BOUNDARY_UNCERTAIN": 30,
+            "ESCAPED": 18,
+            "EMISSION_HIT": 0,
+            "CAPTURED_VALIDATED": 0,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN_EXCEEDED": 0,
+            "INTEGRATION_FAILED": 0
+          },
+          "max_null_escaped": 3.1629177693548515e-06
+        },
+        "staggered": {
+          "counts": {
+            "CAUSAL_BOUNDARY_UNCERTAIN": 30,
+            "ESCAPED": 18,
+            "EMISSION_HIT": 0,
+            "CAPTURED_VALIDATED": 0,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN_EXCEEDED": 0,
+            "INTEGRATION_FAILED": 0
+          },
+          "max_null_escaped": 3.84394095158761e-06
+        },
+        "staggered-kinematic": {
+          "counts": {
+            "CAUSAL_BOUNDARY_UNCERTAIN": 28,
+            "ESCAPED": 20,
+            "EMISSION_HIT": 0,
+            "CAPTURED_VALIDATED": 0,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN_EXCEEDED": 0,
+            "INTEGRATION_FAILED": 0
+          },
+          "max_null_escaped": 1.8790745205752066e-06
+        }
+      },
+      "paired_vs_v1": {
+        "adm-v1": {
+          "status_mismatch": 0,
+          "common_finite_background": 18,
+          "sphere_xyz_rms_M": 0.0,
+          "travel_rms_M": 0.0,
+          "frequency_rms": 0.0
+        },
+        "early": {
+          "status_mismatch": 0,
+          "common_finite_background": 18,
+          "sphere_xyz_rms_M": 0.16774484326505676,
+          "travel_rms_M": 0.16719292573878716,
+          "frequency_rms": 0.011875626920538585
+        },
+        "staggered": {
+          "status_mismatch": 0,
+          "common_finite_background": 18,
+          "sphere_xyz_rms_M": 0.11134603801075982,
+          "travel_rms_M": 0.08592977296533642,
+          "frequency_rms": 0.0022699381711813304
+        },
+        "staggered-kinematic": {
+          "status_mismatch": 2,
+          "common_finite_background": 18,
+          "sphere_xyz_rms_M": 0.815012438643623,
+          "travel_rms_M": 0.7502155747435365,
+          "frequency_rms": 0.0033828479381365077
+        }
+      }
+    },
+    {
+      "t": 898.0,
+      "n": 48,
+      "duration": 52.0,
+      "step": 0.14,
+      "models": {
+        "adm-v1": {
+          "counts": {
+            "CAUSAL_BOUNDARY_UNCERTAIN": 29,
+            "ESCAPED": 19,
+            "EMISSION_HIT": 0,
+            "CAPTURED_VALIDATED": 0,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN_EXCEEDED": 0,
+            "INTEGRATION_FAILED": 0
+          },
+          "max_null_escaped": 4.4126843750487305e-06
+        },
+        "early": {
+          "counts": {
+            "CAUSAL_BOUNDARY_UNCERTAIN": 29,
+            "ESCAPED": 19,
+            "EMISSION_HIT": 0,
+            "CAPTURED_VALIDATED": 0,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN_EXCEEDED": 0,
+            "INTEGRATION_FAILED": 0
+          },
+          "max_null_escaped": 4.381318246937309e-06
+        },
+        "staggered": {
+          "counts": {
+            "CAUSAL_BOUNDARY_UNCERTAIN": 29,
+            "ESCAPED": 19,
+            "EMISSION_HIT": 0,
+            "CAPTURED_VALIDATED": 0,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN_EXCEEDED": 0,
+            "INTEGRATION_FAILED": 0
+          },
+          "max_null_escaped": 4.044873466794526e-06
+        },
+        "staggered-kinematic": {
+          "counts": {
+            "CAUSAL_BOUNDARY_UNCERTAIN": 31,
+            "ESCAPED": 17,
+            "EMISSION_HIT": 0,
+            "CAPTURED_VALIDATED": 0,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN_EXCEEDED": 0,
+            "INTEGRATION_FAILED": 0
+          },
+          "max_null_escaped": 4.115927397526589e-06
+        }
+      },
+      "paired_vs_v1": {
+        "adm-v1": {
+          "status_mismatch": 0,
+          "common_finite_background": 19,
+          "sphere_xyz_rms_M": 0.0,
+          "travel_rms_M": 0.0,
+          "frequency_rms": 0.0
+        },
+        "early": {
+          "status_mismatch": 0,
+          "common_finite_background": 19,
+          "sphere_xyz_rms_M": 0.6540539516535087,
+          "travel_rms_M": 0.6133284788599885,
+          "frequency_rms": 0.021020283524272727
+        },
+        "staggered": {
+          "status_mismatch": 0,
+          "common_finite_background": 19,
+          "sphere_xyz_rms_M": 1.3337228344966254,
+          "travel_rms_M": 0.6347027364856292,
+          "frequency_rms": 0.029779041527379712
+        },
+        "staggered-kinematic": {
+          "status_mismatch": 2,
+          "common_finite_background": 17,
+          "sphere_xyz_rms_M": 1.086573386660757,
+          "travel_rms_M": 0.89461675111775,
+          "frequency_rms": 0.011923323772155214
+        }
+      }
+    },
+    {
+      "t": 900.0,
+      "n": 48,
+      "duration": 52.0,
+      "step": 0.14,
+      "models": {
+        "adm-v1": {
+          "counts": {
+            "CAUSAL_BOUNDARY_UNCERTAIN": 31,
+            "ESCAPED": 17,
+            "EMISSION_HIT": 0,
+            "CAPTURED_VALIDATED": 0,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN_EXCEEDED": 0,
+            "INTEGRATION_FAILED": 0
+          },
+          "max_null_escaped": 4.079656741214867e-06
+        },
+        "early": {
+          "counts": {
+            "CAUSAL_BOUNDARY_UNCERTAIN": 30,
+            "ESCAPED": 18,
+            "EMISSION_HIT": 0,
+            "CAPTURED_VALIDATED": 0,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN_EXCEEDED": 0,
+            "INTEGRATION_FAILED": 0
+          },
+          "max_null_escaped": 8.389343971383918e-06
+        },
+        "staggered": {
+          "counts": {
+            "CAUSAL_BOUNDARY_UNCERTAIN": 31,
+            "ESCAPED": 17,
+            "EMISSION_HIT": 0,
+            "CAPTURED_VALIDATED": 0,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN_EXCEEDED": 0,
+            "INTEGRATION_FAILED": 0
+          },
+          "max_null_escaped": 4.057818749587538e-06
+        },
+        "staggered-kinematic": {
+          "counts": {
+            "CAUSAL_BOUNDARY_UNCERTAIN": 31,
+            "ESCAPED": 17,
+            "EMISSION_HIT": 0,
+            "CAPTURED_VALIDATED": 0,
+            "METRIC_INVALID": 0,
+            "TIME_DOMAIN_EXCEEDED": 0,
+            "INTEGRATION_FAILED": 0
+          },
+          "max_null_escaped": 3.4124040686094805e-06
+        }
+      },
+      "paired_vs_v1": {
+        "adm-v1": {
+          "status_mismatch": 0,
+          "common_finite_background": 17,
+          "sphere_xyz_rms_M": 0.0,
+          "travel_rms_M": 0.0,
+          "frequency_rms": 0.0
+        },
+        "early": {
+          "status_mismatch": 1,
+          "common_finite_background": 17,
+          "sphere_xyz_rms_M": 1.5116134363889058,
+          "travel_rms_M": 1.3515099153742671,
+          "frequency_rms": 0.013938511575523367
+        },
+        "staggered": {
+          "status_mismatch": 0,
+          "common_finite_background": 17,
+          "sphere_xyz_rms_M": 0.6500142462611469,
+          "travel_rms_M": 0.5778354784971289,
+          "frequency_rms": 0.006491282699736955
+        },
+        "staggered-kinematic": {
+          "status_mismatch": 2,
+          "common_finite_background": 16,
+          "sphere_xyz_rms_M": 1.2150595789777496,
+          "travel_rms_M": 1.0082231804918607,
+          "frequency_rms": 0.020581554768001328
+        }
+      }
+    }
+  ],
+  "seconds": {
+    "optical": 32.569252506999874
+  }
+}
