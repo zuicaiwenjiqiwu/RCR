@@ -1,0 +1,33 @@
+{
+  "frozen": {
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 676,
+      "ESCAPED": 348,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "max_null_escaped": 4.3938534536105354e-06
+  },
+  "wide": {
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 661,
+      "ESCAPED": 363,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "max_null_escaped": 4.453297143556966e-06
+  },
+  "difference": {
+    "status_mismatch": 19,
+    "common_finite_background": 346,
+    "sphere_xyz_rms_M": 0.14517183836411776,
+    "travel_rms_M": 0.20254409182731556,
+    "frequency_rms": 0.005554974322825798
+  }
+}

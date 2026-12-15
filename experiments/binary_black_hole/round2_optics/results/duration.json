@@ -1,0 +1,206 @@
+{
+  "895.0_frozen": {
+    "short_28": {
+      "counts": {
+        "CAUSAL_BOUNDARY_UNCERTAIN": 60,
+        "ESCAPED": 4,
+        "EMISSION_HIT": 0,
+        "CAPTURED_VALIDATED": 0,
+        "METRIC_INVALID": 0,
+        "TIME_DOMAIN_EXCEEDED": 0,
+        "INTEGRATION_FAILED": 0
+      },
+      "max_null_escaped": 3.9789636326167625e-06
+    },
+    "long_52": {
+      "counts": {
+        "CAUSAL_BOUNDARY_UNCERTAIN": 39,
+        "ESCAPED": 25,
+        "EMISSION_HIT": 0,
+        "CAPTURED_VALIDATED": 0,
+        "METRIC_INVALID": 0,
+        "TIME_DOMAIN_EXCEEDED": 0,
+        "INTEGRATION_FAILED": 0
+      },
+      "max_null_escaped": 3.5110446078968068e-06
+    },
+    "difference": {
+      "status_mismatch": 21,
+      "common_finite_background": 4,
+      "sphere_xyz_rms_M": 2.6749971351262766e-06,
+      "travel_rms_M": 1.5574664398048914e-06,
+      "frequency_rms": 1.0901389675875562e-07
+    },
+    "additional_escapes": 21
+  },
+  "895.0_wide": {
+    "short_28": {
+      "counts": {
+        "CAUSAL_BOUNDARY_UNCERTAIN": 60,
+        "ESCAPED": 4,
+        "EMISSION_HIT": 0,
+        "CAPTURED_VALIDATED": 0,
+        "METRIC_INVALID": 0,
+        "TIME_DOMAIN_EXCEEDED": 0,
+        "INTEGRATION_FAILED": 0
+      },
+      "max_null_escaped": 1.8278692789710344e-06
+    },
+    "long_52": {
+      "counts": {
+        "CAUSAL_BOUNDARY_UNCERTAIN": 38,
+        "ESCAPED": 26,
+        "EMISSION_HIT": 0,
+        "CAPTURED_VALIDATED": 0,
+        "METRIC_INVALID": 0,
+        "TIME_DOMAIN_EXCEEDED": 0,
+        "INTEGRATION_FAILED": 0
+      },
+      "max_null_escaped": 4.121817120614534e-06
+    },
+    "difference": {
+      "status_mismatch": 22,
+      "common_finite_background": 4,
+      "sphere_xyz_rms_M": 2.864228094977942e-06,
+      "travel_rms_M": 1.6575840417556106e-06,
+      "frequency_rms": 2.6837778486626486e-07
+    },
+    "additional_escapes": 22
+  },
+  "898.0_frozen": {
+    "short_28": {
+      "counts": {
+        "CAUSAL_BOUNDARY_UNCERTAIN": 60,
+        "ESCAPED": 4,
+        "EMISSION_HIT": 0,
+        "CAPTURED_VALIDATED": 0,
+        "METRIC_INVALID": 0,
+        "TIME_DOMAIN_EXCEEDED": 0,
+        "INTEGRATION_FAILED": 0
+      },
+      "max_null_escaped": 3.549299290564409e-06
+    },
+    "long_52": {
+      "counts": {
+        "CAUSAL_BOUNDARY_UNCERTAIN": 39,
+        "ESCAPED": 25,
+        "EMISSION_HIT": 0,
+        "CAPTURED_VALIDATED": 0,
+        "METRIC_INVALID": 0,
+        "TIME_DOMAIN_EXCEEDED": 0,
+        "INTEGRATION_FAILED": 0
+      },
+      "max_null_escaped": 4.248025764846292e-06
+    },
+    "difference": {
+      "status_mismatch": 21,
+      "common_finite_background": 4,
+      "sphere_xyz_rms_M": 4.3484787997342275e-06,
+      "travel_rms_M": 2.4189661811951196e-06,
+      "frequency_rms": 2.6489588237339334e-07
+    },
+    "additional_escapes": 21
+  },
+  "898.0_wide": {
+    "short_28": {
+      "counts": {
+        "CAUSAL_BOUNDARY_UNCERTAIN": 60,
+        "ESCAPED": 4,
+        "EMISSION_HIT": 0,
+        "CAPTURED_VALIDATED": 0,
+        "METRIC_INVALID": 0,
+        "TIME_DOMAIN_EXCEEDED": 0,
+        "INTEGRATION_FAILED": 0
+      },
+      "max_null_escaped": 3.755884981740379e-06
+    },
+    "long_52": {
+      "counts": {
+        "CAUSAL_BOUNDARY_UNCERTAIN": 39,
+        "ESCAPED": 25,
+        "EMISSION_HIT": 0,
+        "CAPTURED_VALIDATED": 0,
+        "METRIC_INVALID": 0,
+        "TIME_DOMAIN_EXCEEDED": 0,
+        "INTEGRATION_FAILED": 0
+      },
+      "max_null_escaped": 4.435799426211059e-06
+    },
+    "difference": {
+      "status_mismatch": 21,
+      "common_finite_background": 4,
+      "sphere_xyz_rms_M": 3.2138216921909055e-06,
+      "travel_rms_M": 1.9086370017822333e-06,
+      "frequency_rms": 1.2146799255020252e-07
+    },
+    "additional_escapes": 21
+  },
+  "900.0_frozen": {
+    "short_28": {
+      "counts": {
+        "CAUSAL_BOUNDARY_UNCERTAIN": 59,
+        "ESCAPED": 5,
+        "EMISSION_HIT": 0,
+        "CAPTURED_VALIDATED": 0,
+        "METRIC_INVALID": 0,
+        "TIME_DOMAIN_EXCEEDED": 0,
+        "INTEGRATION_FAILED": 0
+      },
+      "max_null_escaped": 3.887186169872355e-06
+    },
+    "long_52": {
+      "counts": {
+        "CAUSAL_BOUNDARY_UNCERTAIN": 41,
+        "ESCAPED": 23,
+        "EMISSION_HIT": 0,
+        "CAPTURED_VALIDATED": 0,
+        "METRIC_INVALID": 0,
+        "TIME_DOMAIN_EXCEEDED": 0,
+        "INTEGRATION_FAILED": 0
+      },
+      "max_null_escaped": 3.836017772265226e-06
+    },
+    "difference": {
+      "status_mismatch": 18,
+      "common_finite_background": 5,
+      "sphere_xyz_rms_M": 2.3454713586013857e-06,
+      "travel_rms_M": 1.302659316143735e-06,
+      "frequency_rms": 9.972343115429098e-08
+    },
+    "additional_escapes": 18
+  },
+  "900.0_wide": {
+    "short_28": {
+      "counts": {
+        "CAUSAL_BOUNDARY_UNCERTAIN": 59,
+        "ESCAPED": 5,
+        "EMISSION_HIT": 0,
+        "CAPTURED_VALIDATED": 0,
+        "METRIC_INVALID": 0,
+        "TIME_DOMAIN_EXCEEDED": 0,
+        "INTEGRATION_FAILED": 0
+      },
+      "max_null_escaped": 1.7981318985234133e-06
+    },
+    "long_52": {
+      "counts": {
+        "CAUSAL_BOUNDARY_UNCERTAIN": 42,
+        "ESCAPED": 22,
+        "EMISSION_HIT": 0,
+        "CAPTURED_VALIDATED": 0,
+        "METRIC_INVALID": 0,
+        "TIME_DOMAIN_EXCEEDED": 0,
+        "INTEGRATION_FAILED": 0
+      },
+      "max_null_escaped": 3.4979216874714196e-06
+    },
+    "difference": {
+      "status_mismatch": 17,
+      "common_finite_background": 5,
+      "sphere_xyz_rms_M": 1.8957911609417133e-06,
+      "travel_rms_M": 9.502966095193713e-07,
+      "frequency_rms": 7.892261983652041e-08
+    },
+    "additional_escapes": 17
+  }
+}

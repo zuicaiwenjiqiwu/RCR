@@ -1,0 +1,68 @@
+{
+  "adm_64_0.28": {
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 2702,
+      "ESCAPED": 1394,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "max_null_escaped": 1.771916070799235e-05
+  },
+  "adm_64_0.14": {
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 2702,
+      "ESCAPED": 1394,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "max_null_escaped": 4.5778974271105496e-06
+  },
+  "adm_96_0.14": {
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 6087,
+      "ESCAPED": 3129,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "max_null_escaped": 4.565180808532999e-06
+  },
+  "sks_64_0.14": {
+    "counts": {
+      "CAUSAL_BOUNDARY_UNCERTAIN": 2738,
+      "ESCAPED": 1358,
+      "EMISSION_HIT": 0,
+      "CAPTURED_VALIDATED": 0,
+      "METRIC_INVALID": 0,
+      "TIME_DOMAIN_EXCEEDED": 0,
+      "INTEGRATION_FAILED": 0
+    },
+    "max_null_escaped": 4.796267283664081e-06
+  },
+  "same_pixel_step_refinement": {
+    "status_mismatch": 0,
+    "common_finite_background": 1394,
+    "sphere_xyz_rms_M": 1.8964578553021995e-05,
+    "travel_rms_M": 1.3847144951504028e-05,
+    "frequency_rms": 6.15782375285895e-07
+  },
+  "SKS_vs_ADM_same_pixels": {
+    "status_mismatch": 36,
+    "common_finite_background": 1358,
+    "sphere_xyz_rms_M": 0.05396820950695687,
+    "travel_rms_M": 0.07766910634391065,
+    "frequency_rms": 0.003009297118464386
+  },
+  "unresolved_fraction_vs_resolution": {
+    "64": 0.65966796875,
+    "96": 0.6604817708333334
+  }
+}
