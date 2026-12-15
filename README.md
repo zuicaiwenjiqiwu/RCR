@@ -29,6 +29,7 @@ python -m rcr produce cold_blue --config productions/cold_blue/configs/preview.j
 | [flyby](productions/flyby/README.md) | 20 秒飞掠 |
 | [beyond_the_horizon](productions/beyond_the_horizon/README.md) | 45 秒越过视界 |
 | [cold_blue](productions/cold_blue/README.md) | 25 秒冷蓝《彼岸》 |
+| [《时空的回响》](experiments/binary_black_hole/adm_sks_round6.md) | 40 秒双黑洞实验预演、RTX 关键帧与 Slurm 验收 |
 
 ## 直接使用模块
 
