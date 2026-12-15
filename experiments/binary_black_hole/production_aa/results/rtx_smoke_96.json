@@ -1,0 +1,206 @@
+[
+  {
+    "time_M": 450.0,
+    "width": 96,
+    "height": 54,
+    "step_M": 0.125,
+    "budget_M": 80.0,
+    "aa": true,
+    "quality": "film",
+    "refined_pixels": 2387,
+    "total_rays": 14732,
+    "unresolved_centers": 876,
+    "mixed_pixels": 131,
+    "center_to_aa_max_channel_code_change_selected_p99": 58.0,
+    "all_pixel_mean_linear_rgb": [
+      0.016753013270594835,
+      0.003961020870154321,
+      0.0023906361335461293
+    ],
+    "wall_s": 6.939644299996871,
+    "kernel_s": 1.587689952,
+    "calls": [
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 0.31718185600000004,
+          "wall_s": 4.430928499998117
+        },
+        "rays": 5184,
+        "unresolved": 876
+      },
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 0.31455510400000003,
+          "wall_s": 0.4283394000012777
+        },
+        "rays": 2387,
+        "unresolved": 311
+      },
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 0.321592288,
+          "wall_s": 0.44034040000042296
+        },
+        "rays": 2387,
+        "unresolved": 306
+      },
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 0.31759056,
+          "wall_s": 0.430759400001989
+        },
+        "rays": 2387,
+        "unresolved": 308
+      },
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 0.31677014400000003,
+          "wall_s": 0.43728310000005877
+        },
+        "rays": 2387,
+        "unresolved": 312
+      }
+    ],
+    "model": "wide",
+    "mig": null,
+    "trial": 0,
+    "pixel_and_mask_sha256": "63e49ecc06451d04b6ba13b35d54704df66f5a5c6194f31b305b2912ad206fbb"
+  },
+  {
+    "time_M": 898.0,
+    "width": 96,
+    "height": 54,
+    "step_M": 0.125,
+    "budget_M": 80.0,
+    "aa": true,
+    "quality": "film",
+    "refined_pixels": 2322,
+    "total_rays": 14472,
+    "unresolved_centers": 1665,
+    "mixed_pixels": 199,
+    "center_to_aa_max_channel_code_change_selected_p99": 87.0,
+    "all_pixel_mean_linear_rgb": [
+      0.03019970924114625,
+      0.007932626160592163,
+      0.00265681964755877
+    ],
+    "wall_s": 1.624797500000568,
+    "kernel_s": 1.36802544,
+    "calls": [
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 0.39020867200000003,
+          "wall_s": 0.4376025999990816
+        },
+        "rays": 5184,
+        "unresolved": 1665
+      },
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 0.24840339200000003,
+          "wall_s": 0.29945690000022296
+        },
+        "rays": 2322,
+        "unresolved": 227
+      },
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 0.23732112000000002,
+          "wall_s": 0.2832003999974404
+        },
+        "rays": 2322,
+        "unresolved": 224
+      },
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 0.245816576,
+          "wall_s": 0.296591599999374
+        },
+        "rays": 2322,
+        "unresolved": 225
+      },
+      {
+        "opencl": {
+          "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+          "device_type": "gpu",
+          "precision": "fp64",
+          "driver": "616.56",
+          "derivative": "analytic",
+          "quality": "film",
+          "source_sha256": "2c82bbf97b13782f65b094a58941f4b6db8b6ef431f5ed970456dd49ff9c04d6",
+          "kernel_s": 0.24627568000000002,
+          "wall_s": 0.2928692999994382
+        },
+        "rays": 2322,
+        "unresolved": 225
+      }
+    ],
+    "model": "wide",
+    "mig": null,
+    "trial": 0,
+    "pixel_and_mask_sha256": "e805a99637d197a42da2629a7e3d1bc52bab7f736d3021cbc746c02ea21ff0be"
+  }
+]

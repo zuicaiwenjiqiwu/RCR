@@ -1,0 +1,35 @@
+{
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "reference": "native 384x216 linear box averaged to 96x54",
+  "candidate": "15M",
+  "step_M": 0.125,
+  "budget_M": 80,
+  "trials_with_identical_errors": 2,
+  "source": "production_aa/compare.py",
+  "errors": {
+    "450": {
+      "center": {
+        "mean": 4.1931584362139915,
+        "p99": 50.17000000000007,
+        "max": 155.0
+      },
+      "aa": {
+        "mean": 2.9386574074074074,
+        "p99": 33.0,
+        "max": 75.0
+      }
+    },
+    "898": {
+      "center": {
+        "mean": 3.4670781893004117,
+        "p99": 67.51000000000022,
+        "max": 132.0
+      },
+      "aa": {
+        "mean": 2.2233796296296298,
+        "p99": 36.17000000000007,
+        "max": 98.0
+      }
+    }
+  }
+}
