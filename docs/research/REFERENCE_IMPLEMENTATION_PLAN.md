@@ -6,7 +6,7 @@
 
 ## A. Phase 1 先定基线
 1. 查实际虫洞分支/目录、度规模型和参数、10/15 秒配置及生成命令。固定 commit、环境、输入资产和首尾帧；独立分支，不覆盖已有文件。
-2. 读现有 Kerr 入口：`beyond/physics/observer.py` 的 `Worldline`、`beyond/physics/rays.py` 的 `launch → trace_rays`、`beyond/fields.py` 的 `Fields`、`beyond/physics/radiation.py` 的 `sky_rgb`。旧 JS `src/beam.js` 已有 `footprint`、`sampleImage`、`shutterTimes` 可审计，不假定已接入虫洞或分支安全。缓存键必须包含模型、观测系、精度及采样策略。
+2. 读现有 Kerr 入口：`engines/kerr_infall/physics/observer.py` 的 `Worldline`、`engines/kerr_infall/physics/rays.py` 的 `launch → trace_rays`、`productions/beyond_the_horizon/rendering/fields.py` 的 `Fields`、`engines/kerr_infall/physics/radiation.py` 的 `sky_rgb`。旧 JS `engines/kerr/src/rendering/beam.js` 已有 `footprint`、`sampleImage`、`shutterTimes` 可审计，不假定已接入虫洞或分支安全。缓存键必须包含模型、观测系、精度及采样策略。
 3. 各取喉前、喉内、喉后以及最强光晕附近的代表帧。固定曝光分别输出 universe_id、direction、g、Jacobian、stars-only、nebula-only、raw HDR、PSF/glare-only、final。一次只改变一个因素：无 glare → 网格/稀疏点源 → 提高像素采样 → 收紧积分容差 → 增加时间样本。若网格在 raw 层已有对应结构，先保留物理像；若只在 glare 层出现则查 PSF 翼、叠加和边界。
 4. 同一场景固定两档 960×540、1920×1080；记录设备、单帧 wall time、中位数/高分位、步长/步数、分类、失败率、缓存、显存、编码耗时。旧 1080p Kerr 结果只用于对照部署，不用作虫洞性能承诺。
 

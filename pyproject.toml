@@ -1,0 +1,9 @@
+[project]
+name = "rcr"
+version = "3.0.0"
+description = "RCR physics simulation and visualization workspace"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["rcr*", "engines*", "productions*", "pipelines*"]

@@ -1,0 +1,54 @@
+{
+  "schema": "rcr.production/1",
+  "id": "cold_blue",
+  "name": "冷蓝虫洞",
+  "runtime": "python",
+  "tasks": {
+    "produce": {
+      "module": "productions.cold_blue.preview",
+      "defaults": {
+        "poses": null,
+        "width": 320,
+        "mode": "preview",
+        "workers": 8
+      },
+      "outputs": [
+        "**/*.png"
+      ],
+      "sources": [
+        "engines/wormhole",
+        "assets/audio/cold_blue.m4a",
+        "assets/images/cold_blue.png"
+      ],
+      "paths": [
+        "poses"
+      ],
+      "required": [
+        "poses"
+      ],
+      "conditional_outputs": [
+        {
+          "when": {
+            "mode": "preview"
+          },
+          "files": [
+            "0000.png",
+            "0432.png"
+          ]
+        },
+        {
+          "when": {
+            "mode": "full"
+          },
+          "files": [
+            "Beyond-the-Throat-1080p.mp4",
+            "Beyond-the-Throat-1080p.validation.json"
+          ]
+        }
+      ],
+      "resume": true
+    }
+  },
+  "tests": "tests/productions",
+  "test_pattern": "test_cold_blue.py"
+}

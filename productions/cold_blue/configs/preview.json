@@ -1,0 +1,8 @@
+{
+  "schema": "rcr.task/1",
+  "production": "cold_blue",
+  "task": "produce",
+  "parameters": {
+    "poses": "camera-poses.json"
+  }
+}

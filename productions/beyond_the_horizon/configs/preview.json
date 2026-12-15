@@ -1,0 +1,8 @@
+{
+  "schema": "rcr.task/1",
+  "production": "beyond_the_horizon",
+  "task": "produce",
+  "parameters": {
+    "config": "production_config.json"
+  }
+}

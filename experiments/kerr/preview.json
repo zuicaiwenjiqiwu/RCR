@@ -1,0 +1,9 @@
+{
+  "schema": "rcr.task/1",
+  "engine": "kerr",
+  "task": "render",
+  "parameters": {
+    "scene": "../../engines/kerr/examples/flyby.json",
+    "settings": "../../engines/kerr/examples/preview.json"
+  }
+}

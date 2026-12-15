@@ -1,0 +1,90 @@
+{
+  "schema": "rcr.production/1",
+  "id": "flyby",
+  "name": "掠过黑洞",
+  "runtime": "python",
+  "tasks": {
+    "produce": {
+      "module": "productions.flyby.run",
+      "defaults": {
+        "mode": "scout",
+        "width": 640,
+        "jobs": 8,
+        "threads": 5,
+        "ray_step": 0.105,
+        "ray_level": 1,
+        "cabin_rate": 28000.0,
+        "exterior_rate": 11500.0,
+        "light_width": null,
+        "light_stride": 12,
+        "light_samples": 24,
+        "ship_samples": 8,
+        "exposure_cabin": 1.09,
+        "exposure_exterior": 1.15,
+        "bloom": 0.032,
+        "font_serif": null,
+        "font_sans": null,
+        "font_index": 2,
+        "score": null,
+        "blender": null,
+        "node": "node",
+        "ffmpeg": "ffmpeg"
+      },
+      "outputs": [
+        "external.json",
+        "cabin.json"
+      ],
+      "paths": [
+        "font_serif",
+        "font_sans",
+        "score",
+        "blender"
+      ],
+      "sources": [
+        "engines/kerr",
+        "pipelines/blender",
+        "assets/spacecraft/observation_window.blend",
+        "assets/spacecraft/flyby_ship.blend"
+      ],
+      "environment": [
+        "RCR_BLENDER"
+      ],
+      "conditional_outputs": [
+        {
+          "when": {
+            "mode": "scout"
+          },
+          "files": [
+            "scout.png"
+          ]
+        },
+        {
+          "when": {
+            "mode": "proof"
+          },
+          "files": [
+            "cut/0150.png"
+          ]
+        },
+        {
+          "when": {
+            "mode": "full"
+          },
+          "files": [
+            "flyby_preview.mp4"
+          ]
+        }
+      ],
+      "programs": [
+        "node",
+        "blender",
+        "ffmpeg"
+      ],
+      "environment_files": [
+        "RCR_BLENDER"
+      ]
+    }
+  },
+  "tests": "tests/productions",
+  "test_pattern": "test_cluster.py"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "rcr.production/1",
+  "id": "example_film",
+  "name": "Example film",
+  "runtime": "python",
+  "tasks": {
+    "produce": {
+      "module": "productions.example_film.render",
+      "defaults": {
+        "width": 320
+      },
+      "outputs": [
+        "preview.png"
+      ]
+    }
+  }
+}

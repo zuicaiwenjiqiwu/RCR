@@ -1,0 +1,102 @@
+{
+  "schema": "rcr.engine/1",
+  "id": "wormhole",
+  "name": "Wormhole ray tracing",
+  "runtime": "python",
+  "tasks": {
+    "render": {
+      "module": "engines.wormhole.rendering.cli",
+      "defaults": {
+        "scene": "wormhole",
+        "spacetime.metric": "teo",
+        "spacetime.spin": 0.12,
+        "spacetime.dneg_half_length": 0.5,
+        "spacetime.dneg_width": 0.05,
+        "observer.l": 1.85,
+        "observer.beta": -0.1,
+        "camera.hfov": 104.0,
+        "camera.yaw": 0.0,
+        "camera.pitch": 1.5,
+        "camera.sky_fov": 84.0,
+        "sampling.width": 512,
+        "sampling.height": 288,
+        "sampling.samples": 2,
+        "sampling.refine": 4,
+        "sampling.warp_deg": 3.0,
+        "sky.side": 1,
+        "sky.magnitude_limit": 7.0,
+        "sky.catalog": null,
+        "sky.star_sigma": 0.0013,
+        "sky.seed": 42,
+        "sky.selection": null,
+        "sky.positive.nebula": true,
+        "sky.negative.nebula": true,
+        "sky.positive.star_fraction": null,
+        "sky.negative.star_fraction": null,
+        "sky.retain_illumination": true,
+        "sky.retain_synthetic_haze": true,
+        "optics.psf": true,
+        "optics.exposure": 0.0,
+        "optics.radiance": "rgb",
+        "optics.glare": false,
+        "optics.scientific": false,
+        "no_nebula": false,
+        "execution.backend": "cpu",
+        "execution.diagnostics": false
+      },
+      "outputs": [
+        "*.png",
+        "report.json"
+      ],
+      "paths": [
+        "sky.catalog",
+        "sky.selection"
+      ],
+      "flags": {
+        "execution.backend": null,
+        "sky.positive.nebula": "positive-nebula",
+        "sky.positive.star_fraction": "positive-star-fraction",
+        "sky.negative.nebula": "negative-nebula",
+        "sky.negative.star_fraction": "negative-star-fraction"
+      },
+      "negatable": [
+        "sky.positive.nebula",
+        "sky.negative.nebula",
+        "sky.retain_illumination",
+        "sky.retain_synthetic_haze",
+        "optics.psf"
+      ],
+      "choices": {
+        "execution.backend": [
+          "cpu"
+        ],
+        "scene": [
+          "all",
+          "wormhole",
+          "stars",
+          "nebula"
+        ]
+      },
+      "conditional_outputs": [
+        {
+          "when": {
+            "execution.diagnostics": true
+          },
+          "files": [
+            "*.npz"
+          ]
+        },
+        {
+          "when": {
+            "scene": "all"
+          },
+          "files": [
+            "stars.png",
+            "nebula.png",
+            "wormhole.png"
+          ]
+        }
+      ]
+    }
+  }
+}

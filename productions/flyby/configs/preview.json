@@ -1,0 +1,9 @@
+{
+  "schema": "rcr.task/1",
+  "production": "flyby",
+  "task": "produce",
+  "parameters": {
+    "width": 320,
+    "jobs": 2
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "worldline": {
+    "mass_solar": 4300000.0,
+    "spin": 0.7,
+    "r0": 8.0,
+    "energy": 1.0,
+    "lz": 0.5,
+    "r_end": 0.8
+  },
+  "rays": {
+    "sky_radius": 80.0,
+    "max_steps": 1200,
+    "step": 0.08,
+    "past_limit": 200.0
+  }
+}

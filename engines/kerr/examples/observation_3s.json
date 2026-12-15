@@ -1,0 +1,32 @@
+{
+  "asset": "../../../assets/spacecraft/observation_window.blend",
+  "width": 480,
+  "envWidth": 320,
+  "envLevel": 1,
+  "level": 2,
+  "step": 0.085,
+  "temporal": 1,
+  "samples": 16,
+  "denoise": false,
+  "disk": null,
+  "skyTint": [
+    0.32,
+    0.54,
+    0.89
+  ],
+  "bloom": 0.022,
+  "exposureEV": 1.2,
+  "skyBand": {
+    "normal": [
+      0.78151992347,
+      0.22653488442,
+      0.58129902405
+    ],
+    "width": 0.125,
+    "radiance": [
+      0.095,
+      0.25,
+      0.48
+    ]
+  }
+}

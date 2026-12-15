@@ -1,0 +1,21 @@
+{
+  "schema": "rcr.task/1",
+  "engine": "wormhole",
+  "task": "render",
+  "parameters": {
+    "observer": {
+      "l": 3.0,
+      "beta": 0.0
+    },
+    "sampling": {
+      "width": 512,
+      "height": 288
+    },
+    "spacetime": {
+      "metric": "ellis"
+    }
+  },
+  "execution": {
+    "diagnostics": true
+  }
+}

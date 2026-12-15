@@ -1,0 +1,29 @@
+{
+  "schema": "rcr.engine/1",
+  "id": "kerr",
+  "name": "Kerr exterior",
+  "runtime": "node",
+  "tasks": {
+    "render": {
+      "script": "engines/kerr/cli/task.js",
+      "defaults": {
+        "scene": null,
+        "settings": null,
+        "frame": 38
+      },
+      "outputs": [
+        "sequence.json",
+        "*.png",
+        "stats-*.json"
+      ],
+      "required": [
+        "scene",
+        "settings"
+      ],
+      "paths": [
+        "scene",
+        "settings"
+      ]
+    }
+  }
+}

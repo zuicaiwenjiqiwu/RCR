@@ -53,7 +53,7 @@ def main():
     import bmesh
     from mathutils import Vector
 
-    sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "tools" / "short"))
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "pipelines" / "blender"))
     from cycles_device import configure_cycles
 
     parser = argparse.ArgumentParser()

@@ -1,0 +1,100 @@
+{
+  "schema": "rcr.production/1",
+  "id": "beyond_the_horizon",
+  "name": "越过视界",
+  "runtime": "python",
+  "tasks": {
+    "produce": {
+      "module": "productions.beyond_the_horizon.render",
+      "defaults": {
+        "execution.backend": "cpu",
+        "config": null,
+        "mode": "single",
+        "profile": "smoke",
+        "stage": "physics",
+        "precision": "fp64",
+        "frame": null,
+        "start": 0,
+        "end": null,
+        "jobs": 1,
+        "threads": 4,
+        "layers": false,
+        "cabin": "three-port",
+        "no_hud": false,
+        "blue_grade": 0.35
+      },
+      "outputs": [
+        "production_config.json"
+      ],
+      "paths": [
+        "config"
+      ],
+      "required": [
+        "config"
+      ],
+      "sources": [
+        "engines/kerr_infall",
+        "pipelines/imaging",
+        "assets/spacecraft",
+        "pipelines/blender",
+        "pipelines/encoding"
+      ],
+      "environment": [
+        "RCR_CL_DEVICE",
+        "RCR_BLENDER",
+        "RCR_CL_MATCH",
+        "RCR_DEVICE",
+        "RCR_FONT_SERIF",
+        "RCR_FONT_SANS",
+        "RCR_FONT_MONO",
+        "RCR_FONT_INDEX"
+      ],
+      "resume": true,
+      "conditional_outputs": [
+        {
+          "when": {
+            "mode": "plan"
+          },
+          "files": [
+            "timeline.json"
+          ]
+        },
+        {
+          "when": {
+            "mode": "single"
+          },
+          "files": [
+            "metrics/*.json",
+            "perspective/*.exr"
+          ]
+        },
+        {
+          "when": {
+            "mode": "proof"
+          },
+          "files": [
+            "metrics/*.json",
+            "perspective/*.exr"
+          ]
+        },
+        {
+          "when": {
+            "mode": "full"
+          },
+          "files": [
+            "metrics/*.json",
+            "perspective/*.exr"
+          ]
+        }
+      ],
+      "environment_files": [
+        "RCR_BLENDER",
+        "RCR_FONT_SANS",
+        "RCR_FONT_SERIF",
+        "RCR_FONT_MONO"
+      ]
+    }
+  },
+  "tests": "tests/productions",
+  "test_pattern": "test_horizon_*.py"
+}

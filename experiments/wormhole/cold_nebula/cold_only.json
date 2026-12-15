@@ -1,0 +1,28 @@
+{
+  "schema": "rcr.task/1",
+  "engine": "wormhole",
+  "task": "render",
+  "parameters": {
+    "observer": {
+      "l": 3.0
+    },
+    "sampling": {
+      "width": 1920,
+      "height": 1080
+    },
+    "sky": {
+      "selection": "selection_10.json",
+      "positive": {
+        "star_fraction": 0.1,
+        "nebula": false
+      },
+      "negative": {
+        "star_fraction": 0.1,
+        "nebula": true
+      }
+    }
+  },
+  "execution": {
+    "diagnostics": true
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema": "rcr.engine/1",
+  "id": "kerr_infall",
+  "name": "Kerr horizon crossing",
+  "runtime": "python",
+  "tasks": {
+    "probe": {
+      "module": "engines.kerr_infall.backends.lightfield",
+      "defaults": {
+        "execution.backend": "cpu",
+        "precision": "fp64",
+        "event": "horizon",
+        "faces": false
+      },
+      "outputs": [
+        "field/*/field.exr",
+        "field/*/field.json"
+      ],
+      "sources": [
+        "pipelines/imaging"
+      ],
+      "choices": {
+        "execution.backend": [
+          "cpu",
+          "opencl"
+        ]
+      },
+      "environment": [
+        "RCR_CL_DEVICE",
+        "RCR_CL_MATCH",
+        "RCR_DEVICE"
+      ]
+    }
+  }
+}

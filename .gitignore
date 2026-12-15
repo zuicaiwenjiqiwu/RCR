@@ -10,3 +10,5 @@ __pycache__/
 slurm-*.out
 *.sif
 /rcr-downloads.tar
+/RCR-cold-blue-25s-1080p.zip
+*.egg-info/
