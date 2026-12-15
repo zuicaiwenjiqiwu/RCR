@@ -27,10 +27,10 @@
     }
   },
   "input_sha256": {
-    "frozen": "d31a015e12b0150c66bd89a641084027a58410d5dfad488dbf974c47ffd92f9a",
-    "frozen-fine": "33cd71ec51b52ea6264d07558da00eb2e92cdaaee1b8a71f3159e607bd37dc10",
-    "wide": "5ef2cc59597cc72df4c49a15cb31cb573a7f962811b1f9211adc4ecfb9c8ea6a",
-    "staggered-kinematic": "78dcbdd86764e96157175ae47662cd2da0e6fdded22046f9e43806a3e7f7f475"
+    "frozen": "e3b21da23c07550df144c772c80cb5bfd7d7880d6ae7543c84d151327b95e196",
+    "frozen-fine": "534ee02648ee097149f2a2d5d62e7f9ace7cc887ffc76698d943f6a73c3a318c",
+    "wide": "bb348b595740edef1347badf244fbe0092f581327d58cfc030f062297a4516f6",
+    "staggered-kinematic": "d580827b17464dbcfd31862ceb35749ad615b4a854dbc91b8e23d70384fdacaa"
   },
   "caution": "Finite background only; same observable sample, not model accuracy vs NR."
 }
