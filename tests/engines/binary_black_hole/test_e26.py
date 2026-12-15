@@ -23,6 +23,14 @@ class EventTopologyTest(unittest.TestCase):
         self.assertEqual(contacts(old,new,faces,mesh_edges(faces))[0],[])
         self.assertTrue(contacts(old,new,faces,mesh_edges(faces),pair_limit=0)[1]["cap_hit"])
 
+    def test_two_roots_with_same_endpoint_side(self):
+        old = np.array([[0.,0,0],[1,0,0],[0,1,0],[0,.1,-.1875]])
+        new = np.array([[0.,0,0],[1,0,1],[0,1,0],[1,.1,.8125]])
+        faces = np.array([[0,1,2]])
+        found, _ = contacts(old,new,faces,mesh_edges(faces))
+        self.assertEqual(len(found),2)
+        np.testing.assert_allclose([x[0] for x in found],[.25,.75],atol=1e-12)
+
     def test_densify_sphere(self):
         u,f=seed_mesh(40)
         flags=np.zeros(len(u))

@@ -19,7 +19,7 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--output",type=Path,default=Path("output/e26.json"))
     p.add_argument("--quick",action="store_true")
-    p.add_argument("--section",choices=("all","sweeps","levelset","time-check"),default="all")
+    p.add_argument("--section",choices=("all","sweeps","levelset","time-check","large-check"),default="all")
     p.add_argument("--level-times",type=float,nargs="+",default=[900.,895.])
     a = p.parse_args()
     a.output.parent.mkdir(parents=True,exist_ok=True)
@@ -31,6 +31,11 @@ def main():
         a.output.write_text(json.dumps(out,indent=2,allow_nan=False)+"\n")
     models = [("frozen",Candidate(o,"adm").metric),
               ("wide",Candidate(o,"adm",start=-12).metric)]
+    if a.section == "large-check":
+        row,_ = trace(models[0][1],o,8192,883.,.5)
+        out["sweeps"].append(dict(model="frozen",sampling="large_extended",**row))
+        write()
+        return
     if a.section == "time-check":
         for model,m in models:
             for dt in (.25,.125):
