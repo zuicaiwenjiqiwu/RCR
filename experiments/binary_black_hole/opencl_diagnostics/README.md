@@ -22,3 +22,18 @@ python -m experiments.binary_black_hole.opencl_diagnostics.run output/e33-rtx --
 | 内核时间，s | 0.518 | 0.471 |
 
 同次 CPU 参考用时 13.07s；OpenCL 调用含主机操作分别 1.26s、3.46s，编译缓存未做冷暖平衡。因此这些数据仅供复现诊断，不用于声称 GPU 加速比例。不能只用分类一致来验收 FP32；步长为 1e−4M 的度规空间差分在 FP32 受相消影响，临界光线尤其敏感。保留 FP64 作为通过验证的精度，不把 FP32 用于关键帧结论。见[完整 JSON](results/pocl_898.json)和 [FP64 诊断图](results/pocl_898_fp64.png)。
+
+
+## Windows RTX 5060 实测
+
+NVIDIA GeForce RTX 5060 Laptop GPU（616.56），同一份 898M、32²、160M 诊断图：
+
+| 指标 | OpenCL FP64 | OpenCL FP32 |
+| --- | ---: | ---: |
+| 背景球交点 / 未决 | 733 / 291 | 734 / 290 |
+| 相对 CPU FP64 的分类差异 | 0 | 1 |
+| 共同背景终点最大差 / M | 5.11e−8 | 15.69 |
+| 对数频率最大差 | 3.77e−10 | 0.459 |
+| 端到端追迹调用（含启动和传输）/ s | 0.837 | 0.766 |
+
+同机 NumPy CPU FP64 参考用时约 5.88s，本次 32² 算例约 7 倍；没有外推到生产分辨率。GPU FP64 专项测试通过，FP32 没过精度门槛。见[验证 JSON](results/rtx5060_898.json)和 [FP64 诊断关键帧](results/rtx5060_898_fp64.png)。
