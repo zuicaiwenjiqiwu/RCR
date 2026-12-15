@@ -1,0 +1,1755 @@
+{
+  "surfaces": [
+    {
+      "t": 875.0,
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "capture_validated": false,
+      "status": "unresolved",
+      "stability": "not_checked",
+      "outermost": "not_checked",
+      "residual_tolerance": 1e-05,
+      "validation": null,
+      "issue": "Kerr coordinate disk",
+      "order_scan": [],
+      "model": "adm_frozen",
+      "window_offsets": [
+        -8.0,
+        3.0
+      ]
+    },
+    {
+      "t": 890.0,
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "capture_validated": false,
+      "status": "unresolved",
+      "stability": "not_checked",
+      "outermost": "not_checked",
+      "residual_tolerance": 1e-05,
+      "validation": {
+        "n": 39,
+        "h": 5e-05,
+        "area": 52.67927540733927,
+        "Mirr": 1.0237289118449133,
+        "length_xy": 13.76756143960981,
+        "length_xz": 11.316992674006917,
+        "min_radius": 1.6466667338543006,
+        "max_radius": 2.4367077080633623,
+        "rms": 0.00011061387791795823,
+        "peak": 0.0005421138409078541
+      },
+      "issue": "residual_screen_failed",
+      "order_scan": [
+        {
+          "L": 4,
+          "validation": 0.06258692158280346,
+          "area": 53.224771591722416
+        },
+        {
+          "L": 8,
+          "validation": 0.006083528363740154,
+          "area": 52.68452259982799
+        },
+        {
+          "L": 12,
+          "validation": 0.0005421138409078541,
+          "area": 52.67927540733927
+        }
+      ],
+      "model": "adm_frozen",
+      "window_offsets": [
+        -8.0,
+        3.0
+      ]
+    },
+    {
+      "t": 893.0,
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "capture_validated": false,
+      "status": "unresolved",
+      "stability": "not_checked",
+      "outermost": "not_checked",
+      "residual_tolerance": 1e-05,
+      "validation": {
+        "n": 39,
+        "h": 5e-05,
+        "area": 53.85806037074269,
+        "Mirr": 1.0351193489970987,
+        "length_xy": 13.584974381807656,
+        "length_xz": 13.026928871105142,
+        "min_radius": 1.8220762074003354,
+        "max_radius": 2.310106210339335,
+        "rms": 3.906315733884957e-06,
+        "peak": 1.8972367462011253e-05
+      },
+      "issue": "residual_screen_failed",
+      "order_scan": [
+        {
+          "L": 4,
+          "validation": 0.015118455646951919,
+          "area": 53.89401239034844
+        },
+        {
+          "L": 8,
+          "validation": 0.0005330574160160029,
+          "area": 53.85810718589335
+        },
+        {
+          "L": 12,
+          "validation": 1.8972367462011253e-05,
+          "area": 53.85806037074269
+        }
+      ],
+      "model": "adm_frozen",
+      "window_offsets": [
+        -8.0,
+        3.0
+      ]
+    },
+    {
+      "t": 895.0,
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "capture_validated": false,
+      "status": "low_residual_candidate",
+      "stability": "not_checked",
+      "outermost": "not_checked",
+      "residual_tolerance": 1e-05,
+      "L": 12,
+      "validation": {
+        "n": 39,
+        "h": 5e-05,
+        "area": 51.041285690044134,
+        "Mirr": 1.0076875085645443,
+        "length_xy": 13.005030697908369,
+        "length_xz": 12.836898133949173,
+        "min_radius": 1.912198343712854,
+        "max_radius": 2.1251948027798266,
+        "rms": 1.634052266684143e-08,
+        "peak": 8.122564134141474e-08
+      },
+      "issue": null,
+      "order_scan": [
+        {
+          "L": 4,
+          "validation": 0.0026700441880933845,
+          "area": 51.042431803011546
+        },
+        {
+          "L": 8,
+          "validation": 1.6026064414087493e-05,
+          "area": 51.041285719652734
+        },
+        {
+          "L": 12,
+          "validation": 8.122564134141474e-08,
+          "area": 51.041285690044134
+        }
+      ],
+      "model": "adm_frozen",
+      "window_offsets": [
+        -8.0,
+        3.0
+      ]
+    },
+    {
+      "t": 898.0,
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "capture_validated": false,
+      "status": "low_residual_candidate",
+      "stability": "not_checked",
+      "outermost": "not_checked",
+      "residual_tolerance": 1e-05,
+      "L": 12,
+      "validation": {
+        "n": 39,
+        "h": 5e-05,
+        "area": 41.90502817367808,
+        "Mirr": 0.9130575265451519,
+        "length_xy": 11.969711903446543,
+        "length_xz": 11.248954860937216,
+        "min_radius": 1.7522923270187365,
+        "max_radius": 1.8381995836422595,
+        "rms": 3.7156733288221844e-08,
+        "peak": 1.3995043359610326e-07
+      },
+      "issue": null,
+      "order_scan": [
+        {
+          "L": 4,
+          "validation": 0.0014688109217017992,
+          "area": 41.90535922462072
+        },
+        {
+          "L": 8,
+          "validation": 1.6432429212469204e-05,
+          "area": 41.90502822254461
+        },
+        {
+          "L": 12,
+          "validation": 1.3995043359610326e-07,
+          "area": 41.90502817367808
+        }
+      ],
+      "model": "adm_frozen",
+      "window_offsets": [
+        -8.0,
+        3.0
+      ]
+    },
+    {
+      "t": 900.0,
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "capture_validated": false,
+      "status": "low_residual_candidate",
+      "stability": "not_checked",
+      "outermost": "not_checked",
+      "residual_tolerance": 1e-05,
+      "L": 12,
+      "validation": {
+        "n": 39,
+        "h": 5e-05,
+        "area": 39.237800187809654,
+        "Mirr": 0.883522060841013,
+        "length_xy": 11.89719671365157,
+        "length_xz": 10.729976116100596,
+        "min_radius": 1.6509310144081242,
+        "max_radius": 1.767283901981941,
+        "rms": 9.212203001275468e-09,
+        "peak": 3.83014719302667e-08
+      },
+      "issue": null,
+      "order_scan": [
+        {
+          "L": 4,
+          "validation": 0.0016175218982217516,
+          "area": 39.23823765819534
+        },
+        {
+          "L": 8,
+          "validation": 6.327261504503363e-06,
+          "area": 39.23780019467328
+        },
+        {
+          "L": 12,
+          "validation": 3.83014719302667e-08,
+          "area": 39.237800187809654
+        }
+      ],
+      "model": "adm_frozen",
+      "window_offsets": [
+        -8.0,
+        3.0
+      ]
+    },
+    {
+      "t": 902.0,
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "capture_validated": false,
+      "status": "low_residual_candidate",
+      "stability": "not_checked",
+      "outermost": "not_checked",
+      "residual_tolerance": 1e-05,
+      "L": 12,
+      "validation": {
+        "n": 39,
+        "h": 5e-05,
+        "area": 39.37404909876639,
+        "Mirr": 0.8850546977172977,
+        "length_xy": 11.972035652621935,
+        "length_xz": 10.72362882914828,
+        "min_radius": 1.6448345269585583,
+        "max_radius": 1.7701093954241447,
+        "rms": 4.476081973174683e-09,
+        "peak": 1.5303181992280552e-08
+      },
+      "issue": null,
+      "order_scan": [
+        {
+          "L": 4,
+          "validation": 0.0020706528847737387,
+          "area": 39.37477711937656
+        },
+        {
+          "L": 8,
+          "validation": 6.964004257412927e-06,
+          "area": 39.37404910870368
+        },
+        {
+          "L": 12,
+          "validation": 1.5303181992280552e-08,
+          "area": 39.37404909876639
+        }
+      ],
+      "model": "adm_frozen",
+      "window_offsets": [
+        -8.0,
+        3.0
+      ]
+    },
+    {
+      "t": 905.0,
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "capture_validated": false,
+      "status": "low_residual_candidate",
+      "stability": "not_checked",
+      "outermost": "not_checked",
+      "residual_tolerance": 1e-05,
+      "L": 12,
+      "validation": {
+        "n": 39,
+        "h": 5e-05,
+        "area": 39.37404909876702,
+        "Mirr": 0.8850546977173047,
+        "length_xy": 11.972035652622118,
+        "length_xz": 10.723628829148323,
+        "min_radius": 1.6448345269585682,
+        "max_radius": 1.7701093954243168,
+        "rms": 4.476106141054449e-09,
+        "peak": 1.530317829900006e-08
+      },
+      "issue": null,
+      "order_scan": [
+        {
+          "L": 4,
+          "validation": 0.002070652816337782,
+          "area": 39.374777118916064
+        },
+        {
+          "L": 8,
+          "validation": 6.964004486440011e-06,
+          "area": 39.3740491087017
+        },
+        {
+          "L": 12,
+          "validation": 1.530317829900006e-08,
+          "area": 39.37404909876702
+        }
+      ],
+      "model": "adm_frozen",
+      "window_offsets": [
+        -8.0,
+        3.0
+      ]
+    },
+    {
+      "t": 875.0,
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "capture_validated": false,
+      "status": "unresolved",
+      "stability": "not_checked",
+      "outermost": "not_checked",
+      "residual_tolerance": 1e-05,
+      "validation": null,
+      "issue": "Kerr coordinate disk",
+      "order_scan": [],
+      "model": "adm_wide",
+      "window_offsets": [
+        -12.0,
+        3.0
+      ]
+    },
+    {
+      "t": 890.0,
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "capture_validated": false,
+      "status": "unresolved",
+      "stability": "not_checked",
+      "outermost": "not_checked",
+      "residual_tolerance": 1e-05,
+      "validation": {
+        "n": 39,
+        "h": 5e-05,
+        "area": 53.19818081286133,
+        "Mirr": 1.0287585625320028,
+        "length_xy": 13.734653322812335,
+        "length_xz": 11.618889096577135,
+        "min_radius": 1.7198865459025099,
+        "max_radius": 2.3960866322193097,
+        "rms": 2.913713250811839e-05,
+        "peak": 0.00014212295491106142
+      },
+      "issue": "residual_screen_failed",
+      "order_scan": [
+        {
+          "L": 4,
+          "validation": 0.03484824392638801,
+          "area": 53.37142791079457
+        },
+        {
+          "L": 8,
+          "validation": 0.0020332684226319064,
+          "area": 53.19897118892621
+        },
+        {
+          "L": 12,
+          "validation": 0.00014212295491106142,
+          "area": 53.19818081286133
+        }
+      ],
+      "model": "adm_wide",
+      "window_offsets": [
+        -12.0,
+        3.0
+      ]
+    },
+    {
+      "t": 893.0,
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "capture_validated": false,
+      "status": "low_residual_candidate",
+      "stability": "not_checked",
+      "outermost": "not_checked",
+      "residual_tolerance": 1e-05,
+      "L": 12,
+      "validation": {
+        "n": 39,
+        "h": 5e-05,
+        "area": 50.381626012045004,
+        "Mirr": 1.0011546347108533,
+        "length_xy": 13.00934163964422,
+        "length_xz": 12.54525117508123,
+        "min_radius": 1.882376289153149,
+        "max_radius": 2.1369945701538438,
+        "rms": 4.417283870943199e-08,
+        "peak": 2.1738642017044008e-07
+      },
+      "issue": null,
+      "order_scan": [
+        {
+          "L": 4,
+          "validation": 0.004037341107720083,
+          "area": 50.38395380535183
+        },
+        {
+          "L": 8,
+          "validation": 3.385405377193118e-05,
+          "area": 50.38162613575905
+        },
+        {
+          "L": 12,
+          "validation": 2.1738642017044008e-07,
+          "area": 50.381626012045004
+        }
+      ],
+      "model": "adm_wide",
+      "window_offsets": [
+        -12.0,
+        3.0
+      ]
+    },
+    {
+      "t": 895.0,
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "capture_validated": false,
+      "status": "low_residual_candidate",
+      "stability": "not_checked",
+      "outermost": "not_checked",
+      "residual_tolerance": 1e-05,
+      "L": 12,
+      "validation": {
+        "n": 39,
+        "h": 5e-05,
+        "area": 45.87198865536333,
+        "Mirr": 0.9552979734064929,
+        "length_xy": 12.383473491277554,
+        "length_xz": 11.948946533194906,
+        "min_radius": 1.842898604635597,
+        "max_radius": 1.9614181484292033,
+        "rms": 5.395797599602664e-08,
+        "peak": 1.8221271794183203e-07
+      },
+      "issue": null,
+      "order_scan": [
+        {
+          "L": 4,
+          "validation": 0.002469019065312425,
+          "area": 45.87288870793746
+        },
+        {
+          "L": 8,
+          "validation": 2.2320124787346407e-05,
+          "area": 45.871988758862116
+        },
+        {
+          "L": 12,
+          "validation": 1.8221271794183203e-07,
+          "area": 45.87198865536333
+        }
+      ],
+      "model": "adm_wide",
+      "window_offsets": [
+        -12.0,
+        3.0
+      ]
+    },
+    {
+      "t": 898.0,
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "capture_validated": false,
+      "status": "low_residual_candidate",
+      "stability": "not_checked",
+      "outermost": "not_checked",
+      "residual_tolerance": 1e-05,
+      "L": 12,
+      "validation": {
+        "n": 39,
+        "h": 5e-05,
+        "area": 40.381673281024206,
+        "Mirr": 0.896307906985437,
+        "length_xy": 11.925294278834718,
+        "length_xz": 10.9530924352887,
+        "min_radius": 1.6949819232950474,
+        "max_radius": 1.797773086927662,
+        "rms": 3.3255724292181886e-08,
+        "peak": 1.2356595968844196e-07
+      },
+      "issue": null,
+      "order_scan": [
+        {
+          "L": 4,
+          "validation": 0.0011989473646024213,
+          "area": 40.381896113254015
+        },
+        {
+          "L": 8,
+          "validation": 1.1759074059617943e-05,
+          "area": 40.381673307198966
+        },
+        {
+          "L": 12,
+          "validation": 1.2356595968844196e-07,
+          "area": 40.381673281024206
+        }
+      ],
+      "model": "adm_wide",
+      "window_offsets": [
+        -12.0,
+        3.0
+      ]
+    },
+    {
+      "t": 900.0,
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "capture_validated": false,
+      "status": "low_residual_candidate",
+      "stability": "not_checked",
+      "outermost": "not_checked",
+      "residual_tolerance": 1e-05,
+      "L": 12,
+      "validation": {
+        "n": 39,
+        "h": 5e-05,
+        "area": 39.30289638700664,
+        "Mirr": 0.8842546464269145,
+        "length_xy": 11.938350256199383,
+        "length_xz": 10.724490951014793,
+        "min_radius": 1.6471586165892773,
+        "max_radius": 1.7686047362228638,
+        "rms": 5.271469286389438e-09,
+        "peak": 2.102790349874442e-08
+      },
+      "issue": null,
+      "order_scan": [
+        {
+          "L": 4,
+          "validation": 0.0018655336850917272,
+          "area": 39.303481058722596
+        },
+        {
+          "L": 8,
+          "validation": 6.338949013252578e-06,
+          "area": 39.30289639493518
+        },
+        {
+          "L": 12,
+          "validation": 2.102790349874442e-08,
+          "area": 39.30289638700664
+        }
+      ],
+      "model": "adm_wide",
+      "window_offsets": [
+        -12.0,
+        3.0
+      ]
+    },
+    {
+      "t": 902.0,
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "capture_validated": false,
+      "status": "low_residual_candidate",
+      "stability": "not_checked",
+      "outermost": "not_checked",
+      "residual_tolerance": 1e-05,
+      "L": 12,
+      "validation": {
+        "n": 39,
+        "h": 5e-05,
+        "area": 39.37404909876639,
+        "Mirr": 0.8850546977172977,
+        "length_xy": 11.972035652621935,
+        "length_xz": 10.72362882914828,
+        "min_radius": 1.6448345269585583,
+        "max_radius": 1.7701093954241447,
+        "rms": 4.476081973174683e-09,
+        "peak": 1.5303181992280552e-08
+      },
+      "issue": null,
+      "order_scan": [
+        {
+          "L": 4,
+          "validation": 0.0020706528847737387,
+          "area": 39.37477711937656
+        },
+        {
+          "L": 8,
+          "validation": 6.964004257412927e-06,
+          "area": 39.37404910870368
+        },
+        {
+          "L": 12,
+          "validation": 1.5303181992280552e-08,
+          "area": 39.37404909876639
+        }
+      ],
+      "model": "adm_wide",
+      "window_offsets": [
+        -12.0,
+        3.0
+      ]
+    },
+    {
+      "t": 905.0,
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "capture_validated": false,
+      "status": "low_residual_candidate",
+      "stability": "not_checked",
+      "outermost": "not_checked",
+      "residual_tolerance": 1e-05,
+      "L": 12,
+      "validation": {
+        "n": 39,
+        "h": 5e-05,
+        "area": 39.37404909876702,
+        "Mirr": 0.8850546977173047,
+        "length_xy": 11.972035652622118,
+        "length_xz": 10.723628829148323,
+        "min_radius": 1.6448345269585682,
+        "max_radius": 1.7701093954243168,
+        "rms": 4.476106141054449e-09,
+        "peak": 1.530317829900006e-08
+      },
+      "issue": null,
+      "order_scan": [
+        {
+          "L": 4,
+          "validation": 0.002070652816337782,
+          "area": 39.374777118916064
+        },
+        {
+          "L": 8,
+          "validation": 6.964004486440011e-06,
+          "area": 39.3740491087017
+        },
+        {
+          "L": 12,
+          "validation": 1.530317829900006e-08,
+          "area": 39.37404909876702
+        }
+      ],
+      "model": "adm_wide",
+      "window_offsets": [
+        -12.0,
+        3.0
+      ]
+    }
+  ],
+  "generators": [
+    {
+      "integration_status": "integrated",
+      "issue": null,
+      "seed_scale": 0.99,
+      "dt": 0.5,
+      "spatial_step": 0.0001,
+      "rtol": 1e-08,
+      "focus_fraction": 0.05,
+      "crossover_fraction": 0.12,
+      "requested_stop": 875.0,
+      "count": 256,
+      "topology_status": "unresolved",
+      "capture_validated": false,
+      "summaries": [
+        {
+          "t": 903.711912089024,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 900.246681319659,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 897.7715164843984,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 894.8013186820856,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 889.8509890115641,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 884.9006593410428,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 875.0,
+          "focus": 220,
+          "crossover": 178,
+          "masked": 220,
+          "component_sizes": [
+            36
+          ]
+        }
+      ],
+      "model": "adm_frozen",
+      "window_offsets": [
+        -8.0,
+        3.0
+      ]
+    },
+    {
+      "integration_status": "integrated",
+      "issue": null,
+      "seed_scale": 1.0,
+      "dt": 0.5,
+      "spatial_step": 0.0001,
+      "rtol": 1e-08,
+      "focus_fraction": 0.05,
+      "crossover_fraction": 0.12,
+      "requested_stop": 875.0,
+      "count": 256,
+      "topology_status": "unresolved",
+      "capture_validated": false,
+      "summaries": [
+        {
+          "t": 903.711912089024,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 900.246681319659,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 897.7715164843984,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 894.8013186820856,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 889.8509890115641,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 884.9006593410428,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 875.0,
+          "focus": 224,
+          "crossover": 177,
+          "masked": 224,
+          "component_sizes": [
+            32
+          ]
+        }
+      ],
+      "model": "adm_frozen",
+      "window_offsets": [
+        -8.0,
+        3.0
+      ]
+    },
+    {
+      "integration_status": "integrated",
+      "issue": null,
+      "seed_scale": 1.01,
+      "dt": 0.5,
+      "spatial_step": 0.0001,
+      "rtol": 1e-08,
+      "focus_fraction": 0.05,
+      "crossover_fraction": 0.12,
+      "requested_stop": 875.0,
+      "count": 256,
+      "topology_status": "unresolved",
+      "capture_validated": false,
+      "summaries": [
+        {
+          "t": 903.711912089024,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 900.246681319659,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 897.7715164843984,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 894.8013186820856,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 889.8509890115641,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 884.9006593410428,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 875.0,
+          "focus": 220,
+          "crossover": 172,
+          "masked": 220,
+          "component_sizes": [
+            36
+          ]
+        }
+      ],
+      "model": "adm_frozen",
+      "window_offsets": [
+        -8.0,
+        3.0
+      ]
+    },
+    {
+      "integration_status": "integrated",
+      "issue": null,
+      "seed_scale": 1.0,
+      "dt": 0.25,
+      "spatial_step": 0.0001,
+      "rtol": 1e-08,
+      "focus_fraction": 0.05,
+      "crossover_fraction": 0.12,
+      "requested_stop": 875.0,
+      "count": 512,
+      "topology_status": "unresolved",
+      "capture_validated": false,
+      "summaries": [
+        {
+          "t": 903.711912089024,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            512
+          ]
+        },
+        {
+          "t": 899.9668800774123,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            512
+          ]
+        },
+        {
+          "t": 897.9695296712192,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            512
+          ]
+        },
+        {
+          "t": 894.9735040619298,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            512
+          ]
+        },
+        {
+          "t": 889.9801280464474,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            512
+          ]
+        },
+        {
+          "t": 884.9867520309649,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            512
+          ]
+        },
+        {
+          "t": 875.0,
+          "focus": 430,
+          "crossover": 360,
+          "masked": 430,
+          "component_sizes": [
+            82
+          ]
+        }
+      ],
+      "model": "adm_frozen",
+      "window_offsets": [
+        -8.0,
+        3.0
+      ]
+    },
+    {
+      "integration_status": "integrated",
+      "issue": null,
+      "seed_scale": 1.0,
+      "dt": 0.5,
+      "spatial_step": 0.0001,
+      "rtol": 1e-08,
+      "focus_fraction": 0.05,
+      "crossover_fraction": 0.12,
+      "requested_stop": 875.0,
+      "count": 512,
+      "topology_status": "unresolved",
+      "capture_validated": false,
+      "summaries": [
+        {
+          "t": 903.711912089024,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            512
+          ]
+        },
+        {
+          "t": 900.246681319659,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            512
+          ]
+        },
+        {
+          "t": 897.7715164843984,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            512
+          ]
+        },
+        {
+          "t": 894.8013186820856,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            512
+          ]
+        },
+        {
+          "t": 889.8509890115641,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            512
+          ]
+        },
+        {
+          "t": 884.9006593410428,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            512
+          ]
+        },
+        {
+          "t": 875.0,
+          "focus": 430,
+          "crossover": 360,
+          "masked": 430,
+          "component_sizes": [
+            82
+          ]
+        }
+      ],
+      "model": "adm_frozen",
+      "window_offsets": [
+        -8.0,
+        3.0
+      ]
+    },
+    {
+      "integration_status": "integrated",
+      "issue": null,
+      "seed_scale": 1.0,
+      "dt": 0.25,
+      "spatial_step": 0.0001,
+      "rtol": 1e-08,
+      "focus_fraction": 0.05,
+      "crossover_fraction": 0.12,
+      "requested_stop": 875.0,
+      "count": 256,
+      "topology_status": "unresolved",
+      "capture_validated": false,
+      "summaries": [
+        {
+          "t": 903.711912089024,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 899.9668800774123,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 897.9695296712192,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 894.9735040619298,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 889.9801280464474,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 884.9867520309649,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 875.0,
+          "focus": 224,
+          "crossover": 177,
+          "masked": 224,
+          "component_sizes": [
+            32
+          ]
+        }
+      ],
+      "model": "adm_frozen",
+      "window_offsets": [
+        -8.0,
+        3.0
+      ]
+    },
+    {
+      "integration_status": "integrated",
+      "issue": null,
+      "seed_scale": 0.99,
+      "dt": 0.5,
+      "spatial_step": 0.0001,
+      "rtol": 1e-08,
+      "focus_fraction": 0.05,
+      "crossover_fraction": 0.12,
+      "requested_stop": 875.0,
+      "count": 256,
+      "topology_status": "unresolved",
+      "capture_validated": false,
+      "summaries": [
+        {
+          "t": 903.711912089024,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 900.246681319659,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 897.7715164843984,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 894.8013186820856,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 889.8509890115641,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 884.9006593410428,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 875.0,
+          "focus": 202,
+          "crossover": 145,
+          "masked": 202,
+          "component_sizes": [
+            54
+          ]
+        }
+      ],
+      "model": "adm_wide",
+      "window_offsets": [
+        -12.0,
+        3.0
+      ]
+    },
+    {
+      "integration_status": "integrated",
+      "issue": null,
+      "seed_scale": 1.0,
+      "dt": 0.5,
+      "spatial_step": 0.0001,
+      "rtol": 1e-08,
+      "focus_fraction": 0.05,
+      "crossover_fraction": 0.12,
+      "requested_stop": 875.0,
+      "count": 256,
+      "topology_status": "unresolved",
+      "capture_validated": false,
+      "summaries": [
+        {
+          "t": 903.711912089024,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 900.246681319659,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 897.7715164843984,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 894.8013186820856,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 889.8509890115641,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 884.9006593410428,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 875.0,
+          "focus": 202,
+          "crossover": 147,
+          "masked": 202,
+          "component_sizes": [
+            54
+          ]
+        }
+      ],
+      "model": "adm_wide",
+      "window_offsets": [
+        -12.0,
+        3.0
+      ]
+    },
+    {
+      "integration_status": "integrated",
+      "issue": null,
+      "seed_scale": 1.01,
+      "dt": 0.5,
+      "spatial_step": 0.0001,
+      "rtol": 1e-08,
+      "focus_fraction": 0.05,
+      "crossover_fraction": 0.12,
+      "requested_stop": 875.0,
+      "count": 256,
+      "topology_status": "unresolved",
+      "capture_validated": false,
+      "summaries": [
+        {
+          "t": 903.711912089024,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 900.246681319659,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 897.7715164843984,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 894.8013186820856,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 889.8509890115641,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 884.9006593410428,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 875.0,
+          "focus": 204,
+          "crossover": 144,
+          "masked": 204,
+          "component_sizes": [
+            52
+          ]
+        }
+      ],
+      "model": "adm_wide",
+      "window_offsets": [
+        -12.0,
+        3.0
+      ]
+    },
+    {
+      "integration_status": "integrated",
+      "issue": null,
+      "seed_scale": 1.0,
+      "dt": 0.25,
+      "spatial_step": 0.0001,
+      "rtol": 1e-08,
+      "focus_fraction": 0.05,
+      "crossover_fraction": 0.12,
+      "requested_stop": 875.0,
+      "count": 512,
+      "topology_status": "unresolved",
+      "capture_validated": false,
+      "summaries": [
+        {
+          "t": 903.711912089024,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            512
+          ]
+        },
+        {
+          "t": 899.9668800774123,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            512
+          ]
+        },
+        {
+          "t": 897.9695296712192,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            512
+          ]
+        },
+        {
+          "t": 894.9735040619298,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            512
+          ]
+        },
+        {
+          "t": 889.9801280464474,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            512
+          ]
+        },
+        {
+          "t": 884.9867520309649,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            512
+          ]
+        },
+        {
+          "t": 875.0,
+          "focus": 394,
+          "crossover": 316,
+          "masked": 394,
+          "component_sizes": [
+            114,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "model": "adm_wide",
+      "window_offsets": [
+        -12.0,
+        3.0
+      ]
+    },
+    {
+      "integration_status": "integrated",
+      "issue": null,
+      "seed_scale": 1.0,
+      "dt": 0.5,
+      "spatial_step": 0.0001,
+      "rtol": 1e-08,
+      "focus_fraction": 0.05,
+      "crossover_fraction": 0.12,
+      "requested_stop": 875.0,
+      "count": 512,
+      "topology_status": "unresolved",
+      "capture_validated": false,
+      "summaries": [
+        {
+          "t": 903.711912089024,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            512
+          ]
+        },
+        {
+          "t": 900.246681319659,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            512
+          ]
+        },
+        {
+          "t": 897.7715164843984,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            512
+          ]
+        },
+        {
+          "t": 894.8013186820856,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            512
+          ]
+        },
+        {
+          "t": 889.8509890115641,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            512
+          ]
+        },
+        {
+          "t": 884.9006593410428,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            512
+          ]
+        },
+        {
+          "t": 875.0,
+          "focus": 394,
+          "crossover": 316,
+          "masked": 394,
+          "component_sizes": [
+            114,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "model": "adm_wide",
+      "window_offsets": [
+        -12.0,
+        3.0
+      ]
+    },
+    {
+      "integration_status": "integrated",
+      "issue": null,
+      "seed_scale": 1.0,
+      "dt": 0.25,
+      "spatial_step": 0.0001,
+      "rtol": 1e-08,
+      "focus_fraction": 0.05,
+      "crossover_fraction": 0.12,
+      "requested_stop": 875.0,
+      "count": 256,
+      "topology_status": "unresolved",
+      "capture_validated": false,
+      "summaries": [
+        {
+          "t": 903.711912089024,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 899.9668800774123,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 897.9695296712192,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 894.9735040619298,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 889.9801280464474,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 884.9867520309649,
+          "focus": 0,
+          "crossover": 0,
+          "masked": 0,
+          "component_sizes": [
+            256
+          ]
+        },
+        {
+          "t": 875.0,
+          "focus": 202,
+          "crossover": 146,
+          "masked": 202,
+          "component_sizes": [
+            54
+          ]
+        }
+      ],
+      "model": "adm_wide",
+      "window_offsets": [
+        -12.0,
+        3.0
+      ]
+    }
+  ],
+  "schema": "bbh-horizon-evidence-1",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "common": 898.711912089024,
+  "mass": 0.952704327906237,
+  "chi": 0.687639510853875,
+  "sample_sha256": "c598e92a519b372c1a6dfcf532b74bb36e0310a47ab366ffdd21603aaf8e377e"
+}
