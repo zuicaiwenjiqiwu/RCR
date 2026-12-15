@@ -17,7 +17,7 @@ python -m rcr test binary_black_hole
 
 ## ADM-SKS 研发与光学集成
 
-[第三轮诊断与复现](../../experiments/binary_black_hole/adm_sks_round3.md) · [第二轮光学集成](../../experiments/binary_black_hole/adm_sks_round2.md) · 第一轮实验冻结原 ADM-SKS V1；原有 `probe` 仍使用原始 SKS。新增实验各自复用同一数据样本与基准，详情见[复现与验收总表](../../experiments/binary_black_hole/adm_sks_round1.md)。本轮不推进生产镜头、共同事件视界拓扑，也不求解完整的爱因斯坦场方程。
+[第四轮 E29–E33 验收与复现](../../experiments/binary_black_hole/adm_sks_round4.md) · [第三轮诊断与复现](../../experiments/binary_black_hole/adm_sks_round3.md) · [第二轮光学集成](../../experiments/binary_black_hole/adm_sks_round2.md) · 第一轮实验冻结原 ADM-SKS V1；原有 `probe` 仍使用原始 SKS。新增实验各自复用同一数据样本与基准，详情见[复现与验收总表](../../experiments/binary_black_hole/adm_sks_round1.md)。第四轮增加高阶拓扑诊断，但尚未确认共同事件视界；不推进生产镜头，也不求解完整的爱因斯坦场方程。
 
 ## 数值来源与重建
 
