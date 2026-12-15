@@ -1,0 +1,794 @@
+[
+  {
+    "model": "frozen",
+    "angle": 0,
+    "ij": [
+      1,
+      9
+    ],
+    "status": "finite_sphere",
+    "travel": 25.210101388386104,
+    "xyz": [
+      -10.428172469713385,
+      -2.9631282126339706,
+      7.174474903252812
+    ],
+    "affine": 26.269183288377118,
+    "ricci_l1": 0.006325427091673858,
+    "weyl_l1": 0.15085371114616272,
+    "j_ricci": 5.68423552359008e-06,
+    "j_weyl": 0.0013270444226295209,
+    "eta_optical": 0.0419308682803642,
+    "squared_integral_ratio": 0.0042833799883856515,
+    "eta_denominator_flag": "ok",
+    "squared_denominator_flag": "ok",
+    "max_defects": [
+      1.370212408392134e-05,
+      1.227498801173628e-05,
+      1.6543768261989555e-05,
+      1.5295088779797988e-07
+    ],
+    "jacobi_det": 585.2428637975477,
+    "jacobi_parity_reversals_sampled": 0,
+    "endpoint_difference_M": 2.751553012400926e-05
+  },
+  {
+    "model": "wide",
+    "angle": 0,
+    "ij": [
+      1,
+      9
+    ],
+    "status": "finite_sphere",
+    "travel": 25.011578516622325,
+    "xyz": [
+      -10.29787262074587,
+      -2.9308936352047246,
+      7.373173128715277
+    ],
+    "affine": 26.140486149125376,
+    "ricci_l1": 0.004906441572100992,
+    "weyl_l1": 0.14803689872405956,
+    "j_ricci": 2.4997284673877086e-06,
+    "j_weyl": 0.0012818433227423768,
+    "eta_optical": 0.03314336908155978,
+    "squared_integral_ratio": 0.001950104527626502,
+    "eta_denominator_flag": "ok",
+    "squared_denominator_flag": "ok",
+    "max_defects": [
+      1.6465583538649075e-05,
+      1.2945054981564758e-05,
+      1.913845924972346e-05,
+      1.5454382806812106e-07
+    ],
+    "jacobi_det": 589.7875455989681,
+    "jacobi_parity_reversals_sampled": 0,
+    "endpoint_difference_M": 1.3747927709765468e-05
+  },
+  {
+    "model": "frozen",
+    "angle": 0,
+    "ij": [
+      7,
+      10
+    ],
+    "status": "finite_sphere",
+    "travel": 34.938367417301755,
+    "xyz": [
+      -9.02700355145572,
+      4.2491535148362924,
+      -8.334140704917347
+    ],
+    "affine": 33.04562679737183,
+    "ricci_l1": 0.015578931822923622,
+    "weyl_l1": 0.5327715160341002,
+    "j_ricci": 1.679968901471555e-05,
+    "j_weyl": 0.017712009457841092,
+    "eta_optical": 0.02924130017102207,
+    "squared_integral_ratio": 0.0009484914207336503,
+    "eta_denominator_flag": "ok",
+    "squared_denominator_flag": "ok",
+    "max_defects": [
+      4.5708335076861857e-05,
+      5.2294610655145846e-05,
+      8.428520024483799e-05,
+      2.104642683155994e-06
+    ],
+    "jacobi_det": -3543.286533670964,
+    "jacobi_parity_reversals_sampled": 1,
+    "endpoint_difference_M": 6.455279714125601e-05
+  },
+  {
+    "model": "wide",
+    "angle": 0,
+    "ij": [
+      7,
+      10
+    ],
+    "status": "finite_sphere",
+    "travel": 34.49841892795197,
+    "xyz": [
+      -9.531760194499352,
+      3.974699236538875,
+      -7.896031507891481
+    ],
+    "affine": 33.09467498340931,
+    "ricci_l1": 0.010891915914452469,
+    "weyl_l1": 0.5078958024058032,
+    "j_ricci": 8.023872655015533e-06,
+    "j_weyl": 0.01579209481001355,
+    "eta_optical": 0.02144517805199332,
+    "squared_integral_ratio": 0.0005080942554833008,
+    "eta_denominator_flag": "ok",
+    "squared_denominator_flag": "ok",
+    "max_defects": [
+      3.9609831815869344e-05,
+      4.909488903992454e-05,
+      8.186964419631959e-05,
+      2.1418829089826785e-06
+    ],
+    "jacobi_det": -3127.792617548742,
+    "jacobi_parity_reversals_sampled": 1,
+    "endpoint_difference_M": 4.8930600131283326e-05
+  },
+  {
+    "model": "frozen",
+    "angle": 0,
+    "ij": [
+      0,
+      18
+    ],
+    "status": "finite_sphere",
+    "travel": 25.395274276620338,
+    "xyz": [
+      -10.544328835355147,
+      1.7002665669968444,
+      7.411222774485375
+    ],
+    "affine": 26.267685673927332,
+    "ricci_l1": 0.007866760367098245,
+    "weyl_l1": 0.15401344293015906,
+    "j_ricci": 6.587045784552563e-06,
+    "j_weyl": 0.0014031945145083287,
+    "eta_optical": 0.05107840080340005,
+    "squared_integral_ratio": 0.004694321219507208,
+    "eta_denominator_flag": "ok",
+    "squared_denominator_flag": "ok",
+    "max_defects": [
+      1.80441283805201e-05,
+      2.4262511992223512e-05,
+      2.3131534892528727e-05,
+      1.8001867970775243e-07
+    ],
+    "jacobi_det": 571.9567515088286,
+    "jacobi_parity_reversals_sampled": 0,
+    "endpoint_difference_M": 4.521109685925582e-05
+  },
+  {
+    "model": "wide",
+    "angle": 0,
+    "ij": [
+      0,
+      18
+    ],
+    "status": "finite_sphere",
+    "travel": 25.311459248678574,
+    "xyz": [
+      -10.496074065206503,
+      1.8160607435647425,
+      7.452137451321097
+    ],
+    "affine": 26.17822458328635,
+    "ricci_l1": 0.005508218791253076,
+    "weyl_l1": 0.15439507854350176,
+    "j_ricci": 2.4842849689382624e-06,
+    "j_weyl": 0.00140671254321931,
+    "eta_optical": 0.03567612933789921,
+    "squared_integral_ratio": 0.0017660217653657163,
+    "eta_denominator_flag": "ok",
+    "squared_denominator_flag": "ok",
+    "max_defects": [
+      1.889499651871797e-05,
+      1.752826360321494e-05,
+      2.1368476118777124e-05,
+      1.792485686373524e-07
+    ],
+    "jacobi_det": 570.328164605749,
+    "jacobi_parity_reversals_sampled": 0,
+    "endpoint_difference_M": 3.484338862608051e-05
+  },
+  {
+    "model": "frozen",
+    "angle": 0,
+    "ij": [
+      27,
+      19
+    ],
+    "status": "finite_sphere",
+    "travel": 34.73394903103595,
+    "xyz": [
+      -10.320651285800471,
+      -2.0158829522173107,
+      7.64332211540667
+    ],
+    "affine": 33.59270843233171,
+    "ricci_l1": 0.025518401464129162,
+    "weyl_l1": 0.5101294312095694,
+    "j_ricci": 4.518203780462216e-05,
+    "j_weyl": 0.015371285270272312,
+    "eta_optical": 0.05002338603287876,
+    "squared_integral_ratio": 0.002939379304345038,
+    "eta_denominator_flag": "ok",
+    "squared_denominator_flag": "ok",
+    "max_defects": [
+      6.58691245778848e-05,
+      5.827071296199415e-05,
+      6.497809780903196e-05,
+      1.6913975833671158e-06
+    ],
+    "jacobi_det": -2889.759633758771,
+    "jacobi_parity_reversals_sampled": 1,
+    "endpoint_difference_M": 2.7660737433093373e-05
+  },
+  {
+    "model": "wide",
+    "angle": 0,
+    "ij": [
+      27,
+      19
+    ],
+    "status": "finite_sphere",
+    "travel": 34.57724580805091,
+    "xyz": [
+      -10.456982258520863,
+      -1.9095967623731482,
+      7.483646320485343
+    ],
+    "affine": 33.43718877194532,
+    "ricci_l1": 0.0220580870557774,
+    "weyl_l1": 0.506190751711221,
+    "j_ricci": 3.5995978388572663e-05,
+    "j_weyl": 0.015141697979835018,
+    "eta_optical": 0.04357662991907331,
+    "squared_integral_ratio": 0.0023772748892832473,
+    "eta_denominator_flag": "ok",
+    "squared_denominator_flag": "ok",
+    "max_defects": [
+      5.7098909999589627e-05,
+      5.234747037088927e-05,
+      6.517772546010825e-05,
+      1.6558154414397785e-06
+    ],
+    "jacobi_det": -2739.5081592300407,
+    "jacobi_parity_reversals_sampled": 1,
+    "endpoint_difference_M": 3.50686964648213e-05
+  },
+  {
+    "model": "frozen",
+    "angle": 45,
+    "ij": [
+      28,
+      3
+    ],
+    "status": "finite_sphere",
+    "travel": 25.303506159968055,
+    "xyz": [
+      -10.01439521517321,
+      -5.7141762226215995,
+      -6.005004460543047
+    ],
+    "affine": 26.289758972868118,
+    "ricci_l1": 0.005518056804811173,
+    "weyl_l1": 0.15310777065533931,
+    "j_ricci": 2.204723882230505e-06,
+    "j_weyl": 0.0013395729369732132,
+    "eta_optical": 0.03604034453112679,
+    "squared_integral_ratio": 0.0016458408656807551,
+    "eta_denominator_flag": "ok",
+    "squared_denominator_flag": "ok",
+    "max_defects": [
+      2.7147279197453445e-05,
+      1.4262680641807801e-05,
+      3.457486188995773e-05,
+      1.7158150163848994e-07
+    ],
+    "jacobi_det": 567.2802204779051,
+    "jacobi_parity_reversals_sampled": 0,
+    "endpoint_difference_M": 3.727939396566105e-05
+  },
+  {
+    "model": "wide",
+    "angle": 45,
+    "ij": [
+      28,
+      3
+    ],
+    "status": "finite_sphere",
+    "travel": 25.057121501607583,
+    "xyz": [
+      -9.847593098571531,
+      -5.839857882913448,
+      -6.158000493044797
+    ],
+    "affine": 26.159103102372267,
+    "ricci_l1": 0.005023321646945074,
+    "weyl_l1": 0.1495220702815624,
+    "j_ricci": 1.6725591094459574e-06,
+    "j_weyl": 0.0013010941008541835,
+    "eta_optical": 0.03359585402667141,
+    "squared_integral_ratio": 0.0012855020312119644,
+    "eta_denominator_flag": "ok",
+    "squared_denominator_flag": "ok",
+    "max_defects": [
+      1.2629055626762644e-05,
+      1.1187481537229538e-05,
+      1.0652685504264348e-05,
+      1.5903151210825382e-07
+    ],
+    "jacobi_det": 574.7143649651885,
+    "jacobi_parity_reversals_sampled": 0,
+    "endpoint_difference_M": 3.898515926284298e-05
+  },
+  {
+    "model": "frozen",
+    "angle": 45,
+    "ij": [
+      23,
+      8
+    ],
+    "status": "finite_sphere",
+    "travel": 35.842744082470716,
+    "xyz": [
+      -7.281044380324484,
+      8.740616933698773,
+      6.291900217746899
+    ],
+    "affine": 31.644028178725826,
+    "ricci_l1": 0.04918858312451035,
+    "weyl_l1": 0.6078476252083493,
+    "j_ricci": 0.0002750923727300446,
+    "j_weyl": 0.024476297029437558,
+    "eta_optical": 0.08092255539807396,
+    "squared_integral_ratio": 0.011239133615644227,
+    "eta_denominator_flag": "ok",
+    "squared_denominator_flag": "ok",
+    "max_defects": [
+      5.3699542166082024e-05,
+      4.4455649250318974e-05,
+      4.3297850829349116e-05,
+      2.358390406090316e-06
+    ],
+    "jacobi_det": -3971.923422112837,
+    "jacobi_parity_reversals_sampled": 1,
+    "endpoint_difference_M": 9.688209023123424e-05
+  },
+  {
+    "model": "wide",
+    "angle": 45,
+    "ij": [
+      23,
+      8
+    ],
+    "status": "finite_sphere",
+    "travel": 35.45943329730683,
+    "xyz": [
+      -7.833159143598779,
+      8.45262310418927,
+      6.016209810967417
+    ],
+    "affine": 31.735993674755356,
+    "ricci_l1": 0.043461498677538506,
+    "weyl_l1": 0.5826805836691821,
+    "j_ricci": 0.0002216830054668914,
+    "j_weyl": 0.02224659085262092,
+    "eta_optical": 0.07458889123069501,
+    "squared_integral_ratio": 0.009964807953519514,
+    "eta_denominator_flag": "ok",
+    "squared_denominator_flag": "ok",
+    "max_defects": [
+      4.646418137925551e-05,
+      4.15494326296284e-05,
+      4.33769195217204e-05,
+      2.133360838055265e-06
+    ],
+    "jacobi_det": -3674.0739522952736,
+    "jacobi_parity_reversals_sampled": 1,
+    "endpoint_difference_M": 9.212446809648051e-05
+  },
+  {
+    "model": "frozen",
+    "angle": 45,
+    "ij": [
+      31,
+      25
+    ],
+    "status": "finite_sphere",
+    "travel": 25.593160939415633,
+    "xyz": [
+      -10.005850451694783,
+      4.723657784257666,
+      -6.824222583968174
+    ],
+    "affine": 26.390665139484735,
+    "ricci_l1": 0.009632193403152967,
+    "weyl_l1": 0.16753258942821875,
+    "j_ricci": 9.087543369933832e-06,
+    "j_weyl": 0.0017099064474913998,
+    "eta_optical": 0.0574944459225946,
+    "squared_integral_ratio": 0.00531464360712023,
+    "eta_denominator_flag": "ok",
+    "squared_denominator_flag": "ok",
+    "max_defects": [
+      2.7593051360535008e-05,
+      2.70207077583684e-05,
+      2.6638989526373003e-05,
+      3.276620269467706e-07
+    ],
+    "jacobi_det": 556.1413880269849,
+    "jacobi_parity_reversals_sampled": 0,
+    "endpoint_difference_M": 5.449816606438142e-05
+  },
+  {
+    "model": "wide",
+    "angle": 45,
+    "ij": [
+      31,
+      25
+    ],
+    "status": "finite_sphere",
+    "travel": 25.603249567522653,
+    "xyz": [
+      -10.059729855640803,
+      4.694251068952303,
+      -6.7650456120538625
+    ],
+    "affine": 26.42385141642485,
+    "ricci_l1": 0.00613045314524667,
+    "weyl_l1": 0.17004962285839534,
+    "j_ricci": 3.101426615720539e-06,
+    "j_weyl": 0.0017487230505435034,
+    "eta_optical": 0.03605096584278611,
+    "squared_integral_ratio": 0.0017735379051340434,
+    "eta_denominator_flag": "ok",
+    "squared_denominator_flag": "ok",
+    "max_defects": [
+      2.8044484804215264e-05,
+      2.8432965327746668e-05,
+      2.8105635308972587e-05,
+      3.30755190802029e-07
+    ],
+    "jacobi_det": 554.1286684875772,
+    "jacobi_parity_reversals_sampled": 0,
+    "endpoint_difference_M": 5.42371544973926e-05
+  },
+  {
+    "model": "frozen",
+    "angle": 45,
+    "ij": [
+      7,
+      22
+    ],
+    "status": "finite_sphere",
+    "travel": 36.31494447129245,
+    "xyz": [
+      -7.816806169834972,
+      -4.505606376191323,
+      -9.359329702818146
+    ],
+    "affine": 33.889697791245055,
+    "ricci_l1": 0.030037059081514068,
+    "weyl_l1": 0.6340074294427139,
+    "j_ricci": 5.996084189435748e-05,
+    "j_weyl": 0.026946296284409508,
+    "eta_optical": 0.04737650962216064,
+    "squared_integral_ratio": 0.002225197899610768,
+    "eta_denominator_flag": "ok",
+    "squared_denominator_flag": "ok",
+    "max_defects": [
+      6.393768738591999e-05,
+      8.660694171774841e-05,
+      0.00011319148170896298,
+      4.620855681980451e-06
+    ],
+    "jacobi_det": -5720.0018916237395,
+    "jacobi_parity_reversals_sampled": 1,
+    "endpoint_difference_M": 0.00010658144353041204
+  },
+  {
+    "model": "wide",
+    "angle": 45,
+    "ij": [
+      7,
+      22
+    ],
+    "status": "finite_sphere",
+    "travel": 36.54964464693124,
+    "xyz": [
+      -7.301753648221125,
+      -4.615739573005715,
+      -9.714903080055839
+    ],
+    "affine": 34.047200993117606,
+    "ricci_l1": 0.028129245077606564,
+    "weyl_l1": 0.6578640762835016,
+    "j_ricci": 5.9679416740098806e-05,
+    "j_weyl": 0.029171713262663313,
+    "eta_optical": 0.04275844523464217,
+    "squared_integral_ratio": 0.0020457974546350044,
+    "eta_denominator_flag": "ok",
+    "squared_denominator_flag": "ok",
+    "max_defects": [
+      8.621100029825341e-05,
+      9.190622488675082e-05,
+      0.00012456666312166131,
+      4.386314124998902e-06
+    ],
+    "jacobi_det": -6327.609987473054,
+    "jacobi_parity_reversals_sampled": 1,
+    "endpoint_difference_M": 0.00011353773479108106
+  },
+  {
+    "model": "frozen",
+    "angle": 90,
+    "ij": [
+      28,
+      3
+    ],
+    "status": "finite_sphere",
+    "travel": 25.278856807683923,
+    "xyz": [
+      -10.031705737846998,
+      -5.734222476976768,
+      -5.956808925404782
+    ],
+    "affine": 26.303112093332473,
+    "ricci_l1": 0.004581810075689795,
+    "weyl_l1": 0.1566265098713062,
+    "j_ricci": 2.018734073178357e-06,
+    "j_weyl": 0.0014468002044161787,
+    "eta_optical": 0.029253094380092406,
+    "squared_integral_ratio": 0.001395309502318579,
+    "eta_denominator_flag": "ok",
+    "squared_denominator_flag": "ok",
+    "max_defects": [
+      1.894838310546973e-05,
+      1.6991272220379106e-05,
+      1.8201688015029305e-05,
+      2.1672572497266965e-07
+    ],
+    "jacobi_det": 567.6353641618214,
+    "jacobi_parity_reversals_sampled": 0,
+    "endpoint_difference_M": 2.5626292727924215e-05
+  },
+  {
+    "model": "wide",
+    "angle": 90,
+    "ij": [
+      28,
+      3
+    ],
+    "status": "finite_sphere",
+    "travel": 24.997498320349102,
+    "xyz": [
+      -9.842736176055043,
+      -5.888411200588202,
+      -6.119408313012356
+    ],
+    "affine": 26.126574914159168,
+    "ricci_l1": 0.005296647081049202,
+    "weyl_l1": 0.15043928114061292,
+    "j_ricci": 2.4180234414147643e-06,
+    "j_weyl": 0.0013531377180378737,
+    "eta_optical": 0.035207872843386695,
+    "squared_integral_ratio": 0.0017869751239519324,
+    "eta_denominator_flag": "ok",
+    "squared_denominator_flag": "ok",
+    "max_defects": [
+      1.4979295683256828e-05,
+      1.3694852106116429e-05,
+      1.1699581009438909e-05,
+      1.869715934815601e-07
+    ],
+    "jacobi_det": 570.852584244043,
+    "jacobi_parity_reversals_sampled": 0,
+    "endpoint_difference_M": 1.4012133806797745e-05
+  },
+  {
+    "model": "frozen",
+    "angle": 90,
+    "ij": [
+      26,
+      12
+    ],
+    "status": "finite_sphere",
+    "travel": 35.202261893203044,
+    "xyz": [
+      -8.108263545756525,
+      4.503878613377148,
+      9.108849527164217
+    ],
+    "affine": 31.667485910295323,
+    "ricci_l1": 0.028882248496908174,
+    "weyl_l1": 0.5035036007728256,
+    "j_ricci": 6.36412335494688e-05,
+    "j_weyl": 0.017044694007498373,
+    "eta_optical": 0.057362546072315924,
+    "squared_integral_ratio": 0.0037337856297960806,
+    "eta_denominator_flag": "ok",
+    "squared_denominator_flag": "ok",
+    "max_defects": [
+      6.176749459731969e-05,
+      5.117810460242289e-05,
+      6.809675917207603e-05,
+      1.926778854088179e-06
+    ],
+    "jacobi_det": -2293.671599211192,
+    "jacobi_parity_reversals_sampled": 1,
+    "endpoint_difference_M": 3.821366592967358e-05
+  },
+  {
+    "model": "wide",
+    "angle": 90,
+    "ij": [
+      26,
+      12
+    ],
+    "status": "finite_sphere",
+    "travel": 34.6953783104074,
+    "xyz": [
+      -8.831853799840857,
+      4.362060361344759,
+      8.483559857879326
+    ],
+    "affine": 31.65975943980465,
+    "ricci_l1": 0.028859712919811507,
+    "weyl_l1": 0.48350007763565495,
+    "j_ricci": 6.0657020496087844e-05,
+    "j_weyl": 0.01591011094564135,
+    "eta_optical": 0.059689158812418965,
+    "squared_integral_ratio": 0.0038124825592561386,
+    "eta_denominator_flag": "ok",
+    "squared_denominator_flag": "ok",
+    "max_defects": [
+      6.109724106894116e-05,
+      5.3979320429442534e-05,
+      7.740750374352068e-05,
+      1.7988192594041441e-06
+    ],
+    "jacobi_det": -2085.8913059878714,
+    "jacobi_parity_reversals_sampled": 1,
+    "endpoint_difference_M": 3.989653444499537e-05
+  },
+  {
+    "model": "frozen",
+    "angle": 90,
+    "ij": [
+      9,
+      31
+    ],
+    "status": "finite_sphere",
+    "travel": 25.944127087083302,
+    "xyz": [
+      -10.594062704334757,
+      7.078380035075612,
+      2.5811570071706766
+    ],
+    "affine": 26.730040895333197,
+    "ricci_l1": 0.008489426289593371,
+    "weyl_l1": 0.1829852826549937,
+    "j_ricci": 6.451790056870227e-06,
+    "j_weyl": 0.0019097591815303882,
+    "eta_optical": 0.04639403872495914,
+    "squared_integral_ratio": 0.003378326502768834,
+    "eta_denominator_flag": "ok",
+    "squared_denominator_flag": "ok",
+    "max_defects": [
+      4.510590250018341e-05,
+      2.2251915296422897e-05,
+      2.1024852168483044e-05,
+      3.7849292534343493e-07
+    ],
+    "jacobi_det": 543.6640122142085,
+    "jacobi_parity_reversals_sampled": 0,
+    "endpoint_difference_M": 3.128600075450289e-05
+  },
+  {
+    "model": "wide",
+    "angle": 90,
+    "ij": [
+      9,
+      31
+    ],
+    "status": "finite_sphere",
+    "travel": 25.755357745161465,
+    "xyz": [
+      -10.48010059735768,
+      7.223807408050517,
+      2.642744406986353
+    ],
+    "affine": 26.45933229612377,
+    "ricci_l1": 0.007502638494631479,
+    "weyl_l1": 0.18037005214095883,
+    "j_ricci": 4.743486761491221e-06,
+    "j_weyl": 0.0018186061143119182,
+    "eta_optical": 0.04159581042183312,
+    "squared_integral_ratio": 0.00260830903633355,
+    "eta_denominator_flag": "ok",
+    "squared_denominator_flag": "ok",
+    "max_defects": [
+      4.0044646444551946e-05,
+      2.8748237888231998e-05,
+      1.7247786177954083e-05,
+      3.640185846035676e-07
+    ],
+    "jacobi_det": 538.0404961318354,
+    "jacobi_parity_reversals_sampled": 0,
+    "endpoint_difference_M": 3.8026663525227696e-06
+  },
+  {
+    "model": "frozen",
+    "angle": 90,
+    "ij": [
+      9,
+      24
+    ],
+    "status": "finite_sphere",
+    "travel": 38.314553561936975,
+    "xyz": [
+      -4.032210527580763,
+      -7.832695082860708,
+      -9.5598203958127
+    ],
+    "affine": 34.050137933960805,
+    "ricci_l1": 0.040239412870231785,
+    "weyl_l1": 0.8116078120477459,
+    "j_ricci": 0.00018435948316937638,
+    "j_weyl": 0.053370386935448676,
+    "eta_optical": 0.04957987376773124,
+    "squared_integral_ratio": 0.003454340389031817,
+    "eta_denominator_flag": "ok",
+    "squared_denominator_flag": "ok",
+    "max_defects": [
+      0.00012304635992939757,
+      0.00012052695128539348,
+      0.00012497313946557842,
+      1.0833111095363834e-05
+    ],
+    "jacobi_det": -9954.775913644586,
+    "jacobi_parity_reversals_sampled": 1,
+    "endpoint_difference_M": 0.00013788041555253675
+  },
+  {
+    "model": "wide",
+    "angle": 90,
+    "ij": [
+      9,
+      24
+    ],
+    "status": "finite_sphere",
+    "travel": 37.452298393333706,
+    "xyz": [
+      -5.506338960035454,
+      -7.160207126214772,
+      -9.349420579206974
+    ],
+    "affine": 33.70836332969769,
+    "ricci_l1": 0.03792112496890606,
+    "weyl_l1": 0.7522929178213179,
+    "j_ricci": 0.0001503270422145659,
+    "j_weyl": 0.04537406621012366,
+    "eta_optical": 0.05040739327804354,
+    "squared_integral_ratio": 0.0033130608466610295,
+    "eta_denominator_flag": "ok",
+    "squared_denominator_flag": "ok",
+    "max_defects": [
+      0.00011210961785827127,
+      0.00010928312730465461,
+      0.00011657742879112032,
+      9.183295096311384e-06
+    ],
+    "jacobi_det": -8447.20887109507,
+    "jacobi_parity_reversals_sampled": 1,
+    "endpoint_difference_M": 0.00010053493051888557
+  }
+]
