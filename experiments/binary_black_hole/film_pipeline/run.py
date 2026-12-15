@@ -125,7 +125,7 @@ def probe_movie(movie, config, ffprobe):
     audio = [s for s in data["streams"] if s["codec_type"]=="audio"]
     if (len(video)!=1 or len(audio)!=1 or video[0]["codec_name"]!="h264"
             or audio[0]["codec_name"]!="aac" or int(audio[0]["channels"])!=2
-            or int(audio[0]["sample_rate"])!=48000
+            or int(audio[0]["sample_rate"])!=48000 or abs(float(audio[0]["duration"])-SECONDS)>.1
             or int(video[0]["nb_read_frames"])!=config["frames"]
             or (video[0]["width"],video[0]["height"])!=(config["width"],config["height"])
             or Fraction(video[0]["avg_frame_rate"])!=config["fps"]
@@ -150,9 +150,9 @@ def encode(out,cfg,ffmpeg,ffprobe):
     temp=target.with_suffix(".tmp.mp4")
     subprocess.run([ffmpeg,"-nostdin","-v","error","-y","-framerate",str(FPS),"-start_number","0",
                     "-i",str(base/"frame_%04d.png"),"-i",str(wave),"-map","0:v:0","-map","1:a:0",
-                    "-frames:v",str(FRAMES),"-t",str(SECONDS),"-c:v","libx264","-preset","fast","-crf","17",
+                    "-t",str(SECONDS),"-c:v","libx264","-preset","fast","-crf","17",
                     "-pix_fmt","yuv420p","-c:a","aac","-b:a","160k","-movflags","+faststart",
-                    "-metadata","comment","Approximate ADM-SKS; sonified NR mode, not physical audio; unresolved rays not classified as capture.",
+                    "-metadata","comment=Approximate ADM-SKS; unresolved is not capture. NR h22: Wardell, Hinder & Bentivegna (2016), doi:10.5281/zenodo.155394, CC BY 4.0; adapted FFI and sonification.",
                     str(temp)],check=True)
     report=probe_movie(temp,cfg,ffprobe)
     # Decode both streams through FFmpeg over the entire film, not merely container metadata.
