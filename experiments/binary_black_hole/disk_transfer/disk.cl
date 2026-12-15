@@ -16,6 +16,13 @@ R gas_increment(__global const R *p,State y,R dt,V center,R mass,R inner,R outer
     R z=d.z/height;
     R phi=atan2(d.y,d.x);
     R strands=.79+.13*cos(3*phi+10*log(r/inner)-phase)+.08*cos(7*phi-19*log(r/inner)+phase);
+#if DISK_LEVEL
+    // Advected harmonics: integer winding, no branch seam or per-frame noise.
+    R a=phi-.65*phase, b=log(r/inner);
+    strands=.81+.105*cos(3*a+10*b)+.06*cos(7*a-19*b+.24*phase)
+             +.025*cos(13*a+31*b-.35*phase);
+    taper*=cubesmooth((4-fabs(z))/.5);
+#endif
     R j=weight*taper*exp(-.5*z*z)*pown(inner/r,2)*strands;
     Metric g;
     int kind=metric(p,y.x,&g);
@@ -77,36 +84,80 @@ __kernel void disk_trace(__global const R *table,__global const R *matter,__glob
             z=(State){mix(y.x,z.x,fraction),normalize(mix(y.q,z.q,fraction)),mix(y.L,z.L,fraction)};
             tag=1;
         }
-        // One midpoint per full interval. Sphere segment is outside the emission support.
-        State mid=unit(advance(y,b,-dt/2));
         __global const R *m=p+16;
-        R t=time-(j+.5)*dt;
-        R phase=t*.071;
         __global const R *em=matter+32*j+16;
-        R sep=length(vload3(0,em+2)-vload3(0,em+10));
-        R trans=cubesmooth((t-(tc-29.))/28.);
-        R sum=0;
-        if (em[8]>0) {
+        int count=1;
+#if DISK_LEVEL > 1
+        // Detect the thin common annulus *before* sampling it. The two moving
+        // mini-disks need a separate local test, including center displacement.
+        R pad=2*dt;
+        R r0=length(y.x.xy);
+        R sep0=length(vload3(0,em+2)-vload3(0,em+10));
+        R w0=cubesmooth((time-(j+.5)*dt-(tc-29.))/28.);
+        R ri0=(1-w0)*fmax(4.3,1.1*sep0)+w0*3.1*remnant;
+        if (fabs(y.x.z)<.292*(r0+pad)+pad && r0+pad>=ri0 && r0-pad<=9.65)
+            count=9.65-ri0<1. ? DISK_LEVEL : DISK_LEVEL/4;
+        if (w0<1 && em[8]>0) {
             for (int l=0;l<2;++l) {
-                __global const R *src=em+8*l;
-                R mass=src[0],ri=2.55*mass,ro=fmin(6.9*mass,.42*sep);
-                R weight=(1-trans)*cubesmooth((ro-ri)/(.55*mass));
-                R inc=gas_increment(m,mid,dt,vload3(0,src+2),mass,ri,ro,weight,.089,phase+l,&light,l);
-                if (inc<0) {tag=6; break;}
-                sum+=inc;
+                R r=length(y.x.xy-vload3(0,em+8*l+2).xy);
+                R mass=em[8*l], edge=fmin(6.9*mass,.42*sep0);
+                if (r+pad>=2.55*mass && r-pad<=edge && fabs(y.x.z)<.356*(r+pad)+pad)
+                    count=max(count,edge-2.55*mass<.45 ? DISK_LEVEL : DISK_LEVEL/2);
             }
         }
-        if (tag==6) break;
-        R inner=(1-trans)*fmax(4.3,1.1*sep)+trans*3.1*remnant;
-        R inc=gas_increment(m,mid,dt,(V)(0,0,0),remnant,inner,9.65,.012+.34*trans,
-                            .073,phase,&light,2);
-        if (inc<0) {tag=6; break;}
-        sum+=inc;
-        if (j>=split) {
-            late+=sum;
-            if (energy(m,mid,&giq,&shift,&alpha,&en)) {tag=4; break;}
-            late_gmax=fmax(late_gmax,exp(-mid.L)/en);
+#endif
+        for (int part=0;part<count;++part) {
+            R f=(part+.5)/count;
+            State mid=unit(advance(y,b,-dt/2));
+#if DISK_LEVEL > 1
+            if (count>1) {
+                // Quadratic dense extension through the accepted RK endpoints
+                // and the stored stage. Metric source table frozen at midpoint.
+                R u=4*f*(1-f);
+                mid=unit((State){mix(y.x,z.x,f)+u*(mid.x-.5*(y.x+z.x)),
+                                 mix(y.q,z.q,f)+u*(mid.q-.5*(y.q+z.q)),
+                                 mix(y.L,z.L,f)+u*(mid.L-.5*(y.L+z.L))});
+            }
+#endif
+            R t=time-(j+f)*dt, phase=t*.071;
+            V centers[2];
+            for (int l=0;l<2;++l) {
+                __global const R *src=em+8*l+2;
+                centers[l]=vload3(0,src);
+#if DISK_LEVEL > 1
+                centers[l]+=(f-.5)*(vload3(0,src+16)-vload3(0,src-16));
+#endif
+            }
+            R sep=length(centers[0]-centers[1]);
+            R trans=cubesmooth((t-(tc-29.))/28.);
+            R sum=0;
+            if (em[8]>0) {
+                for (int l=0;l<2;++l) {
+                    R mass=em[8*l],ri=2.55*mass,ro=fmin(6.9*mass,.42*sep);
+                    R weight=(1-trans)*cubesmooth((ro-ri)/(.55*mass));
+                    R inc=gas_increment(m,mid,dt/count,centers[l],mass,ri,ro,weight,.089,phase+l,&light,l);
+                    if (inc<0) {tag=6; break;}
+                    sum+=inc;
+                }
+            }
+            if (tag==6) break;
+            R inner=(1-trans)*fmax(4.3,1.1*sep)+trans*3.1*remnant;
+            R strength=.012+.34*trans;
+#if DISK_LEVEL
+            // Birth/death of a vanishingly thin annulus must be continuous.
+            strength*=cubesmooth((9.65-inner)/.35);
+#endif
+            R inc=gas_increment(m,mid,dt/count,(V)(0,0,0),remnant,inner,9.65,strength,
+                                .073,phase,&light,2);
+            if (inc<0) {tag=6; break;}
+            sum+=inc;
+            if (j>=split) {
+                late+=sum;
+                if (energy(m,mid,&giq,&shift,&alpha,&en)) {tag=4; break;}
+                late_gmax=fmax(late_gmax,exp(-mid.L)/en);
+            }
         }
+        if (tag>=4) break;
         y=z;
         elapsed=(j+fraction)*dt;
         if (j+1==split && !tag) {

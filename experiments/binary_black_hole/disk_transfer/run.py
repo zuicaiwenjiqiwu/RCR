@@ -49,7 +49,7 @@ def camera(model,t,width):
 
 
 @lru_cache(maxsize=8)
-def compile_kernel(kind,match,derivative):
+def compile_kernel(kind,match,derivative,quality="legacy"):
     import pyopencl as cl
     if kind not in ("gpu","cpu") or derivative not in ("analytic","central"):
         raise ValueError("Unsupported OpenCL request")
@@ -66,11 +66,15 @@ def compile_kernel(kind,match,derivative):
         flags.append("-DANALYTIC=1")
     files.append(Path(__file__).with_name("disk.cl"))
     source="\n".join(p.read_text(encoding="utf-8") for p in files)
+    levels={"legacy":0,"film_midpoint":1,"film":8,"film_dense":16}
+    if quality not in levels:
+        raise ValueError("Unsupported transfer sampling")
+    source=f"#define DISK_LEVEL {levels[quality]}\n"+source
     kernel=cl.Kernel(cl.Program(ctx,source).build(options=flags),"disk_trace")
     return cl,ds[0],q,kernel,hashlib.sha256(source.encode()).hexdigest()
 
 
-def render(model,t,state,budget,step,kind,match,derivative,radius=RADIUS,tile=8192):
+def render(model,t,state,budget,step,kind,match,derivative,radius=RADIUS,tile=8192,*,quality="legacy"):
     start=perf_counter()
     if not np.isfinite([t,budget,step,radius]).all() or not 0 < step <= .25 or budget<step*2 or t-budget<EARLIEST:
         raise ValueError("Bad integration domain")
@@ -84,7 +88,7 @@ def render(model,t,state,budget,step,kind,match,derivative,radius=RADIUS,tile=81
         raise ValueError("Bad initial data or invalid sphere")
     table=device.orbit_table(model,t,step,n)
     src=np.ascontiguousarray(state.reshape(-1,7),dtype=np.float64)
-    cl,dev,q,kernel,digest=compile_kernel(kind,match,derivative)
+    cl,dev,q,kernel,digest=compile_kernel(kind,match,derivative,quality)
     mf=cl.mem_flags
     tb=cl.Buffer(q.context,mf.READ_ONLY|mf.COPY_HOST_PTR,hostbuf=table)
     matter=device.orbit_table(Candidate(model.orbit,'adm',start=-8.),t,step,n)
@@ -111,7 +115,7 @@ def render(model,t,state,budget,step,kind,match,derivative,radius=RADIUS,tile=81
         raise RuntimeError("Bolometric components do not close")
     return (vals.reshape((*shape,18)),status.reshape(shape).astype(np.uint8),
             dict(device=dev.name.strip(),device_type=kind,precision="fp64",driver=dev.driver_version,
-                 derivative=derivative,source_sha256=digest,kernel_s=ns*1e-9,wall_s=perf_counter()-start))
+                 derivative=derivative,quality=quality,source_sha256=digest,kernel_s=ns*1e-9,wall_s=perf_counter()-start))
 
 
 def tail_bound(gmax,duration):
