@@ -1,0 +1,292 @@
+{
+  "schema": "rcr.bbh.e19-residual-scan/1",
+  "frozen_baseline_git": "26a2ca5c03c2a26f2fff70cb0ea15e4ae0c1acfc",
+  "sample_sha256": "c598e92a519b372c1a6dfcf532b74bb36e0310a47ab366ffdd21603aaf8e377e",
+  "common_time_M": 898.711912089024,
+  "n_axis": 12,
+  "domain_half_extent_M": {
+    "bulk": 3.0,
+    "core": 1.5
+  },
+  "columns": [
+    "H",
+    "momentum_norm",
+    "abs_R4",
+    "epsilon_R"
+  ],
+  "half_widths_M": [
+    0.02,
+    0.01,
+    0.005
+  ],
+  "parameters": {
+    "sks": {
+      "model": "sks",
+      "transition": {
+        "mass": {
+          "start": -8.0,
+          "end": 3.0,
+          "shape": "quintic"
+        },
+        "spin": {
+          "start": -8.0,
+          "end": 3.0,
+          "shape": "quintic"
+        },
+        "center": {
+          "start": -8.0,
+          "end": 3.0,
+          "shape": "quintic"
+        },
+        "boost": {
+          "start": -8.0,
+          "end": 3.0,
+          "shape": "quintic"
+        },
+        "boost_rule": "independent"
+      }
+    },
+    "adm-v1": {
+      "model": "adm",
+      "transition": {
+        "mass": {
+          "start": -8.0,
+          "end": 3.0,
+          "shape": "quintic"
+        },
+        "spin": {
+          "start": -8.0,
+          "end": 3.0,
+          "shape": "quintic"
+        },
+        "center": {
+          "start": -8.0,
+          "end": 3.0,
+          "shape": "quintic"
+        },
+        "boost": {
+          "start": -8.0,
+          "end": 3.0,
+          "shape": "quintic"
+        },
+        "boost_rule": "independent"
+      }
+    },
+    "early": {
+      "model": "adm",
+      "transition": {
+        "mass": {
+          "start": -12.0,
+          "end": 3.0,
+          "shape": "quintic"
+        },
+        "spin": {
+          "start": -12.0,
+          "end": 3.0,
+          "shape": "quintic"
+        },
+        "center": {
+          "start": -12.0,
+          "end": 3.0,
+          "shape": "quintic"
+        },
+        "boost": {
+          "start": -12.0,
+          "end": 3.0,
+          "shape": "quintic"
+        },
+        "boost_rule": "independent"
+      }
+    },
+    "late": {
+      "model": "adm",
+      "transition": {
+        "mass": {
+          "start": -4.0,
+          "end": 3.0,
+          "shape": "quintic"
+        },
+        "spin": {
+          "start": -4.0,
+          "end": 3.0,
+          "shape": "quintic"
+        },
+        "center": {
+          "start": -4.0,
+          "end": 3.0,
+          "shape": "quintic"
+        },
+        "boost": {
+          "start": -4.0,
+          "end": 3.0,
+          "shape": "quintic"
+        },
+        "boost_rule": "independent"
+      }
+    },
+    "septic": {
+      "model": "adm",
+      "transition": {
+        "mass": {
+          "start": -8.0,
+          "end": 3.0,
+          "shape": "septic"
+        },
+        "spin": {
+          "start": -8.0,
+          "end": 3.0,
+          "shape": "septic"
+        },
+        "center": {
+          "start": -8.0,
+          "end": 3.0,
+          "shape": "septic"
+        },
+        "boost": {
+          "start": -8.0,
+          "end": 3.0,
+          "shape": "septic"
+        },
+        "boost_rule": "independent"
+      }
+    },
+    "bump": {
+      "model": "adm",
+      "transition": {
+        "mass": {
+          "start": -8.0,
+          "end": 3.0,
+          "shape": "bump"
+        },
+        "spin": {
+          "start": -8.0,
+          "end": 3.0,
+          "shape": "bump"
+        },
+        "center": {
+          "start": -8.0,
+          "end": 3.0,
+          "shape": "bump"
+        },
+        "boost": {
+          "start": -8.0,
+          "end": 3.0,
+          "shape": "bump"
+        },
+        "boost_rule": "independent"
+      }
+    },
+    "staggered": {
+      "model": "adm",
+      "transition": {
+        "mass": {
+          "start": -8.0,
+          "end": 3.0,
+          "shape": "septic"
+        },
+        "spin": {
+          "start": -8.0,
+          "end": 1.0,
+          "shape": "septic"
+        },
+        "center": {
+          "start": -12.0,
+          "end": 3.0,
+          "shape": "septic"
+        },
+        "boost": {
+          "start": -12.0,
+          "end": 3.0,
+          "shape": "septic"
+        },
+        "boost_rule": "independent"
+      }
+    },
+    "staggered-kinematic": {
+      "model": "adm",
+      "transition": {
+        "mass": {
+          "start": -8.0,
+          "end": 3.0,
+          "shape": "septic"
+        },
+        "spin": {
+          "start": -8.0,
+          "end": 1.0,
+          "shape": "septic"
+        },
+        "center": {
+          "start": -12.0,
+          "end": 3.0,
+          "shape": "septic"
+        },
+        "boost": {
+          "start": -12.0,
+          "end": 3.0,
+          "shape": "septic"
+        },
+        "boost_rule": "center_derivative"
+      }
+    },
+    "wide": {
+      "model": "adm",
+      "transition": {
+        "mass": {
+          "start": -16.0,
+          "end": 3.0,
+          "shape": "quintic"
+        },
+        "spin": {
+          "start": -16.0,
+          "end": 3.0,
+          "shape": "quintic"
+        },
+        "center": {
+          "start": -16.0,
+          "end": 3.0,
+          "shape": "quintic"
+        },
+        "boost": {
+          "start": -16.0,
+          "end": 3.0,
+          "shape": "quintic"
+        },
+        "boost_rule": "independent"
+      }
+    }
+  },
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "compute_and_save_s": 221.35164479300056,
+  "times_M": [
+    875.0,
+    882.711912089024,
+    886.711912089024,
+    888.0,
+    889.0,
+    890.0,
+    890.711912089024,
+    891.0,
+    892.0,
+    893.0,
+    894.0,
+    894.711912089024,
+    895.0,
+    896.0,
+    897.0,
+    898.0,
+    898.711912089024,
+    899.0,
+    899.711912089024,
+    900.0,
+    901.0,
+    901.711912089024,
+    902.0,
+    903.0,
+    910.0
+  ]
+}
