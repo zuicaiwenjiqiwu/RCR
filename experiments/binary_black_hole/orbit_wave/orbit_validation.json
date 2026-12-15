@@ -1,0 +1,67 @@
+{
+  "cb_source": "3dbadbd5af50355a71378f2cb76053da61f453e66bb61696334ae394909b1f42",
+  "ET_source": "e6bbccffcda050219816889a84494b695abf055dd3743fd0b7e29d421d4164a6",
+  "align_t_M": 450,
+  "alignment": "ET relative phase + first ascending CB orbital frequency match",
+  "caution": "Not equivalent gauges or independent error estimates; no merger.",
+  "columns": [
+    "phase_rad",
+    "M_Omega",
+    "x",
+    "separation_M"
+  ],
+  "et": {
+    "domain_M": [
+      0.0,
+      898.711912089024
+    ],
+    "cb_time_offset_M": 0.0,
+    "rotation_rad": 0.0
+  },
+  "pn15": {
+    "domain_M": [
+      -1000.0,
+      550.0
+    ],
+    "cb_time_offset_M": 0.0,
+    "rotation_rad": 0.0,
+    "rms_vs_ET_100_550": [
+      0.029096078805163194,
+      0.00024144431928692128,
+      0.0005151530031862306,
+      0.01453559142522229
+    ]
+  },
+  "cb4": {
+    "domain_M": [
+      -974.4974954670816,
+      744.9250106024692
+    ],
+    "cb_time_offset_M": 974.7005209135416,
+    "rotation_rad": -24.456675841576573,
+    "dt_s": 1e-06,
+    "raw_sha256": "e8ff7b515f5d29c2778b22eb5db46901f3586c3dc0f522bde00a67a5e4de8293",
+    "rms_vs_ET_100_550": [
+      0.08574690992126865,
+      0.0006278808742270148,
+      0.001306898725821619,
+      0.06827026240244308
+    ]
+  },
+  "cb4_fine": {
+    "domain_M": [
+      -974.7005212608425,
+      745.0265229783486
+    ],
+    "cb_time_offset_M": 974.8020339840725,
+    "rotation_rad": -24.456675850413173,
+    "dt_s": 5e-07,
+    "raw_sha256": "0acdb2904dfa9f3ccf6301bb26173c8f68a298b894e654ed25ccbde73b70215f"
+  },
+  "cb_halfstep_max_abs": [
+    5.918039391872298e-10,
+    6.813244413095276e-12,
+    1.3360854089761176e-11,
+    1.0520704307737105e-09
+  ]
+}

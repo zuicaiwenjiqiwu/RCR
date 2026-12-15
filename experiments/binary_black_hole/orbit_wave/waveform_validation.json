@@ -1,0 +1,86 @@
+{
+  "source": "Wardell, Hinder & Bentivegna (2016), Zenodo 155394 v1, CC BY 4.0; ET GW150914_28",
+  "source_sha256": "e6bbccffcda050219816889a84494b695abf055dd3743fd0b7e29d421d4164a6",
+  "sample_sha256": "c598e92a519b372c1a6dfcf532b74bb36e0310a47ab366ffdd21603aaf8e377e",
+  "mode": "l2_m2_r100.00 only; raw table normalization, no r scaling or extrapolation",
+  "convention": "Psi4 = d2(hplus - i hcross)/dt2 assumed; not a detector strain",
+  "samples": 3088,
+  "dt_M": 0.550681318682,
+  "omega0": 0.04,
+  "analysis_M": [
+    320,
+    1060
+  ],
+  "rise_M": [
+    160,
+    280
+  ],
+  "fall_duration_M": 150,
+  "peak_h_t_M": 1003.341362638604,
+  "peak_psi4_t_M": 1012.702945056198,
+  "ddh_vs_psi4_relative_L2": 0.00024604662818183715,
+  "half_cadence_relative_L2": 3.044789412902711e-09,
+  "cutoff_taper": [
+    {
+      "rise_M": 80.0,
+      "omega0": 0.03,
+      "relative_L2_vs_nominal": 0.019803521103095564,
+      "peak_amplitude": 0.003923429920456703
+    },
+    {
+      "rise_M": 80.0,
+      "omega0": 0.04,
+      "relative_L2_vs_nominal": 0.004416093093445162,
+      "peak_amplitude": 0.0039204001570538535
+    },
+    {
+      "rise_M": 80.0,
+      "omega0": 0.05,
+      "relative_L2_vs_nominal": 0.012687747097270614,
+      "peak_amplitude": 0.003919361456711323
+    },
+    {
+      "rise_M": 120.0,
+      "omega0": 0.03,
+      "relative_L2_vs_nominal": 0.01690654060407104,
+      "peak_amplitude": 0.003924538962070437
+    },
+    {
+      "rise_M": 120.0,
+      "omega0": 0.04,
+      "relative_L2_vs_nominal": 0.0,
+      "peak_amplitude": 0.003919482162075021
+    },
+    {
+      "rise_M": 120.0,
+      "omega0": 0.05,
+      "relative_L2_vs_nominal": 0.014670534490351862,
+      "peak_amplitude": 0.003919348285162035
+    },
+    {
+      "rise_M": 160.0,
+      "omega0": 0.03,
+      "relative_L2_vs_nominal": 0.012102992206974798,
+      "peak_amplitude": 0.003923663454576068
+    },
+    {
+      "rise_M": 160.0,
+      "omega0": 0.04,
+      "relative_L2_vs_nominal": 0.007016405599122903,
+      "peak_amplitude": 0.003918821165497305
+    },
+    {
+      "rise_M": 160.0,
+      "omega0": 0.05,
+      "relative_L2_vs_nominal": 0.018194486460251885,
+      "peak_amplitude": 0.0039193694084073685
+    }
+  ],
+  "omega_vs_twice_ET_rms_by_assumed_delay_M": {
+    "100": 0.0002844632462475146,
+    "108": 0.0005803882247813491,
+    "116": 0.00121397955839754
+  },
+  "audio": "real(h22), 65 Msun, 48 kHz, amplitude normalized and Tukey taper 0.05",
+  "limits": "Independent NR data, not ADM-SKS emission. One radius/mode; no radius-convergence test."
+}
