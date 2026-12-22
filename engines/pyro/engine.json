@@ -1,0 +1,34 @@
+{
+  "schema": "rcr.engine/1",
+  "id": "pyro",
+  "name": "Buoyant flame volume",
+  "runtime": "python",
+  "tasks": {
+    "simulate": {
+      "module": "engines.pyro.cli",
+      "defaults": {
+        "source": null,
+        "resolution": 64,
+        "frames": 72,
+        "substeps": 10,
+        "fps": 24,
+        "jet": 0.0,
+        "advection": "linear",
+        "confinement": 0.0,
+        "guidance": 0.0,
+        "cutoff": 2.375,
+        "rate": 0.28,
+        "cfl": 0.85
+      },
+      "choices": {"advection": ["linear", "maccormack"]},
+      "environment": ["NUMBA_NUM_THREADS"],
+      "paths": [
+        "source"
+      ],
+      "outputs": [
+        "fields/*.npz",
+        "metrics.csv"
+      ]
+    }
+  }
+}

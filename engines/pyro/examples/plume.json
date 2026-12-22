@@ -1,0 +1,9 @@
+{
+  "schema": "rcr.task/1",
+  "engine": "pyro",
+  "task": "simulate",
+  "parameters": {
+    "resolution": 24,
+    "frames": 3
+  }
+}
